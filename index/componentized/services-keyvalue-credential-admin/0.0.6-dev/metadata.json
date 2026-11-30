@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/keyvalue-credential-admin",
     "tag": "0.0.6-dev",
-    "digest": "sha256:83aa7138509de258f3e81bd2e278c58b3c81ced49e2b36cab957cad4171d691b",
+    "digest": "sha256:d9bc569a81c3ffc37d4b52988e2dd286b5e81ba8d4940e5a922283ff34745734",
     "layer_digest": "sha256:8298f38f08bd0d691c3ff711144a6aa3a1708bc620fc87848763a5d0c048f3fe",
     "size": 94755,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4151235234
+      "log_index": 4191997562
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/keyvalue-credential-admin",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:5363ee6c5b5a7b0e28227602c441f2563eea3d752190dafe719f8b2be29b1e1f",
+    "digest": "sha256:d5346730f3dfc14b7042fa572d3d8d8a9aaeec6018ff9e730ec1ed17632d57b7",
     "layer_digest": "sha256:cf6b5dffc0c1adfb30691c7770179152c5470317e95e645700f3849b226bf8c8",
     "size": 318255,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4151236105
+      "log_index": 4191997851
     }
   },
-  "created": "2026-11-27T21:43:41.417312755Z",
+  "created": "2026-11-30T23:06:22.696747097Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings in a `wasi:keyvalue` bucket, named by the `bucket` key in `wasi:config`, `bindings` by default.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "9e158b034a7c1241beded1258f4a46232fed2936",
+    "org.opencontainers.image.revision": "d53fddcdb06509cf49d81d74a19d29c31afe0f3e",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-keyvalue-credential-admin",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/9e158b034a7c1241beded1258f4a46232fed2936/components/keyvalue-credential-admin",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/d53fddcdb06509cf49d81d74a19d29c31afe0f3e/components/keyvalue-credential-admin",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -80,7 +80,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4151235480
+    "log_index": 4191997676
   },
-  "indexed_at": "2026-11-27T21:50:14Z"
+  "indexed_at": "2026-11-30T23:12:27Z"
 }

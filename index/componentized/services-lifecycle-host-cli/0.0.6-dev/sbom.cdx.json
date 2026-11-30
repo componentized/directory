@@ -202,7 +202,7 @@
       "version": "2.11.1"
     },
     {
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#clap@4.6.9",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#clap@4.6.10",
       "description": "A simple to use, efficient, and full-featured Command Line Argument Parser",
       "externalReferences": [
         {
@@ -213,7 +213,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "844c5c0b65be192cb68d570cca1b21a6444431d24e39c084dc0336177015337c"
+          "content": "50066ca966813ca8957ee15361752f19424a8ff620dbe9c8993d9f99d99b04b3"
         }
       ],
       "licenses": [
@@ -222,13 +222,13 @@
         }
       ],
       "name": "clap",
-      "purl": "pkg:cargo/clap@4.6.9",
+      "purl": "pkg:cargo/clap@4.6.10",
       "scope": "required",
       "type": "library",
-      "version": "4.6.9"
+      "version": "4.6.10"
     },
     {
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#clap_builder@4.6.7",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#clap_builder@4.6.10",
       "description": "A simple to use, efficient, and full-featured Command Line Argument Parser",
       "externalReferences": [
         {
@@ -239,7 +239,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ec0797fb7aeb1406c84efac526901f7ec3ead2124f946b494e72879d4b54704d"
+          "content": "a0ed97c96ef4efb3cc84e09fa388df4463e7cc3224ec38d7b1d9e45749333590"
         }
       ],
       "licenses": [
@@ -248,10 +248,10 @@
         }
       ],
       "name": "clap_builder",
-      "purl": "pkg:cargo/clap_builder@4.6.7",
+      "purl": "pkg:cargo/clap_builder@4.6.10",
       "scope": "required",
       "type": "library",
-      "version": "4.6.7"
+      "version": "4.6.10"
     },
     {
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#clap_derive@4.6.9",
@@ -1887,7 +1887,7 @@
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#clap@4.6.9",
+        "registry+https://github.com/rust-lang/crates.io-index#clap@4.6.10",
         "registry+https://github.com/rust-lang/crates.io-index#regex-lite@0.1.9",
         "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.63.0"
       ],
@@ -1924,10 +1924,10 @@
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#clap_builder@4.6.7",
+        "registry+https://github.com/rust-lang/crates.io-index#clap_builder@4.6.10",
         "registry+https://github.com/rust-lang/crates.io-index#clap_derive@4.6.9"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#clap@4.6.9"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#clap@4.6.10"
     },
     {
       "dependsOn": [
@@ -1936,7 +1936,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#clap_lex@1.0.0",
         "registry+https://github.com/rust-lang/crates.io-index#strsim@0.11.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#clap_builder@4.6.7"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#clap_builder@4.6.10"
     },
     {
       "dependsOn": [
@@ -2245,19 +2245,19 @@
       "description": "Exposes a `componentized:services/lifecycle` as a cli, exporting `wasi:cli/run`.",
       "externalReferences": [
         {
-          "comment": "revision 9e158b034a7c1241beded1258f4a46232fed2936",
+          "comment": "revision d53fddcdb06509cf49d81d74a19d29c31afe0f3e",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/9e158b034a7c1241beded1258f4a46232fed2936/components/lifecycle-host-cli"
+          "url": "https://github.com/componentized/services/tree/d53fddcdb06509cf49d81d74a19d29c31afe0f3e/components/lifecycle-host-cli"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0ad01d3bacb16e474c840884c2e894b2696d88a68500c167d3c03177345fe082"
+          "content": "a47387c7096e8723c20128f00923454e364452d481c7a7de180d6fabeb6c24ac"
         }
       ],
       "licenses": [
@@ -2266,11 +2266,11 @@
         }
       ],
       "name": "componentized:services-lifecycle-host-cli",
-      "purl": "pkg:oci/lifecycle-host-cli@sha256%3Af86f388e8e9c82fa520be04d671a60a407c11e7101dcddf0ed289107ff11ca43?repository_url=ghcr.io/componentized/services/lifecycle-host-cli&tag=0.0.6-dev",
+      "purl": "pkg:oci/lifecycle-host-cli@sha256%3A5cd0d13da66f3704e4957125a311cf1745861a9316688a2b918eed8da5937437?repository_url=ghcr.io/componentized/services/lifecycle-host-cli&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-11-27T21:35:00Z",
+    "timestamp": "2026-11-30T22:59:50Z",
     "tools": {
       "components": [
         {
