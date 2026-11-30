@@ -1,12 +1,12 @@
 {% extends "base.html" %}
-{% from "macros.html" import kind_icon, compare_pick %}
+{% from "macros.html" import pivot, kind_icon, compare_pick %}
 {% block description %}What changed in each package of {{ repo.key }} between two of its versions{% endblock %}
 {% block main %}
 {#- the head: the breadcrumbs and the totals on one row, the repository and the versions compared on
     the next, all pinned, so they stay in reach as the packages scroll #}
 <div class="page-head compare-head" data-page-head>
 <div class="compare-row">
-  <nav class="crumbs" aria-label="Breadcrumbs">{% for ns in namespaces %}<a href="{{ ns.url }}">{{ ns.namespace }}</a>{% if not loop.last %}, {% endif %}{% endfor %} / <span>compare</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumbs">{{ pivot(repo.namespace, repo.namespaces, "namespace") }} / {{ pivot(repo.key, repo.repos, "repo") }} / <span>compare</span></nav>
   {#- how many changes of each kind across its packages #}
   <p class="compare-counts dots" data-compare-counts hidden></p>
 </div>

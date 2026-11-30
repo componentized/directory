@@ -310,6 +310,10 @@
     target?.scrollIntoView();
   };
 
+  const toLink = document.querySelector("[data-compare-to-link]");
+  const repoLink = document.querySelector("[data-compare-repo]");
+  const repoVersions = repoLink ? JSON.parse(repoLink.dataset.versions) : [];
+
   let shown = 0;
   const compare = async () => {
     const run = ++shown;
@@ -319,6 +323,16 @@
     url.searchParams.set("from", a);
     url.searchParams.set("to", b);
     history.replaceState(null, "", url);
+    // the package's page at the version compared to
+    if (toLink) {
+      toLink.href = byVersion.get(b).url;
+      toLink.title = `${toLink.textContent}@${b}`;
+    }
+    // the repository's comparison, at the same two versions when it released both
+    if (repoLink) {
+      const both = [a, b].every((v) => repoVersions.includes(v));
+      repoLink.search = both ? new URLSearchParams({ from: a, to: b }).toString() : "";
+    }
     counts.hidden = true;
     if (a === b) {
       result.innerHTML = `<p class="dim">Choose two different versions to compare.</p>`;

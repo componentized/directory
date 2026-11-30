@@ -229,6 +229,8 @@ footer.site .footer-legal { grid-column: 1 / -1; max-width: none; margin: 8px 0 
 /* the package's title and the versions on its line share a baseline: the title's, the labels'
    and the versions' text */
 .compare-head .title-row { align-items: baseline; padding-bottom: 8px; }
+/* the package's title, and beside it the link to its repository's comparison */
+.compare-title { display: flex; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; min-width: 0; }
 .compare-pick { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-left: auto; }
 /* on a narrow screen the versions share one line, under the package, their menus narrower */
 @media (max-width: 560px) {
