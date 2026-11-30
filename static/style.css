@@ -84,7 +84,7 @@ header nav .github svg { width: 20px; height: 20px; display: block; }
   background: var(--panel); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px var(--shadow-color);
 }
 .suggest a { display: flex; gap: 8px; align-items: baseline; padding: 6px 8px; border-radius: 6px; color: var(--text); overflow: hidden; }
-.suggest a:hover, .suggest a:focus { background: var(--accent-soft); text-decoration: none; outline: none; }
+.suggest a:hover, .suggest a:focus, .suggest [aria-selected="true"] > a { background: var(--accent-soft); text-decoration: none; outline: none; }
 .suggest .kind-icon { flex: none; width: 14px; height: 14px; align-self: center; }
 .suggest .dim { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.85em; }
 
