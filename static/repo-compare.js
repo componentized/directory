@@ -9,7 +9,9 @@
   const counts = document.querySelector("[data-compare-counts]");
   if (!form || !result) return;
   const { esc, icon } = window.directory;
-  const { diff, kib, sbomChanges, advisoryChanges } = window.directory.diff;
+  const { diff, kib, sbomChanges, advisoryChanges, showSourceDiff } = window.directory.diff;
+  // GitHub's comparison of the two versions' commits, in the head
+  const sourceLink = document.querySelector("[data-compare-source]");
   const versions = JSON.parse(document.getElementById("compare-versions").textContent);
   const byVersion = new Map(versions.map((v) => [v.version, v]));
 
@@ -139,6 +141,7 @@
     url.searchParams.set("from", a);
     url.searchParams.set("to", b);
     history.replaceState(null, "", url);
+    showSourceDiff(sourceLink, byVersion.get(a), byVersion.get(b));
     counts.hidden = true;
     if (a === b) {
       result.innerHTML = `<p class="dim">Choose two different versions to compare.</p>`;

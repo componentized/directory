@@ -44,7 +44,7 @@
   // the icons of items, as their pages draw them, from tip.js
   const { esc, icon, itemIcon } = window.directory;
   // what changed between two versions' APIs, their SBOMs and their advisories, from diff.js
-  const { diff, bytes, kib, sbomChanges, advisoryChanges } = window.directory.diff;
+  const { diff, bytes, kib, sbomChanges, advisoryChanges, showSourceDiff } = window.directory.diff;
 
   // the versions in the url, or the latest and the one before it
   const params = new URLSearchParams(location.search);
@@ -316,6 +316,7 @@
   };
 
   const toLink = document.querySelector("[data-compare-to-link]");
+  const sourceLink = document.querySelector("[data-compare-source]");
   const repoLink = document.querySelector("[data-compare-repo]");
   const repoVersions = repoLink ? JSON.parse(repoLink.dataset.versions) : [];
 
@@ -333,6 +334,8 @@
       toLink.href = byVersion.get(b).url;
       toLink.title = `${toLink.textContent}@${b}`;
     }
+    // GitHub's comparison of the two versions' commits
+    showSourceDiff(sourceLink, byVersion.get(a), byVersion.get(b));
     // the repository's comparison, at the same two versions when it released both
     if (repoLink) {
       const both = [a, b].every((v) => repoVersions.includes(v));
