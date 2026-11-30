@@ -112,18 +112,23 @@
     const syntax = c.anchor ? (c.kind === "func" ? ' class="f"' : ' class="t"') : "";
     return `<li class="change">
       <span class="change-badge change-${c.change}">${esc(c.change)}</span>
-      ${itemIcon(c.kind, c.now ?? c.old)}${href ? `<a${syntax} href="${esc(href)}">${label}</a>` : label}
+      ${c.kind === "license" ? "" : itemIcon(c.kind, c.now ?? c.old)}${href ? `<a${syntax} href="${esc(href)}">${label}</a>` : label}
       ${c.unstable ? `<span class="gate unstable" title="@unstable(feature = ${esc(c.unstable)})">unstable: ${esc(c.unstable)}</span>` : ""}
       ${c.caveat ? `<span class="change-caveat">${esc(c.caveat)}</span>` : ""}
       ${c.old && c.now ? changes(c.old, c.now) : ""}
     </li>`;
   };
 
-  // changes grouped by where they are: an interface, a world, the component, or the dependencies
+  // changes grouped by where they are: an interface, a world, the component, the dependencies, or
+  // the licenses, its own and those of what its SBOM lists
   const section = (id, title, list, empty) => {
     const groups = new Map();
     for (const c of list) {
-      const group = c.interface
+      const group = c.license === "own"
+        ? "License"
+        : c.license === "sbom"
+          ? "SBOM licenses"
+          : c.interface
         ? `${icon("interface")}<code>${esc(c.interface)}</code>`
         : c.world
           ? `${icon("world")}<code>${esc(c.world)}</code>`
@@ -355,7 +360,7 @@
       ].join("");
       counts.hidden = false;
       result.innerHTML = `
-        ${section("compare-breaking", "Breaking changes", breaking, "Nothing removed or changed: a component using the earlier version works with this one.")}
+        ${section("compare-breaking", "Breaking changes", breaking, "Nothing removed or changed, and the same licenses: a component using the earlier version works with this one.")}
         ${section("compare-cautions", "Cautions", cautions, "Nothing added, and no dependency's new major or minor version.")}
         ${section("compare-other", "Other changes", notes, "No deprecations, and the same dependencies.")}
         ${sizeSection(old, now)}

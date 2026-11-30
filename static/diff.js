@@ -138,7 +138,46 @@
         notes.push(entry);
       }
     }
+    breaking.push(...licenseChanges(a, b));
     return { breaking, cautions, notes };
+  };
+
+  // a change to a license, its own or that of a package its SBOM lists, is breaking: it can change
+  // what anyone may do with it, whatever its API. A license said where it wasn't, or no longer
+  // said, is a change too
+  const licenseChanges = (a, b) => {
+    const said = (l) => l || "none";
+    // an expression as compared, its operands sorted, so `MIT OR Apache-2.0` is the same license
+    // as `Apache-2.0 OR MIT`; one with parentheses is compared as it's written
+    const norm = (l) =>
+      !l || /[()]/.test(l)
+        ? (l ?? "")
+        : l.split(/\s+OR\s+/).map((x) => x.split(/\s+AND\s+/).sort().join(" AND ")).sort().join(" OR ");
+    const change = (was, is) => (!was ? "added" : !is ? "removed" : "changed");
+    const changes = [];
+    if (norm(a.license) !== norm(b.license)) {
+      changes.push({ license: "own", change: change(a.license, b.license), kind: "license", label: `${said(a.license)} → ${said(b.license)}`, version: b.version });
+    }
+    if (a.sbom && b.sbom) {
+      const byKey = (sbom) => new Map(sbom.packages.map((p) => [`${p.kind}/${p.name}`, p]));
+      const was = byKey(a.sbom);
+      for (const now of b.sbom.packages) {
+        const old = was.get(`${now.kind}/${now.name}`);
+        if (!old) continue;
+        const set = (p) => [...new Set((p.licenses ?? []).map(norm))].sort().join(" | ");
+        if (set(old) === set(now)) continue;
+        const [x, y] = [(old.licenses ?? []).join(", "), (now.licenses ?? []).join(", ")];
+        changes.push({
+          license: "sbom",
+          change: change(x, y),
+          kind: "license",
+          label: `${now.name}: ${said(x)} → ${said(y)}`,
+          version: b.version,
+          caveat: now.build_only ? "only used to build it" : null,
+        });
+      }
+    }
+    return changes;
   };
 
   // an interface of types alone, with no functions or resources of its own, asks nothing of a

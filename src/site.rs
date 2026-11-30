@@ -3817,6 +3817,12 @@ impl Site {
                 .unwrap_or_default(),
             size: entry.meta.oci.size,
             debug_size: entry.meta.debug.as_ref().map(|d| d.size),
+            // its own license, as its image's annotation says, else as its SBOM does
+            license: entry
+                .meta
+                .annotation("licenses")
+                .map(str::to_string)
+                .or_else(|| sbom_licenses(&entry.sbom.as_ref()?["metadata"]["component"])),
             sbom: self.api_sbom(index),
         }
     }
@@ -3829,9 +3835,14 @@ impl Site {
         if !matches!(entry.meta.sbom, Some(data::Sbom::Verified(_))) {
             return None;
         }
-        // each package by its ecosystem and name, with its versions, only used to build it when
-        // every listing of it is
-        let mut packages: BTreeMap<(String, String), (BTreeSet<String>, bool)> = BTreeMap::new();
+        // each package by its ecosystem and name, with its versions and licenses, only used to
+        // build it when every listing of it is
+        struct Listed {
+            versions: BTreeSet<String>,
+            licenses: BTreeSet<String>,
+            build_only: bool,
+        }
+        let mut packages: BTreeMap<(String, String), Listed> = BTreeMap::new();
         for c in sbom_components(document) {
             let kind = c["purl"]
                 .as_str()
@@ -3840,11 +3851,16 @@ impl Site {
                 .unwrap_or_default()
                 .to_string();
             let name = c["name"].as_str().unwrap_or_default().to_string();
-            let (versions, build_only) = packages
-                .entry((kind, name))
-                .or_insert((BTreeSet::new(), true));
-            versions.extend(c["version"].as_str().map(str::to_string));
-            *build_only &= c["scope"].as_str() == Some("excluded");
+            let listed = packages.entry((kind, name)).or_insert(Listed {
+                versions: BTreeSet::new(),
+                licenses: BTreeSet::new(),
+                build_only: true,
+            });
+            listed
+                .versions
+                .extend(c["version"].as_str().map(str::to_string));
+            listed.licenses.extend(sbom_licenses(c));
+            listed.build_only &= c["scope"].as_str() == Some("excluded");
         }
         let mut advisories: Vec<api::Advisory> = self
             .advisories_of(index)
@@ -3870,15 +3886,16 @@ impl Site {
         Some(api::Sbom {
             packages: packages
                 .into_iter()
-                .map(|((kind, name), (versions, build_only))| {
-                    let mut versions: Vec<String> = versions.into_iter().collect();
+                .map(|((kind, name), listed)| {
+                    let mut versions: Vec<String> = listed.versions.into_iter().collect();
                     // oldest first
                     versions.sort_by(|a, b| version::cmp_desc(b, a));
                     api::SbomPackage {
                         kind,
                         name,
                         versions,
-                        build_only,
+                        licenses: listed.licenses.into_iter().collect(),
+                        build_only: listed.build_only,
                     }
                 })
                 .collect(),
@@ -5075,6 +5092,35 @@ mod tests {
         )
         .unwrap();
         std::fs::remove_dir_all(&root).unwrap();
+    }
+
+    #[test]
+    fn writes_a_version_s_license_for_comparing() {
+        let entry = |licenses: Option<&str>| {
+            let mut meta = metadata("a:pkg", "0.1.0", Kind::Interface, Origin::Release);
+            if let Some(l) = licenses {
+                meta.annotations.insert(
+                    "org.opencontainers.image.licenses".to_string(),
+                    l.to_string(),
+                );
+            }
+            let mut resolve = Resolve::new();
+            let pkg = resolve
+                .push_str("package.wit", "package a:pkg@0.1.0;\n")
+                .unwrap();
+            Entry {
+                meta,
+                nested: false,
+                sbom: None,
+                resolve,
+                pkg,
+            }
+        };
+        // its image's annotation, which a compare page treats any change of as breaking
+        let site = Site::new(vec![entry(Some("Apache-2.0"))]);
+        assert_eq!(site.api(0).license.as_deref(), Some("Apache-2.0"));
+        let site = Site::new(vec![entry(None)]);
+        assert!(site.api(0).license.is_none());
     }
 
     #[test]
