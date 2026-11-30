@@ -42,6 +42,9 @@ pub struct Api {
     pub size: u64,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub debug_size: Option<u64>,
+    /// Its own license, an SPDX expression, e.g. `Apache-2.0`, when it says one.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub license: Option<String>,
     /// What its verified SBOM lists, and the advisories of it. None for a version without one.
     #[serde(skip_serializing_if = "Option::is_none")]
     pub sbom: Option<Sbom>,
@@ -67,6 +70,10 @@ pub struct SbomPackage {
     pub name: String,
     /// Its versions, oldest first: an SBOM can list a package at more than one.
     pub versions: Vec<String>,
+    /// The licenses its listings say, each an SPDX expression, e.g. `MIT OR Apache-2.0`, sorted:
+    /// one for each of its versions that says a different one.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub licenses: Vec<String>,
     /// Whether it's only used to build the version, e.g. a macro or a build script's.
     #[serde(skip_serializing_if = "std::ops::Not::not")]
     pub build_only: bool,

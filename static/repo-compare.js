@@ -85,7 +85,8 @@
     const unversioned = (html) => (html ?? "").replace(/<[^>]*>/g, "").replace(/@\d[0-9A-Za-z.+-]*/g, "");
     const wit = unversioned(a.wit) !== unversioned(b.wit);
     const changed = breaking.length || cautions.length || notes.length || size || sbom?.length || advisories?.fixed.length || advisories?.added.length || wit;
-    const interfaceChanged = !!(breaking.length || cautions.length || notes.length || wit);
+    // a license change is breaking, but not a change to its interface
+    const interfaceChanged = !!(breaking.some((c) => !c.license) || cautions.length || notes.length || wit);
     return { was, is, breaking, cautions, notes, size, sbom, advisories, wit, interfaceChanged, changed: !!changed, unchecked: [a, b].some((v) => v.sbom && !v.sbom.checked) };
   };
 
