@@ -284,5 +284,29 @@
     };
   };
 
-  (window.directory ??= {}).diff = { diff, bytes, kib, cmpVersion, sbomChanges, advisoryChanges };
+  // GitHub's comparison of the commits two versions were built from, to dig into the cause of a
+  // change, when both were built from one GitHub repository; null otherwise, or for one commit.
+  // `was` and `is` are the compare page's versions, each with its `source`, `{ web, revision }`
+  const sourceDiff = (was, is) => {
+    const [a, b] = [was?.source, is?.source];
+    if (!a || !b || a.web.toLowerCase() !== b.web.toLowerCase() || a.revision === b.revision) return null;
+    const short = (r) => r.slice(0, 7);
+    return {
+      url: `${b.web}/compare/${encodeURIComponent(a.revision)}...${encodeURIComponent(b.revision)}`,
+      label: `${short(a.revision)}...${short(b.revision)}`,
+    };
+  };
+
+  // the link to it, in a compare page's head, shown for two versions it can compare
+  const showSourceDiff = (link, was, is) => {
+    if (!link) return;
+    const d = sourceDiff(was, is);
+    link.hidden = !d;
+    if (!d) return link.removeAttribute("href");
+    link.href = d.url;
+    link.querySelector("code").textContent = d.label;
+    link.title = `The changes between the commits ${was.version} and ${is.version} were built from, on GitHub`;
+  };
+
+  (window.directory ??= {}).diff = { diff, bytes, kib, cmpVersion, sbomChanges, advisoryChanges, sourceDiff, showSourceDiff };
 })();

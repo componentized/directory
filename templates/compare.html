@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import pivot, kind_icon, meta_icon, compare_pick %}
+{% from "macros.html" import pivot, kind_icon, meta_icon, compare_pick, source_diff %}
 {% block description %}What changed between two versions of {{ pkg.package }}{% endblock %}
 {% block main %}
 {#- the versions are chosen in the pinned head, so they stay in reach as the changes scroll #}
@@ -20,6 +20,7 @@
   {%- if pkg.repo %}
   <a class="group-compare" href="{{ pkg.repo.compare }}" data-compare-repo data-versions='{{ pkg.repo.versions|tojson }}' title="Compare the versions of {{ pkg.repo.key }}, each of its packages summed up">{{ meta_icon("diff") }}<code>{{ pkg.repo.key }}</code></a>
   {%- endif %}
+  {{ source_diff() }}
   </div>
   <form class="compare-pick" data-compare>
     {{ compare_pick("from", "From", lines) }}

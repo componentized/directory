@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import pivot, kind_icon, compare_pick %}
+{% from "macros.html" import pivot, kind_icon, compare_pick, source_diff %}
 {% block description %}What changed in each package of {{ repo.key }} between two of its versions{% endblock %}
 {% block main %}
 {#- the head: the breadcrumbs and the totals on one row, the repository and the versions compared on
@@ -11,7 +11,10 @@
   <p class="compare-counts dots" data-compare-counts hidden></p>
 </div>
 <div class="compare-row title-row">
+  <div class="compare-title">
   <h1>{{ kind_icon("repo") }}<a href="{{ repo.web }}"><code>{{ repo.key }}</code></a></h1>
+  {{ source_diff() }}
+  </div>
   <form class="compare-pick" data-compare>
     {{ compare_pick("from", "From", lines) }}
     <button type="button" class="compare-swap" data-compare-swap title="Swap the versions" aria-label="Swap the versions">

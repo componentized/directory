@@ -124,6 +124,16 @@ impl Entry {
         (!key.is_empty()).then(|| (key.to_lowercase(), web.to_string()))
     }
 
+    /// The GitHub repository it was built from, e.g. `https://github.com/componentized/logging`,
+    /// and the commit, for a compare page to link GitHub's comparison of two versions' commits.
+    /// `None` when it's built elsewhere, or doesn't record its commit.
+    fn github_source(&self) -> Option<(String, String)> {
+        let (_, web) = self.repository()?;
+        let revision = self.meta.annotation("revision")?.trim_end_matches("+dirty");
+        (web.starts_with("https://github.com/") && !revision.is_empty())
+            .then(|| (web, revision.to_string()))
+    }
+
     /// Whether two entries are of one build: built from the same commit, or, when either doesn't
     /// record its commit, on the same day.
     fn same_build(&self, other: &Entry) -> bool {
@@ -2524,6 +2534,11 @@ impl Site {
                     line => release_line(version),
                     stable => version::stable(version).is_some(),
                     date => members.iter().map(|m| self.entries[*m].date()).min().unwrap_or_default(),
+                    // the commit it was built from, the packages' first that says one
+                    source => members
+                        .iter()
+                        .find_map(|m| self.entries[*m].github_source())
+                        .map(|(web, revision)| ctx! { web, revision }),
                     packages,
                 }
             })
@@ -3999,6 +4014,7 @@ impl Site {
                     url => other.url(),
                     date => other.date(),
                     stable => other.stable(),
+                    source => other.github_source().map(|(web, revision)| ctx! { web, revision }),
                 }
             })
             .collect();
@@ -5121,6 +5137,53 @@ mod tests {
         assert_eq!(site.api(0).license.as_deref(), Some("Apache-2.0"));
         let site = Site::new(vec![entry(None)]);
         assert!(site.api(0).license.is_none());
+    }
+
+    #[test]
+    fn links_github_s_comparison_of_commits() {
+        let entry = |source: &str, revision: Option<&str>| {
+            let mut meta = metadata("a:pkg", "0.1.0", Kind::Interface, Origin::Release);
+            meta.annotations.insert(
+                "org.opencontainers.image.source".to_string(),
+                source.to_string(),
+            );
+            if let Some(revision) = revision {
+                meta.annotations.insert(
+                    "org.opencontainers.image.revision".to_string(),
+                    revision.to_string(),
+                );
+            }
+            let mut resolve = Resolve::new();
+            let pkg = resolve
+                .push_str("package.wit", "package a:pkg@0.1.0;\n")
+                .unwrap();
+            Entry {
+                meta,
+                nested: false,
+                sbom: None,
+                resolve,
+                pkg,
+            }
+        };
+        // a GitHub repository, its `.git` and a dirty build's suffix left out
+        assert_eq!(
+            entry("https://github.com/a/repo.git", Some("abc123+dirty")).github_source(),
+            Some((
+                "https://github.com/a/repo".to_string(),
+                "abc123".to_string()
+            ))
+        );
+        // not without its commit, nor elsewhere than GitHub
+        assert!(
+            entry("https://github.com/a/repo", None)
+                .github_source()
+                .is_none()
+        );
+        assert!(
+            entry("https://gitlab.com/a/repo", Some("abc123"))
+                .github_source()
+                .is_none()
+        );
     }
 
     #[test]

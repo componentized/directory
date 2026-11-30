@@ -254,6 +254,9 @@
 </div>
 {% if pkg.description and not iface %}<div class="lede">{{ pkg.description_html|safe }}</div>{% endif %}
 {% endmacro %}
+{#- on a compare page, GitHub's comparison of the commits the two versions were built from, which
+    the page's script shows when both were built from one GitHub repository #}
+{% macro source_diff() %}<a class="group-compare" data-compare-source hidden>{{ meta_icon("commit") }}<span class="visually-hidden">commits </span><code></code></a>{% endmacro %}
 {#- a version to compare on a compare page, a package's or a repository's, chosen from a menu of the release lines, each leading with its latest
     version and folding its older ones. Without scripts each choice is a link. #}
 {% macro compare_pick(side, label, lines) %}
