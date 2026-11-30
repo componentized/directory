@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
       "type": "library",
-      "version": "1.100.0"
+      "version": "1.100.1"
     },
     {
       "authors": [
@@ -1184,7 +1184,7 @@
     {
       "dependsOn": [
         "path+file://./components/config#0.1.0",
-        "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:constants-config"
     },
@@ -1413,7 +1413,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1422,13 +1422,13 @@
       "description": "Config values for the wasi:config/store interface, served from a list of key value pairs.",
       "externalReferences": [
         {
-          "comment": "revision 47a575876cd28bcb8b6d83edb5c87e0d131522ea",
+          "comment": "revision 6e1bdeb992e01246f55e4c23229ec1c286e321dd",
           "type": "vcs",
           "url": "https://github.com/componentized/constants.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/constants/tree/47a575876cd28bcb8b6d83edb5c87e0d131522ea/components/config"
+          "url": "https://github.com/componentized/constants/tree/6e1bdeb992e01246f55e4c23229ec1c286e321dd/components/config"
         }
       ],
       "hashes": [
@@ -1443,11 +1443,11 @@
         }
       ],
       "name": "componentized:constants-config",
-      "purl": "pkg:oci/config@sha256%3A6b26a54ea02fd3117a0f78863f9c6d2bc541dcea4e225cd566d36f105d4089a8?repository_url=ghcr.io/componentized/constants/config&tag=0.2.2-dev",
+      "purl": "pkg:oci/config@sha256%3A7000d7936edd1fdaa5bf2226aea508936529b41c3058a1e8746c7fcec8a8acdb?repository_url=ghcr.io/componentized/constants/config&tag=0.2.2-dev",
       "type": "library",
       "version": "0.2.2-dev"
     },
-    "timestamp": "2026-11-26T11:27:30Z",
+    "timestamp": "2026-11-30T10:23:15Z",
     "tools": {
       "components": [
         {
