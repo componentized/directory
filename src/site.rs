@@ -1810,14 +1810,44 @@ impl Site {
     /// Where a repository is listed: its section of its namespace's page, e.g.
     /// `/componentized/#componentized/cli`. A repository's packages share a namespace.
     fn repo_url(&self, repo: &Repo) -> String {
-        let namespace = repo
-            .versions
+        format!("/{}/#{}", self.repo_namespace(repo), repo.key)
+    }
+
+    /// The namespace a repository's packages share.
+    fn repo_namespace<'a>(&'a self, repo: &Repo) -> &'a str {
+        repo.versions
             .iter()
             .flat_map(|(_, members)| members)
             .map(|i| self.entries[*i].namespace())
             .next()
-            .unwrap_or_default();
-        format!("/{namespace}/#{}", repo.key)
+            .unwrap_or_default()
+    }
+
+    /// Whether a repository has a compare page: it lists more than one version.
+    fn repo_comparable(&self, repo: &Repo) -> bool {
+        self.repo_versions(repo).len() > 1
+    }
+
+    /// The repositories of a namespace, to switch to from a repository compare page's
+    /// breadcrumb: to its compare page, for a repository with versions to compare, else to its
+    /// section of the namespace's page.
+    fn repo_pivots(&self, current: &Repo) -> Vec<Pivot> {
+        let namespace = self.repo_namespace(current);
+        self.repos
+            .values()
+            .filter(|repo| self.repo_namespace(repo) == namespace)
+            .map(|repo| Pivot {
+                label: repo.key.clone(),
+                url: if self.repo_comparable(repo) {
+                    repo_compare_url(repo)
+                } else {
+                    self.repo_url(repo)
+                },
+                current: repo.key == current.key,
+                note: None,
+                kind: Some("repo"),
+            })
+            .collect()
     }
 
     fn repo_card(&self, repo: &Repo) -> RepoCard {
@@ -2422,7 +2452,7 @@ impl Site {
                         let listing = listing(&ordered(members));
                         // the repository's versions compared, each of its packages summed up
                         let compare = repo
-                            .filter(|repo| self.repo_versions(repo).len() > 1)
+                            .filter(|repo| self.repo_comparable(repo))
                             .map(repo_compare_url);
                         ctx! {
                             key,
@@ -2501,13 +2531,7 @@ impl Site {
         if versions.len() < 2 {
             return None;
         }
-        // the namespaces it releases packages of, each linking to its section of their page
-        let namespaces: BTreeSet<&str> = repo
-            .versions
-            .iter()
-            .flat_map(|(_, members)| members)
-            .map(|m| self.entries[*m].namespace())
-            .collect();
+        let namespace = self.repo_namespace(repo);
         Some(ctx! {
             title => format!("Compare {}", repo.key),
             noindex => true,
@@ -2516,11 +2540,12 @@ impl Site {
                 key => repo.key,
                 web => repo.web,
                 url => self.repo_url(repo),
+                namespace,
+                namespaces => self.namespace_pivots(namespace),
+                // switching repository stays on the comparison, for a repository with versions
+                // to compare, or goes to its section of the namespace's page
+                repos => self.repo_pivots(repo),
             },
-            namespaces => namespaces
-                .into_iter()
-                .map(|ns| ctx! { namespace => ns, url => format!("/{ns}/#{}", repo.key) })
-                .collect::<Vec<_>>(),
             lines => release_lines(&versions),
             versions,
         })
@@ -3980,6 +4005,12 @@ impl Site {
                 kind => entry.meta.kind,
                 icon => entry.icon_kind(),
                 package_url => entry.package_url(),
+                // the comparison of its repository's versions, each of its packages summed up
+                repo => self.repo_of(latest).filter(|repo| self.repo_comparable(repo)).map(|repo| ctx! {
+                    key => repo.key,
+                    compare => repo_compare_url(repo),
+                    versions => self.repo_versions(repo).into_iter().map(|(v, _)| v).collect::<Vec<_>>(),
+                }),
                 namespaces => self.namespace_pivots(entry.namespace()),
                 // switching package stays on the comparison, for a package with versions to
                 // compare, or goes to the package's page
@@ -5117,6 +5148,26 @@ mod tests {
             first.get_attr("compare").unwrap().to_string(),
             "/a/impl/compare/"
         );
+        // its breadcrumbs switch namespace, and repository, staying on the comparison
+        let repo_ctx = ctx.get_attr("repo").unwrap();
+        assert_eq!(repo_ctx.get_attr("namespace").unwrap().to_string(), "a");
+        let repos = repo_ctx.get_attr("repos").unwrap();
+        let only = repos.get_item(&0.into()).unwrap();
+        assert_eq!(
+            only.get_attr("url").unwrap().to_string(),
+            "/_repos/a/repo/compare/"
+        );
+        assert!(only.get_attr("current").unwrap().is_true());
+
+        // a package's comparison links back to its repository's, with the versions it released
+        let indexes = site.packages["a:impl"].clone();
+        let pkg = site.compare(&indexes).unwrap().get_attr("pkg").unwrap();
+        let back = pkg.get_attr("repo").unwrap();
+        assert_eq!(
+            back.get_attr("compare").unwrap().to_string(),
+            "/_repos/a/repo/compare/"
+        );
+        assert_eq!(back.get_attr("versions").unwrap().len(), Some(2));
 
         // one with a single version has nothing to compare
         let single = Site::new(vec![entry("types", "0.1.0", Kind::Interface)]);
