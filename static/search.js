@@ -13,26 +13,67 @@
     return terms.reduce((s, t) => s + (id === t ? 8 : id.includes(t) ? 4 : 1), 0);
   };
 
-  for (const input of inputs) {
+  // each search is a combobox: focus stays in its input while the arrow keys move through the
+  // matches, which the input points to with `aria-activedescendant`, so a screen reader says each
+  for (const [n, input] of inputs.entries()) {
     const list = document.createElement("ul");
     list.className = "suggest";
+    list.id = `suggest-${n}`;
+    list.setAttribute("role", "listbox");
+    list.setAttribute("aria-label", "Matching packages");
     list.hidden = true;
-    input.after(list);
+    // how many match, said once the matches change
+    const status = document.createElement("span");
+    status.className = "visually-hidden";
+    status.setAttribute("role", "status");
+    input.after(list, status);
+    input.setAttribute("role", "combobox");
+    input.setAttribute("aria-autocomplete", "list");
+    input.setAttribute("aria-controls", list.id);
+    input.setAttribute("aria-expanded", "false");
     input.value = params.get("q") ?? "";
+
+    let active = -1;
+    const options = () => [...list.querySelectorAll("[role=option]")];
+    const open = (shown) => {
+      list.hidden = !shown;
+      input.setAttribute("aria-expanded", String(shown));
+      if (!shown) select(-1);
+    };
+    // highlights a match, or none, and scrolls it into view
+    const select = (i) => {
+      const all = options();
+      active = i;
+      all.forEach((o, j) => o.setAttribute("aria-selected", String(j === i)));
+      if (all[i]) {
+        input.setAttribute("aria-activedescendant", all[i].id);
+        all[i].scrollIntoView({ block: "nearest" });
+      } else {
+        input.removeAttribute("aria-activedescendant");
+      }
+    };
 
     const render = async () => {
       const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
-      if (!terms.length) return (list.hidden = true);
+      if (!terms.length) {
+        status.textContent = "";
+        return open(false);
+      }
       const matches = (await load())
         .map((pkg) => [score(pkg, terms), pkg])
         .filter(([s]) => s > 0)
         .sort((a, b) => b[0] - a[0] || a[1].package.localeCompare(b[1].package))
         .slice(0, 8);
       list.replaceChildren(
-        ...matches.map(([, pkg]) => {
+        ...matches.map(([, pkg], i) => {
           const li = document.createElement("li");
+          li.id = `${list.id}-${i}`;
+          li.setAttribute("role", "option");
+          li.setAttribute("aria-selected", "false");
           const a = document.createElement("a");
           a.href = pkg.url;
+          // the input keeps the focus, so the matches aren't in the tab order
+          a.tabIndex = -1;
           // its kind by its icon, as a card shows it, a composition's badged, and said
           const shown = pkg.icon ?? pkg.kind;
           const icon = document.createElement("template");
@@ -50,29 +91,42 @@
           return li;
         }),
       );
-      list.hidden = matches.length === 0;
+      active = -1;
+      input.removeAttribute("aria-activedescendant");
+      status.textContent = matches.length ? `${matches.length} package${matches.length === 1 ? "" : "s"} match` : "No packages match";
+      open(matches.length > 0);
     };
 
     input.addEventListener("focus", load, { once: true });
     input.addEventListener("input", render);
-    input.addEventListener("blur", () => setTimeout(() => (list.hidden = true), 150));
+    input.addEventListener("blur", () => open(false));
+    // a click on a match follows its link without the input losing its focus first, which would
+    // close the list before the click lands
+    list.addEventListener("mousedown", (e) => e.preventDefault());
     input.addEventListener("keydown", (e) => {
-      const links = [...list.querySelectorAll("a")];
-      const i = links.indexOf(document.activeElement);
-      if (e.key === "ArrowDown" && links.length) {
+      const count = options().length;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
         e.preventDefault();
-        links[0].focus();
+        // a closed list opens again, e.g. after Escape
+        if (list.hidden) {
+          if (count) open(true);
+          else render();
+          return;
+        }
+        if (!count) return;
+        // past either end, back to the input's own text
+        const next = e.key === "ArrowDown" ? active + 1 : active - 1;
+        select(next >= count ? -1 : next < -1 ? count - 1 : next);
+      } else if (e.key === "Enter" && !list.hidden && active >= 0) {
+        e.preventDefault();
+        const link = options()[active].querySelector("a");
+        if (e.metaKey || e.ctrlKey) window.open(link.href, "_blank");
+        else location.href = link.href;
       } else if (e.key === "Escape") {
-        list.hidden = true;
-        input.blur();
+        // the first closes the matches, the next leaves the search
+        if (!list.hidden) open(false);
+        else input.blur();
       }
-    });
-    list.addEventListener("keydown", (e) => {
-      const links = [...list.querySelectorAll("a")];
-      const i = links.indexOf(document.activeElement);
-      if (e.key === "ArrowDown") (e.preventDefault(), links[Math.min(i + 1, links.length - 1)]?.focus());
-      if (e.key === "ArrowUp") (e.preventDefault(), (i <= 0 ? input : links[i - 1]).focus());
-      if (e.key === "Escape") (list.hidden = true, input.focus());
     });
   }
   // `/` focuses the page's own search, else the header's

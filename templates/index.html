@@ -12,7 +12,7 @@
   <h1>Wasm components that compose</h1>
   <p>Small components that gate, trace, virtualize and adapt WASI interfaces, published to <code>ghcr.io/componentized</code>, with the WIT of every interface they use.</p>
   <form class="search hero-search" action="/all/" role="search">
-    <input type="search" name="q" placeholder="Search for a component or interface, e.g. http, readonly, valkey" aria-label="Search packages" autocomplete="off" data-search>
+    <input type="search" name="q" placeholder="Search for a component or interface, e.g. http, readonly, valkey" aria-label="Search packages" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-search>
   </form>
   <p class="browse">Browse <a href="/all/?kind=component">components</a>, <a href="/all/?kind=interface">interfaces</a>, or a namespace:
     <span class="browse-ns">{% for ns in namespaces %}<a href="/{{ ns }}/">{{ kind_icon("namespace") }}<code>{{ ns }}</code></a>{% endfor %}</span></p>

@@ -36,7 +36,11 @@
       filter.type = "search";
       filter.placeholder = `Filter ${items.length} ${what}s`;
       filter.setAttribute("aria-label", `Filter the ${what}s`);
+      // names, e.g. `wasi:http`, that a phone's or the OS's completion and autocorrect would mangle
       filter.autocomplete = "off";
+      filter.setAttribute("autocorrect", "off");
+      filter.setAttribute("autocapitalize", "off");
+      filter.spellcheck = false;
       wrap.append(filter);
       const empty = document.createElement("li");
       empty.className = "pivot-empty";
