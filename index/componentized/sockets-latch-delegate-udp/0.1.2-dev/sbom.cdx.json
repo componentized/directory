@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
       "type": "library",
-      "version": "1.100.0"
+      "version": "1.100.1"
     },
     {
       "bom-ref": "path+file://./crates/sockets-latch#0.1.0",
@@ -1517,7 +1517,7 @@
     {
       "dependsOn": [
         "path+file://./components/latch-delegate-udp#0.1.0",
-        "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:sockets-latch-delegate-udp"
     },
@@ -1811,7 +1811,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1820,19 +1820,19 @@
       "description": "Sockets latch that wraps another latch, delegating only udp socket operations to it. Tcp socket and ip-name-lookup operations are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
       "externalReferences": [
         {
-          "comment": "revision b28f45246afe4cf8ef44d1e9d7f352bde7fedfd5",
+          "comment": "revision 1725783743bdf388a4b37dd6387ee83919d4383f",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/b28f45246afe4cf8ef44d1e9d7f352bde7fedfd5/components/latch-delegate-udp"
+          "url": "https://github.com/componentized/sockets/tree/1725783743bdf388a4b37dd6387ee83919d4383f/components/latch-delegate-udp"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "295f86be52e381a2de687ab974b04ac188b8eabccd682db1b64945410a2085ee"
+          "content": "70a8ddcdf8a88eec73487acf1e17a5d63123076c8df068c4551eb22ba138896a"
         }
       ],
       "licenses": [
@@ -1841,11 +1841,11 @@
         }
       ],
       "name": "componentized:sockets-latch-delegate-udp",
-      "purl": "pkg:oci/latch-delegate-udp@sha256%3Ad5d49ca4b2d2dc56e1345df43279a749a7d6fa864635948861ff00e6bd3898bd?repository_url=ghcr.io/componentized/sockets/latch-delegate-udp&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-delegate-udp@sha256%3Ae66dfa94f9733715b060ac158b2beaac4d1d5db7bdb3f48000cbbbe2344e76af?repository_url=ghcr.io/componentized/sockets/latch-delegate-udp&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-11-26T12:58:31Z",
+    "timestamp": "2026-12-02T14:45:17Z",
     "tools": {
       "components": [
         {

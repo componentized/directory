@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "48b5cef37745c4ce3b9bd647eb290fd3dfbcd4fe8c0d84e9d52c59250afd782c"
+          "content": "1d54e680c1676002176c688f2a72b8cdd5b65fd8f6875c201d545dabc379df1a"
         }
       ],
       "name": "componentized:sockets-trace-ip-name-lookup",
@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ac1014bb488b4b1a054d03f83c6e0ad98654080d488e14112f1b21e96cc0fea7"
+          "content": "e1fba4cdc69b9e9deaba62a467ca6f0894f934b6c9041f03a8f47f3abaeba807"
         }
       ],
       "name": "componentized:sockets-trace-types",
@@ -1540,12 +1540,12 @@
       "version": "0.262.0"
     },
     {
-      "bom-ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
       "type": "library",
-      "version": "1.100.0"
+      "version": "1.100.1"
     }
   ],
   "dependencies": [
@@ -1559,14 +1559,14 @@
     {
       "dependsOn": [
         "path+file://./components/trace-ip-name-lookup#0.1.0",
-        "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:sockets-trace-ip-name-lookup"
     },
     {
       "dependsOn": [
         "path+file://./components/trace-types#0.1.0",
-        "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:sockets-trace-types"
     },
@@ -1866,7 +1866,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1875,19 +1875,19 @@
       "description": "Trace wasi:sockets calls using a logger.",
       "externalReferences": [
         {
-          "comment": "revision b28f45246afe4cf8ef44d1e9d7f352bde7fedfd5",
+          "comment": "revision 1725783743bdf388a4b37dd6387ee83919d4383f",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/b28f45246afe4cf8ef44d1e9d7f352bde7fedfd5/components/trace"
+          "url": "https://github.com/componentized/sockets/tree/1725783743bdf388a4b37dd6387ee83919d4383f/components/trace"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "bbaf3049e11a69ded1b7cac18dabf70b7cf52d39338e4cc60cfaab27c6829909"
+          "content": "e79cd64cefdb5d8b954b21fbed660499e7805e09176deeac591c6502c582e9fb"
         }
       ],
       "licenses": [
@@ -1896,11 +1896,11 @@
         }
       ],
       "name": "componentized:sockets-trace",
-      "purl": "pkg:oci/trace@sha256%3A5ce03790ad4209ae77d04eb907f65bd7ed434f4b1030eb62987e8049c73b3fe0?repository_url=ghcr.io/componentized/sockets/trace&tag=0.1.2-dev",
+      "purl": "pkg:oci/trace@sha256%3Aa36b9c0cb61a0ee67ebe57bafbfcd985e6e193b2c689e553baf8e1f1ab58d3a3?repository_url=ghcr.io/componentized/sockets/trace&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-11-26T12:58:31Z",
+    "timestamp": "2026-12-02T14:45:17Z",
     "tools": {
       "components": [
         {

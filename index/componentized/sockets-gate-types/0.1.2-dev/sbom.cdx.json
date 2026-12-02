@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
       "type": "library",
-      "version": "1.100.0"
+      "version": "1.100.1"
     },
     {
       "bom-ref": "path+file://./crates/componentized-rt#0.1.0",
@@ -1517,7 +1517,7 @@
     {
       "dependsOn": [
         "path+file://./components/gate-types#0.1.0",
-        "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:sockets-gate-types"
     },
@@ -1811,7 +1811,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1820,19 +1820,19 @@
       "description": "Socket gate access control for tcp and udp sockets.",
       "externalReferences": [
         {
-          "comment": "revision b28f45246afe4cf8ef44d1e9d7f352bde7fedfd5",
+          "comment": "revision 1725783743bdf388a4b37dd6387ee83919d4383f",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/b28f45246afe4cf8ef44d1e9d7f352bde7fedfd5/components/gate-types"
+          "url": "https://github.com/componentized/sockets/tree/1725783743bdf388a4b37dd6387ee83919d4383f/components/gate-types"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "374a339edd43dc9f0df10e53e46299e88c8da5503078cb68762fe2e9bdd7c692"
+          "content": "a7344fe852546c95e466531020c21dd9f4d07b8e869cfb174d1cdb6241cfa7c3"
         }
       ],
       "licenses": [
@@ -1841,11 +1841,11 @@
         }
       ],
       "name": "componentized:sockets-gate-types",
-      "purl": "pkg:oci/gate-types@sha256%3A8015c60fdb534cdcb0e7fec4bf0d3f3a358021fab6fde2e6f3fe81f65140d478?repository_url=ghcr.io/componentized/sockets/gate-types&tag=0.1.2-dev",
+      "purl": "pkg:oci/gate-types@sha256%3A8fb7f490dde0a3a263398aad96c11f6041af1f23346b9f51f4b954225c82c1de?repository_url=ghcr.io/componentized/sockets/gate-types&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-11-26T12:58:31Z",
+    "timestamp": "2026-12-02T14:45:17Z",
     "tools": {
       "components": [
         {

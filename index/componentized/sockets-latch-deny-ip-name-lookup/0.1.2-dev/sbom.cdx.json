@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "62798980ccbb67cd3ee65a710cfcc87a1c4a07421289e44637ec709f95d32539"
+          "content": "aa2434678a1ae52beaedd6e576e6871bb33703757b7bd36acbc498a8b6cdb733"
         }
       ],
       "name": "componentized:sockets-latch-ip-name-lookup-glob",
@@ -1573,12 +1573,12 @@
       "version": "0.262.0"
     },
     {
-      "bom-ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
       "type": "library",
-      "version": "1.100.0"
+      "version": "1.100.1"
     }
   ],
   "dependencies": [
@@ -1598,7 +1598,7 @@
     {
       "dependsOn": [
         "path+file://./components/latch-ip-name-lookup-glob#0.1.0",
-        "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:sockets-latch-ip-name-lookup-glob"
     },
@@ -1900,7 +1900,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown"
+      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1909,19 +1909,19 @@
       "description": "Sockets latch that implicitly denies all ip-name lookups.",
       "externalReferences": [
         {
-          "comment": "revision b28f45246afe4cf8ef44d1e9d7f352bde7fedfd5",
+          "comment": "revision 1725783743bdf388a4b37dd6387ee83919d4383f",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/b28f45246afe4cf8ef44d1e9d7f352bde7fedfd5/components/latch-deny-ip-name-lookup"
+          "url": "https://github.com/componentized/sockets/tree/1725783743bdf388a4b37dd6387ee83919d4383f/components/latch-deny-ip-name-lookup"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "1ffdc5979803d9b4e5cf5c7d2072b068c8a7670257b60b0a74c262e9e9caebde"
+          "content": "da49c03ad5a774386c517325d33f5797f20e77be744dea07fe77cdc9ad35bbbd"
         }
       ],
       "licenses": [
@@ -1930,11 +1930,11 @@
         }
       ],
       "name": "componentized:sockets-latch-deny-ip-name-lookup",
-      "purl": "pkg:oci/latch-deny-ip-name-lookup@sha256%3A2677065547d92ec8d8a152de3f1cea06be71753388226b4887b723e0007465f4?repository_url=ghcr.io/componentized/sockets/latch-deny-ip-name-lookup&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-deny-ip-name-lookup@sha256%3A718a09e1ec07065ceb5ab72bb98cc3bb496ac0e0261cd4fe000e5e8b95e02144?repository_url=ghcr.io/componentized/sockets/latch-deny-ip-name-lookup&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-11-26T12:58:31Z",
+    "timestamp": "2026-12-02T14:45:17Z",
     "tools": {
       "components": [
         {
