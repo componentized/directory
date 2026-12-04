@@ -204,6 +204,15 @@
       }
     ]
   },
+  "features": [
+    "async",
+    "map"
+  ],
+  "wasm_features": [
+    "sign-extension",
+    "bulk-memory",
+    "reference-types"
+  ],
   "sbom": {
     "status": "verified",
     "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",

@@ -145,6 +145,15 @@
       }
     ]
   },
+  "features": [
+    "async",
+    "threading"
+  ],
+  "wasm_features": [
+    "sign-extension",
+    "bulk-memory",
+    "reference-types"
+  ],
   "sbom": {
     "status": "missing"
   },

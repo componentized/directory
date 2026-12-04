@@ -276,6 +276,14 @@
       }
     ]
   },
+  "features": [
+    "implements"
+  ],
+  "wasm_features": [
+    "sign-extension",
+    "bulk-memory",
+    "reference-types"
+  ],
   "sbom": {
     "status": "verified",
     "identity": "https://github.com/componentized/valkey/.github/workflows/ci.yaml@refs/tags/v0.3.0",

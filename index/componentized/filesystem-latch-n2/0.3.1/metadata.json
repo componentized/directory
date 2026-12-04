@@ -75,6 +75,14 @@
       "size": 6009
     }
   ],
+  "features": [
+    "implements"
+  ],
+  "wasm_features": [
+    "sign-extension",
+    "bulk-memory",
+    "reference-types"
+  ],
   "sbom": {
     "status": "verified",
     "identity": "https://github.com/componentized/filesystem/.github/workflows/ci.yaml@refs/tags/v0.3.1",
