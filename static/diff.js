@@ -139,7 +139,37 @@
       }
     }
     breaking.push(...licenseChanges(a, b));
+    const features = featureChanges(a, b);
+    breaking.push(...features.breaking);
+    notes.push(...features.notes);
     return { breaking, cautions, notes };
+  };
+
+  // the features a component requires that it didn't, of the component model or of core
+  // WebAssembly, which break a host that ran the earlier version but doesn't support them, and
+  // those it no longer requires. A standard core feature Wasmtime has always had on, e.g.
+  // `bulk-memory`, which any runtime is expected to support, is noted rather than breaking. Each
+  // kind is compared only once both versions have it read
+  const featureChanges = (a, b) => {
+    const breaking = [];
+    const notes = [];
+    const baseline = new Set(b.baseline_features ?? []);
+    for (const [kind, key] of [["component", "features"], ["core", "wasm_features"]]) {
+      const [was, is] = [a[key], b[key]];
+      if (!was || !is) continue;
+      for (const name of is.filter((n) => !was.includes(n))) {
+        const entry = { feature: kind, change: "added", kind: "feature", label: name, version: b.version };
+        if (kind === "core" && baseline.has(name)) {
+          notes.push({ ...entry, caveat: "standard, and always on in Wasmtime" });
+        } else {
+          breaking.push({ ...entry, caveat: "a host that ran the earlier version must support it too" });
+        }
+      }
+      for (const name of was.filter((n) => !is.includes(n))) {
+        notes.push({ feature: kind, change: "removed", kind: "feature", label: name, version: b.version, caveat: "no longer required" });
+      }
+    }
+    return { breaking, notes };
   };
 
   // a change to a license, its own or that of a package its SBOM lists, is breaking: it can change
@@ -308,5 +338,5 @@
     link.title = `The changes between the commits ${was.version} and ${is.version} were built from, on GitHub`;
   };
 
-  (window.directory ??= {}).diff = { diff, bytes, kib, cmpVersion, sbomChanges, advisoryChanges, sourceDiff, showSourceDiff };
+  (window.directory ??= {}).diff = { diff, featureChanges, bytes, kib, cmpVersion, sbomChanges, advisoryChanges, sourceDiff, showSourceDiff };
 })();

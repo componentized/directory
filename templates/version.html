@@ -26,10 +26,28 @@
 {% macro dep_bullet(c, tag="td") %}<{{ tag }} class="dep-bullet">{% if c.worst %}<a class="sev-{{ c.worst }}" href="#advisories" title="{{ c.worst_title }}"><svg class="sev-icon" aria-hidden="true" focusable="false"><use href="#sev-{{ c.worst }}"/></svg><span class="visually-hidden">{{ c.worst }} vulnerability</span></a>{% else %}<span class="dep-slot"></span>{% endif %}</{{ tag }}>{% endmacro %}
 {#- its informational advisories, e.g. unmaintained, which its icon can't say #}
 {% macro dep_notes(c) %}{% for n in c.notes %} <a class="badge advisory-kind" href="{{ n.page }}" title="{{ n.id }}: {{ n.summary }}">{{ n.kind }}</a>{% endfor %}{% endmacro %}
+{#- a feature a component requires: its emoji and name, how settled it is, what it is, and how
+    Wasmtime supports it #}
+{% macro feature_item(f) %}
+        <li class="feature">
+          <span class="feature-name">{% if f.emoji %}<span class="feature-emoji" aria-hidden="true">{{ f.emoji }}</span>{% endif %}<code>{{ f.name }}</code>
+          {%- if f.status %} <span class="badge{% if not f.settled %} pre{% endif %}" title="{{ f.status_title }}">{{ f.status }}</span>{% endif %}</span>
+          {%- if f.summary %}<span class="feature-summary">{{ f.summary }}</span>{% endif %}
+          <span class="feature-wasmtime dim">Wasmtime:
+          {%- set fw = f.wasmtime %}
+          {%- if not fw %} {% if f.summary %}not supported{% else %}not known{% endif %}
+          {%- elif not fw.flag %} always on
+          {%- elif fw.on and not fw.default_since %} on by default
+          {%- elif fw.on %} on by default from {{ fw.default_since }}; {% if fw.since %}{{ fw.since }}–{{ fw.default_since - 1 }}{% else %}before {{ fw.default_since }}{% endif %} with <span class="flag"><code data-copy data-copy-label="Copy the flag">-W {{ fw.flag }}=y</code></span>
+          {%- else %}{% if fw.since %} from {{ fw.since }},{% endif %} with <span class="flag"><code data-copy data-copy-label="Copy the flag">-W {{ fw.flag }}=y</code></span>{% endif %}
+          {%- if fw and fw.earlier %}, named <code>{{ fw.earlier.flag }}</code> until {{ fw.earlier.until }}{% endif %}</span>
+        </li>
+{%- endmacro %}
 {% block toc %}
 <ol>
   {% if docs %}<li><a href="#overview">Overview</a></li>{% endif %}
   {% if pkg.kind == "component" %}<li><a href="#imports">Imports</a></li><li><a href="#exports">Exports</a></li>{% endif %}
+  {% if features %}<li><a href="#features">Features</a></li>{% endif %}
   {% if interfaces %}<li><a href="#interfaces">Interfaces</a>
     <ol>{% for i in interfaces %}<li><a href="#interface-{{ i.name }}" title="interface {{ i.name }}">{{ kind_icon("interface") }}<code>{{ i.name }}</code></a></li>{% endfor %}</ol></li>{% endif %}
   {% if pkg.kind == "interface" and worlds %}<li><a href="#worlds">Worlds</a>
@@ -61,6 +79,45 @@
     <section class="two" id="imports">
       <div><h2>Imports</h2>{{ world_items(imports, "This component imports nothing.", 3) }}</div>
       <div><h2 id="exports">Exports</h2>{{ world_items(exports, "This component exports nothing.", 3) }}</div>
+    </section>
+    {% endif %}
+
+    {% if features %}
+    {#- the features it requires, the component model's and core WebAssembly's, a runtime must
+        support to run it, and the Wasmtime release that supports them all #}
+    <section id="features">
+      <h2>Features</h2>
+      {%- set w = features.wasmtime %}
+      {#- its features alone: the WASI interfaces it imports are the host's to provide too #}
+      <p class="features-runtime">{% if w %}Wasmtime supports {% if features.core_read %}its features{% else %}its component model features{% endif %}
+        {%- if not w.no_flags %}{% if w.with_flags %} from <strong>{{ w.with_flags }}</strong>{% endif %}, with flags.
+        {%- elif w.with_flags == w.without_flags %}{% if w.with_flags %} from <strong>{{ w.with_flags }}</strong>{% else %} in every release{% endif %}, with no flags.
+        {%- else %}{% if w.with_flags %} from <strong>{{ w.with_flags }}</strong> with flags{% else %} with flags in every release{% endif %}, and from <strong>{{ w.without_flags }}</strong> without.
+        {%- endif %}
+        {%- else %}Wasmtime doesn't support every feature it requires yet.{% endif %}</p>
+
+      <h3>Component model</h3>
+      {%- if features.component %}
+      <ul class="features">{% for f in features.component %}{{ feature_item(f) }}{% endfor %}</ul>
+      {%- else %}
+      <p class="dim">None beyond the component model's first release, which WASI 0.2 shipped.</p>
+      {%- endif %}
+
+      <h3>WebAssembly</h3>
+      {%- if features.core %}
+      <ul class="features">{% for f in features.core %}{{ feature_item(f) }}{% endfor %}</ul>
+      {%- endif %}
+      {%- if features.baseline %}
+      <p class="features-baseline">{% if features.core %}It also uses{% else %}Its modules use{% endif %}
+        {% for f in features.baseline %}<code title="{{ f.summary }}">{{ f.name }}</code>{% if not loop.last %}, {% endif %}{% endfor %}, standard and always on in Wasmtime.</p>
+      {%- endif %}
+      {%- if not features.core_read %}
+      <p class="dim">Not read yet: the next full scan reads them.</p>
+      {%- elif not features.core and not features.baseline %}
+      <p class="dim">None beyond WebAssembly's first release.</p>
+      {%- endif %}
+
+      <p class="dim features-source">As the <a href="{{ features.explainer }}">component model explainer</a> and the <a href="{{ features.proposals }}">WebAssembly proposals</a> mark them. Wasmtime's releases are those whose <code>wasmtime</code> CLI has each flag. Checked against Wasmtime {{ features.earliest }} through {{ features.latest }}.</p>
     </section>
     {% endif %}
 

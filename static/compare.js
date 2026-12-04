@@ -112,7 +112,7 @@
     const syntax = c.anchor ? (c.kind === "func" ? ' class="f"' : ' class="t"') : "";
     return `<li class="change">
       <span class="change-badge change-${c.change}">${esc(c.change)}</span>
-      ${c.kind === "license" ? "" : itemIcon(c.kind, c.now ?? c.old)}${href ? `<a${syntax} href="${esc(href)}">${label}</a>` : label}
+      ${c.kind === "license" || c.kind === "feature" ? "" : itemIcon(c.kind, c.now ?? c.old)}${href ? `<a${syntax} href="${esc(href)}">${label}</a>` : label}
       ${c.unstable ? `<span class="gate unstable" title="@unstable(feature = ${esc(c.unstable)})">unstable: ${esc(c.unstable)}</span>` : ""}
       ${c.caveat ? `<span class="change-caveat">${esc(c.caveat)}</span>` : ""}
       ${c.old && c.now ? changes(c.old, c.now) : ""}
@@ -128,7 +128,11 @@
         ? "License"
         : c.license === "sbom"
           ? "SBOM licenses"
-          : c.interface
+          : c.feature === "component"
+            ? "Component model features"
+            : c.feature === "core"
+              ? "WebAssembly features"
+              : c.interface
         ? `${icon("interface")}<code>${esc(c.interface)}</code>`
         : c.world
           ? `${icon("world")}<code>${esc(c.world)}</code>`
@@ -256,6 +260,38 @@
       ${dl || `<p class="dim">Neither version's size is known.</p>`}</section>`;
   };
 
+  // the Wasmtime releases that support each version's features, with flags and without, and
+  // the features each requires, linked to its page's section of them; for a component
+  const featuresSection = (a, b) => {
+    const unread = [a, b].filter((v) => !v.features || !v.wasm_features).map((v) => `<code>${esc(v.version)}</code>`);
+    const release = (v, key) => {
+      if (!v.features) return `<span class="dim">not read</span>`;
+      if (!v.wasmtime) return `<span class="dim">unsupported</span>`;
+      const r = v.wasmtime[key];
+      if (r == null) return `<span class="dim">none</span>`;
+      return r === 0 ? "any" : `<code>${esc(r)}</code>`;
+    };
+    // a later release than the earlier version's, which fewer hosts run
+    const later = (key) => {
+      const [x, y] = [a.wasmtime?.[key], b.wasmtime?.[key]];
+      if (!a.wasmtime || !b.wasmtime || x === y) return "";
+      const worse = y == null || (x != null && y > x);
+      return ` <span class="size-delta ${worse ? "size-up" : "size-down"}">${worse ? "later" : "earlier"}</span>`;
+    };
+    const row = (label, key) => `<dt>${esc(label)}</dt><dd>${release(a, key)} → ${release(b, key)}${later(key)}</dd>`;
+    const list = (v) => {
+      const names = [...(v.features ?? []), ...(v.wasm_features ?? [])];
+      const link = byVersion.get(v.version)?.url;
+      const text = names.length ? names.map((n) => `<code>${esc(n)}</code>`).join(", ") : `<span class="dim">none</span>`;
+      return `<dt>${link ? `<a href="${esc(`${link}#features`)}">${esc(v.version)}</a>` : esc(v.version)}</dt><dd>${text}</dd>`;
+    };
+    const checked = result.dataset.wasmtimeChecked;
+    return `<section class="compare-section" id="compare-features"><h2>Features</h2>
+      ${unread.length ? `<p class="dim">Not every feature of ${unread.join(" and ")} is read yet, so this may be missing some.</p>` : ""}
+      <dl class="facts compare-sizes">${row("Wasmtime, with flags", "with_flags")}${row("Wasmtime, without flags", "without_flags")}${list(a)}${list(b)}</dl>
+      ${checked ? `<p class="dim">Checked against Wasmtime ${esc(checked)}.</p>` : ""}</section>`;
+  };
+
   // a version without a verified SBOM, said so, for the SBOM's and advisories' sections
   const noSbom = (a, b) => [a, b].filter((v) => !v.sbom).map((v) => `<code>${esc(v.version)}</code>`).join(" and ");
 
@@ -363,10 +399,11 @@
       ].join("");
       counts.hidden = false;
       result.innerHTML = `
-        ${section("compare-breaking", "Breaking changes", breaking, "Nothing removed or changed, and the same licenses: a component using the earlier version works with this one.")}
+        ${section("compare-breaking", "Breaking changes", breaking, "Nothing removed or changed, the same licenses, and no feature newly required: a component using the earlier version works with this one.")}
         ${section("compare-cautions", "Cautions", cautions, "Nothing added, and no dependency's new major or minor version.")}
         ${section("compare-other", "Other changes", notes, "No deprecations, and the same dependencies.")}
         ${sizeSection(old, now)}
+        ${old.kind === "component" || now.kind === "component" ? featuresSection(old, now) : ""}
         ${old.sbom || now.sbom ? sbomSection(old, now) + advisoriesSection(old, now) : ""}
         <section class="compare-section" id="compare-wit">
           <h2>WIT</h2>

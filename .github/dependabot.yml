@@ -4,6 +4,18 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+  # the Wasmtime release the feature table is checked through, a major version each, which the
+  # Wasmtime workflow compares with the one before it; minor and patch releases change no features
+  - package-ecosystem: cargo
+    directory: "/.config/wasmtime"
+    schedule:
+      interval: weekly
+    versioning-strategy: increase
+    ignore:
+      - dependency-name: wasmtime-cli
+        update-types:
+          - version-update:semver-minor
+          - version-update:semver-patch
   - package-ecosystem: rust-toolchain
     directory: "/"
     schedule:

@@ -34,7 +34,7 @@
 
 <script type="application/json" id="compare-versions">{{ versions|tojson }}</script>
 
-<div class="compare-result" data-compare-result aria-live="polite">
+<div class="compare-result" data-compare-result data-wasmtime-checked="{{ wasmtime_checked }}" aria-live="polite">
   <noscript><p class="notice">Comparing versions needs JavaScript. Each version's page lists its interfaces and WIT.</p></noscript>
 </div>
 <script src="/diff.js?v={{ assets.diff }}" defer></script>

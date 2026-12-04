@@ -343,6 +343,38 @@ fn github_message(response: Response) -> String {
         .unwrap_or_default()
 }
 
+/// An error for a response that's GitHub's rate limit run out, which answers 403 or 429 with no
+/// requests remaining, rather than a resource that can't be read: saying when it resets, and,
+/// without a token, that one raises it.
+fn rate_limited(response: &Response, token: bool) -> Result<()> {
+    let limited = matches!(
+        response.status(),
+        StatusCode::FORBIDDEN | StatusCode::TOO_MANY_REQUESTS
+    ) && response
+        .headers()
+        .get("x-ratelimit-remaining")
+        .is_some_and(|remaining| remaining == "0");
+    if !limited {
+        return Ok(());
+    }
+    let reset = response
+        .headers()
+        .get("x-ratelimit-reset")
+        .and_then(|reset| reset.to_str().ok()?.parse::<i64>().ok())
+        .and_then(|reset| chrono::DateTime::from_timestamp(reset, 0))
+        .map(|reset| format!(" until {}", reset.format("%H:%M UTC")))
+        .unwrap_or_default();
+    let hint = if token {
+        ""
+    } else {
+        "; set GITHUB_TOKEN, e.g. to `gh auth token`, for a higher limit"
+    };
+    bail!(
+        "GET {}: GitHub's API rate limit is used up{reset}{hint}",
+        response.url()
+    )
+}
+
 /// The few GitHub API calls discovery needs.
 pub struct GitHub {
     client: Client,
@@ -366,6 +398,7 @@ impl GitHub {
             request = request.header(AUTHORIZATION, format!("Bearer {token}"));
         }
         let response = request.send()?;
+        rate_limited(&response, self.token.is_some())?;
         match response.status() {
             StatusCode::NOT_FOUND
             | StatusCode::FORBIDDEN
@@ -393,6 +426,7 @@ impl GitHub {
                 request = request.header(AUTHORIZATION, format!("Bearer {token}"));
             }
             let response = request.send()?;
+            rate_limited(&response, self.token.is_some())?;
             match response.status() {
                 StatusCode::NOT_FOUND | StatusCode::FORBIDDEN | StatusCode::UNAUTHORIZED => {
                     return Ok(None);

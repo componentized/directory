@@ -161,6 +161,23 @@ footer.site .footer-legal { grid-column: 1 / -1; max-width: none; margin: 8px 0 
 /* a pre-release, in the color of a caution, as the compare view counts them */
 .badge.pre { color: var(--interface); background: var(--interface-soft); border: 1px solid transparent; }
 
+/* the component model features a component requires: each by its emoji and name, what it is, and
+   how Wasmtime supports it, under the Wasmtime release that supports them all */
+.features { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 12px; }
+.feature { display: grid; gap: 2px; }
+.feature-name { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.feature-emoji { font-size: 1rem; line-height: 1; }
+.feature-wasmtime, .features-source { font-size: 0.85rem; }
+/* a flag to pass Wasmtime, a chip in the text's color and at its size, set apart from the dim
+   line around it, its copy button beside it; held in a span of its own, so the button's row is the
+   flag's alone rather than the line's */
+.flag, .flag.copy-line { display: inline-flex; align-items: baseline; gap: 2px; vertical-align: baseline; }
+/* the flag's text sits on the line's baseline, the flex row's baseline being the flag's; the
+   button, out of that alignment, centered beside it */
+.flag > .copy { align-self: center; }
+.flag code { font-size: 1em; color: var(--text); background: var(--code-bg); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; white-space: nowrap; }
+#features h3 { margin: 16px 0 8px; }
+
 .filters { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
 .filters input { flex: 1 1 220px; width: auto; }
 .filters select { width: auto; }

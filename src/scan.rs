@@ -92,7 +92,7 @@ pub fn run(options: &Options) -> Result<()> {
     scanner.dependencies()?;
     // a partial scan, e.g. of a repository that just published, leaves them to the next full scan
     if options.only.is_empty() {
-        scanner.backfill_parts()?;
+        scanner.backfill_components()?;
         scanner.backfill_signatures()?;
         scanner.backfill_sboms()?;
     }
@@ -561,33 +561,36 @@ impl Scanner<'_> {
         Ok(())
     }
 
-    /// Reads the nested components of each indexed component that hasn't recorded them, and how a
-    /// composition's are wired together, for one indexed before scans did, from its wasm layer,
-    /// fetched again.
-    fn backfill_parts(&mut self) -> Result<()> {
+    /// Reads what each indexed component that hasn't recorded it was indexed before scans read,
+    /// from its wasm layer, fetched again, once for all of it: its nested components, how a
+    /// composition's are wired together, and the component model features it requires.
+    fn backfill_components(&mut self) -> Result<()> {
         let stored = data::load(&self.options.root)?;
         let mut backfilled = 0;
         for stored in stored {
             let metadata = &stored.metadata;
             let composed = |parts: &[data::Part]| parts.iter().any(|p| p.code);
-            let read = match &metadata.parts {
+            let read_parts = match &metadata.parts {
                 None => true,
                 Some(parts) => composed(parts) && metadata.wiring.is_none(),
             };
-            if metadata.kind != data::Kind::Component || !read {
+            let read_features = metadata.features.is_none() || metadata.wasm_features.is_none();
+            if metadata.kind != data::Kind::Component || !(read_parts || read_features) {
                 continue;
             }
             let oci = &metadata.oci;
-            let composition = self
+            let read = self
                 .oci
                 .blob(&oci.registry, &oci.repository, &oci.layer_digest)
                 .context("fetching the wasm layer")
-                .and_then(|wasm| decode::composition(&wasm));
-            match composition {
-                Ok((parts, wiring)) => {
+                .and_then(|wasm| Ok((decode::composition(&wasm)?, decode::features(&wasm)?)));
+            match read {
+                Ok(((parts, wiring), (features, wasm_features))) => {
                     let mut metadata = metadata.clone();
                     metadata.parts = Some(parts);
                     metadata.wiring = wiring;
+                    metadata.features = Some(features);
+                    metadata.wasm_features = Some(wasm_features);
                     data::write(&self.options.root, &metadata, &stored.wit)?;
                     backfilled += 1;
                 }
@@ -595,7 +598,7 @@ impl Scanner<'_> {
             }
         }
         if backfilled > 0 {
-            eprintln!("read the nested components of {backfilled} indexed versions");
+            eprintln!("read the nested components and features of {backfilled} indexed versions");
         }
         Ok(())
     }
@@ -852,12 +855,13 @@ impl Scanner<'_> {
             None => None,
         };
 
-        let (parts, wiring) = match decoded.kind {
+        let (parts, wiring, features, wasm_features) = match decoded.kind {
             data::Kind::Component => {
                 let (parts, wiring) = decode::composition(&wasm)?;
-                (Some(parts), wiring)
+                let (features, wasm_features) = decode::features(&wasm)?;
+                (Some(parts), wiring, Some(features), Some(wasm_features))
             }
-            data::Kind::Interface => (None, None),
+            data::Kind::Interface => (None, None, None, None),
         };
         let metadata = Metadata {
             package,
@@ -874,6 +878,8 @@ impl Scanner<'_> {
             release: None,
             parts,
             wiring,
+            features,
+            wasm_features,
             sbom,
             indexed_at: chrono::Utc::now().to_rfc3339_opts(chrono::SecondsFormat::Secs, true),
         };
