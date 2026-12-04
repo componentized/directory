@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-method-readonly",
     "tag": "0.1.2-dev",
-    "digest": "sha256:52cc39c889e913a8aadb2772cda55d275c75e84334ad5d2fa615a0e5a8a9a95a",
+    "digest": "sha256:2b754d83df8189af61bab74541b225546749caa43a674441a931062963919421",
     "layer_digest": "sha256:c56f8be2f701746c572d5342e9a325715d60e9ef11c57ab3725d9d3c6e388d8a",
     "size": 52775,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4186382612
+      "log_index": 4239725945
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-method-readonly",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:c702a58ad996f4c15ea41f8bae4faef21070af975f46c762ccf54e387f324d46",
+    "digest": "sha256:d12b6b0078db085851235a3f4a3d8f4485d7ef92ddbb1e5b42a67cc957a2b43e",
     "layer_digest": "sha256:1112aa435c22980315cde6ba0b13b8376f83507fac46edd7ed7ca223387ac7e6",
     "size": 174847,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4186383218
+      "log_index": 4239729044
     }
   },
-  "created": "2026-11-30T01:52:18.603094382Z",
+  "created": "2026-12-04T00:36:24.434115208Z",
   "annotations": {
     "org.opencontainers.image.description": "HTTP latch that denies every request method except GET, HEAD, QUERY and OPTIONS.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "c280ed01ce6bbedfaa571ee35ea968726455d11f",
+    "org.opencontainers.image.revision": "7115eae0985890ca33cf9ec280e4f08efca69759",
     "org.opencontainers.image.source": "https://github.com/componentized/http.git",
     "org.opencontainers.image.title": "componentized:http-latch-method-readonly",
-    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/c280ed01ce6bbedfaa571ee35ea968726455d11f/components/latch-method-readonly",
+    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/7115eae0985890ca33cf9ec280e4f08efca69759/components/latch-method-readonly",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -116,7 +116,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/http",
     "git_ref": "refs/heads/main",
-    "log_index": 4186382843
+    "log_index": 4239726941
   },
-  "indexed_at": "2026-11-30T02:01:25Z"
+  "indexed_at": "2026-12-04T01:01:09Z"
 }
