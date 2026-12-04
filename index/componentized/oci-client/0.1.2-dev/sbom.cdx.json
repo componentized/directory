@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "9ed020e046893e8419b15775386a15ef0227556dd026796268a1f546cd7cec80"
+          "content": "abef8b463ec3373a667036f1608788db509240ccf688f15906c364dab7235a71"
         }
       ],
       "name": "componentized:oci-internal-client",
@@ -1866,7 +1866,7 @@
           "name": "RustCrypto Developers"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#sha2@0.11.2",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#sha2@0.11.3",
       "description": "Pure Rust implementation of the SHA-2 hash function family including SHA-224, SHA-256, SHA-384, and SHA-512. ",
       "externalReferences": [
         {
@@ -1881,7 +1881,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27"
+          "content": "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
         }
       ],
       "licenses": [
@@ -1890,10 +1890,10 @@
         }
       ],
       "name": "sha2",
-      "purl": "pkg:cargo/sha2@0.11.2",
+      "purl": "pkg:cargo/sha2@0.11.3",
       "scope": "required",
       "type": "library",
-      "version": "0.11.2"
+      "version": "0.11.3"
     },
     {
       "authors": [
@@ -2972,7 +2972,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#httpdate@1.0.3",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
-        "registry+https://github.com/rust-lang/crates.io-index#sha2@0.11.2",
+        "registry+https://github.com/rust-lang/crates.io-index#sha2@0.11.3",
         "registry+https://github.com/rust-lang/crates.io-index#time@0.3.55",
         "registry+https://github.com/rust-lang/crates.io-index#url@2.5.9",
         "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.63.0"
@@ -3286,7 +3286,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.5",
         "registry+https://github.com/rust-lang/crates.io-index#digest@0.11.3"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#sha2@0.11.2"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#sha2@0.11.3"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#slab@0.4.12"
@@ -3533,19 +3533,19 @@
       "description": "OCI image client component.",
       "externalReferences": [
         {
-          "comment": "revision 58d5631b20ec50838c50301a36b35ee6cb9cea81",
+          "comment": "revision 49e389dd0bf68eb84a438fb97b68399301e04882",
           "type": "vcs",
           "url": "https://github.com/componentized/oci.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/oci/tree/58d5631b20ec50838c50301a36b35ee6cb9cea81/components/client"
+          "url": "https://github.com/componentized/oci/tree/49e389dd0bf68eb84a438fb97b68399301e04882/components/client"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8aea93a4bde530d6218bf07a37c786169ecfbf5db3acde8b467be327b3858b42"
+          "content": "70f218c4475a2c2a178445e6300c2573a5ac3ae463b35981602b257c73c31cd2"
         }
       ],
       "licenses": [
@@ -3554,11 +3554,11 @@
         }
       ],
       "name": "componentized:oci-client",
-      "purl": "pkg:oci/client@sha256%3A79d15b430e37f9651b2c9ab4b4ff64bbfabf949ad02c1f180bf75a7dda4ead19?repository_url=ghcr.io/componentized/oci/client&tag=0.1.2-dev",
+      "purl": "pkg:oci/client@sha256%3Ad29fb8e0eead650aed7a4f083b1dd038845eb945ae1dbd603189d6f3dde38468?repository_url=ghcr.io/componentized/oci/client&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-11-30T15:59:15Z",
+    "timestamp": "2026-12-04T13:51:22Z",
     "tools": {
       "components": [
         {

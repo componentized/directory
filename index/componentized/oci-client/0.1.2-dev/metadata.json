@@ -7,24 +7,24 @@
     "registry": "ghcr.io",
     "repository": "componentized/oci/client",
     "tag": "0.1.2-dev",
-    "digest": "sha256:79d15b430e37f9651b2c9ab4b4ff64bbfabf949ad02c1f180bf75a7dda4ead19",
-    "layer_digest": "sha256:8aea93a4bde530d6218bf07a37c786169ecfbf5db3acde8b467be327b3858b42",
-    "size": 555552,
+    "digest": "sha256:d29fb8e0eead650aed7a4f083b1dd038845eb945ae1dbd603189d6f3dde38468",
+    "layer_digest": "sha256:70f218c4475a2c2a178445e6300c2573a5ac3ae463b35981602b257c73c31cd2",
+    "size": 555553,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/oci/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/oci",
       "git_ref": "refs/heads/main",
-      "log_index": 4190035081
+      "log_index": 4253213346
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/oci/client",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:955545b2f9e3dd2d1f1196dde00381ebb72db26d496fe27f98f26918e1a2f0f8",
-    "layer_digest": "sha256:e73d2cbbca6443a4fd3eeb6c7afe6c26129482017d8041af9e183a65519bb17c",
+    "digest": "sha256:fd4dfe265bf40cd1a5ba022cf7c0061ab914977d4baea41bb088d6e7d3130759",
+    "layer_digest": "sha256:91c1f90633db89d026e97ac769f1344c7c11be1fcbafaebb88b55da9099b6afd",
     "size": 6311147,
     "signature": {
       "status": "verified",
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/oci",
       "git_ref": "refs/heads/main",
-      "log_index": 4190036255
+      "log_index": 4253213982
     }
   },
-  "created": "2026-11-30T16:03:49.191956135Z",
+  "created": "2026-12-04T13:56:37.390939448Z",
   "annotations": {
     "org.opencontainers.image.description": "OCI image client component.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "58d5631b20ec50838c50301a36b35ee6cb9cea81",
+    "org.opencontainers.image.revision": "49e389dd0bf68eb84a438fb97b68399301e04882",
     "org.opencontainers.image.source": "https://github.com/componentized/oci.git",
     "org.opencontainers.image.title": "componentized:oci-client",
-    "org.opencontainers.image.url": "https://github.com/componentized/oci/tree/58d5631b20ec50838c50301a36b35ee6cb9cea81/components/client",
+    "org.opencontainers.image.url": "https://github.com/componentized/oci/tree/49e389dd0bf68eb84a438fb97b68399301e04882/components/client",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -74,8 +74,8 @@
       "code": true
     },
     {
-      "digest": "sha256:9ed020e046893e8419b15775386a15ef0227556dd026796268a1f546cd7cec80",
-      "size": 548410,
+      "digest": "sha256:abef8b463ec3373a667036f1608788db509240ccf688f15906c364dab7235a71",
+      "size": 548411,
       "code": true
     }
   ],
@@ -133,7 +133,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/oci",
     "git_ref": "refs/heads/main",
-    "log_index": 4190035545
+    "log_index": 4253213522
   },
-  "indexed_at": "2026-11-30T16:05:34Z"
+  "indexed_at": "2026-12-04T13:58:37Z"
 }
