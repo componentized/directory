@@ -223,6 +223,18 @@ pub struct Metadata {
     /// their own. `None` for any other, and until a scan reads it.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub wiring: Option<Wiring>,
+    /// The component model features a component requires, which a runtime must support to run
+    /// it, e.g. `async`, as [`crate::decode::FEATURES`] names them, those of the components nested
+    /// in it among them. Empty for one that requires none, and `None` for a WIT package, and until
+    /// a scan reads them, which for a version indexed before it did means fetching its wasm layer
+    /// again.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub features: Option<Vec<String>>,
+    /// The core WebAssembly features a component's modules require, e.g. `simd`, as
+    /// [`crate::decode::CORE_FEATURES`] names them, standard ones among them, e.g. `bulk-memory`.
+    /// `None` for a WIT package, and until a scan reads them, as [`Metadata::features`].
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub wasm_features: Option<Vec<String>>,
     /// The image's software bill of materials, a CycloneDX attestation, checked once, when a scan
     /// first sees the image. `None` until it's checked, e.g. by a scan without cosign. A verified
     /// one is kept beside the metadata, in [`SBOM_FILE`].

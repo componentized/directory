@@ -6,6 +6,7 @@ mod api;
 mod config;
 mod data;
 mod decode;
+mod features;
 mod http;
 mod icons;
 mod license;

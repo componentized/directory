@@ -45,9 +45,33 @@ pub struct Api {
     /// Its own license, an SPDX expression, e.g. `Apache-2.0`, when it says one.
     #[serde(skip_serializing_if = "Option::is_none")]
     pub license: Option<String>,
+    /// The component model features a component requires, e.g. `async`, and the core
+    /// WebAssembly features its modules do, e.g. `simd`, as the index records them. `None` for a
+    /// WIT package, and for a component a scan hasn't read them of.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub features: Option<Vec<String>>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub wasm_features: Option<Vec<String>>,
+    /// Those of its core features that are standard, and always on in Wasmtime, e.g.
+    /// `bulk-memory`, which any runtime is expected to support.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub baseline_features: Vec<String>,
+    /// The Wasmtime releases that support its features, of those read. `None` for a WIT package,
+    /// and for a component Wasmtime doesn't support a feature of.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub wasmtime: Option<WasmtimeReleases>,
     /// What its verified SBOM lists, and the advisories of it. None for a version without one.
     #[serde(skip_serializing_if = "Option::is_none")]
     pub sbom: Option<Sbom>,
+}
+
+/// The first Wasmtime releases that support a component's features, as
+/// [`crate::features::wasmtime_releases`] has them: with flags, `0` for every release, and
+/// without, `None` when none does.
+#[derive(Serialize)]
+pub struct WasmtimeReleases {
+    pub with_flags: u32,
+    pub without_flags: Option<u32>,
 }
 
 /// What a version's verified SBOM lists, for a compare page to tell what was added, removed or

@@ -965,6 +965,82 @@ fn commit_url(web: &str, revision: &str) -> Option<String> {
         .then(|| format!("{web}/commit/{revision}"))
 }
 
+/// The features a component requires, those of the component model and those of core
+/// WebAssembly, each as Wasmtime supports it, and the Wasmtime release that supports them all,
+/// with the flags the latest still needs. The core features Wasmtime has always had on, e.g.
+/// `bulk-memory`, are named together, apart from the rest. A feature the index records that's no
+/// longer known is listed by its name.
+fn features_view(component: &[String], core: Option<&[String]>) -> minijinja::Value {
+    // the core features of a version a scan hasn't read them of yet
+    let core_read = core.is_some();
+    let core = core.unwrap_or_default();
+    use crate::features::{self, ALWAYS, Feature};
+    let view = |f: &Feature| {
+        ctx! {
+            name => f.name,
+            emoji => f.emoji,
+            summary => f.summary,
+            status => f.status.label(),
+            status_title => f.status.title(),
+            settled => f.status.settled(),
+            wasmtime => f.wasmtime.map(|w| ctx! {
+                flag => w.flag,
+                // `ALWAYS` said as none, for every release
+                since => (w.since != ALWAYS).then_some(w.since),
+                on => w.default_since.is_some(),
+                default_since => w.default_since.filter(|d| *d != ALWAYS),
+                earlier => w.earlier.map(|(flag, until)| ctx! { flag, until }),
+            }),
+        }
+    };
+    let component_known: Vec<_> = component
+        .iter()
+        .map(|name| (name, features::component_feature(name)))
+        .collect();
+    let core_known: Vec<_> = core
+        .iter()
+        .map(|name| (name, features::core_feature(name)))
+        .collect();
+    let unknown = |(name, f): &(&String, Option<&'static Feature>)| match f {
+        Some(f) => view(f),
+        None => ctx! { name => name.as_str() },
+    };
+    // standard, and always on in Wasmtime, whatever the release
+    let always = |f: &Option<&'static Feature>| f.is_some_and(|f| f.baseline());
+    let all: Option<Vec<&Feature>> = component_known
+        .iter()
+        .chain(&core_known)
+        .map(|(_, f)| *f)
+        .collect();
+    // the first releases that support them all, with flags and without, `ALWAYS` said as none
+    let wasmtime =
+        all.as_deref()
+            .and_then(features::wasmtime_releases)
+            .map(|(with_flags, without_flags)| {
+                ctx! {
+                    with_flags => (with_flags != ALWAYS).then_some(with_flags),
+                    // whether any release runs it without flags, and from which
+                    no_flags => without_flags.is_some(),
+                    without_flags => without_flags.filter(|r| *r != ALWAYS),
+                }
+            });
+    ctx! {
+        component => component_known.iter().map(unknown).collect::<Vec<_>>(),
+        core => core_known.iter().filter(|(_, f)| !always(f)).map(unknown).collect::<Vec<_>>(),
+        baseline => core_known
+            .iter()
+            .filter(|(_, f)| always(f))
+            .map(unknown)
+            .collect::<Vec<_>>(),
+        wasmtime,
+        core_read,
+        explainer => features::EXPLAINER,
+        proposals => features::PROPOSALS,
+        earliest => features::EARLIEST,
+        latest => features::latest(),
+    }
+}
+
 /// A link to a GitHub release, labeled with its tag, e.g. `v0.3.1` for
 /// `https://github.com/componentized/logging/releases/tag/v0.3.1`.
 fn release_link(url: &str) -> minijinja::Value {
@@ -3491,6 +3567,10 @@ impl Site {
             interfaces,
             imports,
             exports,
+            // the component model features it requires, and the Wasmtime that runs it
+            features => meta.features.as_deref().map(|component| {
+                features_view(component, meta.wasm_features.as_deref())
+            }),
             // the worlds a component implements, its imports among theirs, its exports theirs
             compatible_worlds => self.compatible_worlds(index),
             // a version depends on one version of a package, or now and then on two, e.g. of
@@ -3838,6 +3918,35 @@ impl Site {
                 .annotation("licenses")
                 .map(str::to_string)
                 .or_else(|| sbom_licenses(&entry.sbom.as_ref()?["metadata"]["component"])),
+            features: entry.meta.features.clone(),
+            wasm_features: entry.meta.wasm_features.clone(),
+            baseline_features: entry
+                .meta
+                .wasm_features
+                .iter()
+                .flatten()
+                .filter(|n| crate::features::core_feature(n).is_some_and(|f| f.baseline()))
+                .cloned()
+                .collect(),
+            wasmtime: entry.meta.features.as_ref().and_then(|component| {
+                let all: Option<Vec<_>> = component
+                    .iter()
+                    .map(|n| crate::features::component_feature(n))
+                    .chain(
+                        entry
+                            .meta
+                            .wasm_features
+                            .iter()
+                            .flatten()
+                            .map(|n| crate::features::core_feature(n)),
+                    )
+                    .collect();
+                let (with_flags, without_flags) = crate::features::wasmtime_releases(&all?)?;
+                Some(api::WasmtimeReleases {
+                    with_flags,
+                    without_flags,
+                })
+            }),
             sbom: self.api_sbom(index),
         }
     }
@@ -4061,6 +4170,12 @@ impl Site {
             },
             versions,
             latest => entry.meta.version,
+            // the Wasmtime releases checked for the features it supports
+            wasmtime_checked => format!(
+                "{} through {}",
+                crate::features::EARLIEST,
+                crate::features::latest()
+            ),
         })
     }
 
@@ -4546,6 +4661,8 @@ mod tests {
             release: None,
             parts: None,
             wiring: None,
+            features: None,
+            wasm_features: None,
             sbom: None,
             indexed_at: "2026-11-11T00:00:00Z".to_string(),
         }
@@ -5137,6 +5254,52 @@ mod tests {
         assert_eq!(site.api(0).license.as_deref(), Some("Apache-2.0"));
         let site = Site::new(vec![entry(None)]);
         assert!(site.api(0).license.is_none());
+    }
+
+    #[test]
+    fn writes_a_version_s_features_for_comparing() {
+        let entry = |features: Option<&[&str]>, wasm_features: Option<&[&str]>| {
+            let mut meta = metadata("a:pkg", "0.1.0", Kind::Component, Origin::Release);
+            let names = |l: &[&str]| l.iter().map(|n| n.to_string()).collect::<Vec<_>>();
+            meta.features = features.map(names);
+            meta.wasm_features = wasm_features.map(names);
+            let mut resolve = Resolve::new();
+            let pkg = resolve
+                .push_str("package.wit", "package a:pkg@0.1.0;\n")
+                .unwrap();
+            Entry {
+                meta,
+                nested: false,
+                sbom: None,
+                resolve,
+                pkg,
+            }
+        };
+        // its features, the standard ones Wasmtime always has on apart, and the Wasmtime
+        // releases that support them
+        let site = Site::new(vec![entry(
+            Some(&["async"]),
+            Some(&["bulk-memory", "exceptions"]),
+        )]);
+        let api = site.api(0);
+        assert_eq!(api.features.as_deref(), Some(&["async".to_string()][..]));
+        assert_eq!(api.baseline_features, ["bulk-memory"]);
+        let wasmtime = api.wasmtime.unwrap();
+        assert_eq!(
+            (wasmtime.with_flags, wasmtime.without_flags),
+            (39, Some(47))
+        );
+        // none read yet, nor for one Wasmtime doesn't support
+        assert!(site_api(entry(None, None)).wasmtime.is_none());
+        assert!(
+            site_api(entry(Some(&["values"]), Some(&[])))
+                .wasmtime
+                .is_none()
+        );
+    }
+
+    fn site_api(entry: Entry) -> api::Api {
+        Site::new(vec![entry]).api(0)
     }
 
     #[test]

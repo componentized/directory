@@ -690,6 +690,92 @@ pub fn wiring(wasm: &[u8]) -> Result<crate::data::Wiring> {
     Ok(wiring)
 }
 
+/// The component model features, gated in the explainer, e.g. 🔀 async, that a runtime must
+/// support to run a component, by the names the index records them by, e.g. `async`. Each is
+/// named as the explainer's gate is, and checked by `wasmparser`'s flag of it.
+pub const FEATURES: &[(&str, wasmparser::WasmFeatures)] = {
+    use wasmparser::WasmFeatures as F;
+    &[
+        ("async", F::CM_ASYNC),
+        ("async-stackful", F::CM_ASYNC_STACKFUL),
+        ("more-async-builtins", F::CM_MORE_ASYNC_BUILTINS),
+        ("error-context", F::CM_ERROR_CONTEXT),
+        ("forward", F::CM_FORWARD),
+        ("threading", F::CM_THREADING),
+        ("gc", F::CM_GC),
+        ("64", F::CM64),
+        ("fixed-length-lists", F::CM_FIXED_LENGTH_LISTS),
+        ("map", F::CM_MAP),
+        ("values", F::CM_VALUES),
+        ("nested-names", F::CM_NESTED_NAMES),
+        ("implements", F::CM_IMPLEMENTS),
+        ("canon-names", F::CM_CANON_NAMES),
+        ("accessors", F::CM_ACCESSORS),
+    ]
+};
+
+/// The core WebAssembly features, standard and proposed, that a runtime must support to run a
+/// component's core modules, by the names the index records them by, e.g. `simd`, each the
+/// proposal's, and checked by `wasmparser`'s flag of it. Those that aren't proposals, e.g.
+/// `wasmparser`'s `floats`, are left out, and the part of a proposal another one shares, e.g. the
+/// overlong `call_indirect` of reference types, is checked with its proposal.
+pub const CORE_FEATURES: &[(&str, wasmparser::WasmFeatures)] = {
+    use wasmparser::WasmFeatures as F;
+    &[
+        ("mutable-global", F::MUTABLE_GLOBAL),
+        ("saturating-float-to-int", F::SATURATING_FLOAT_TO_INT),
+        ("sign-extension", F::SIGN_EXTENSION),
+        ("multi-value", F::MULTI_VALUE),
+        ("bulk-memory", F::BULK_MEMORY),
+        ("reference-types", F::REFERENCE_TYPES),
+        ("simd", F::SIMD),
+        ("relaxed-simd", F::RELAXED_SIMD),
+        ("tail-call", F::TAIL_CALL),
+        ("extended-const", F::EXTENDED_CONST),
+        ("multi-memory", F::MULTI_MEMORY),
+        ("memory64", F::MEMORY64),
+        ("function-references", F::FUNCTION_REFERENCES),
+        ("gc", F::GC),
+        ("exceptions", F::EXCEPTIONS),
+        ("legacy-exceptions", F::LEGACY_EXCEPTIONS),
+        ("threads", F::THREADS),
+        ("shared-everything-threads", F::SHARED_EVERYTHING_THREADS),
+        ("wide-arithmetic", F::WIDE_ARITHMETIC),
+        ("custom-page-sizes", F::CUSTOM_PAGE_SIZES),
+        ("compact-imports", F::COMPACT_IMPORTS),
+        ("stack-switching", F::STACK_SWITCHING),
+        ("memory-control", F::MEMORY_CONTROL),
+        ("custom-descriptors", F::CUSTOM_DESCRIPTORS),
+        ("acquire-release-atomics", F::ACQUIRE_RELEASE_ATOMICS),
+        ("multibyte-array-access", F::MULTIBYTE_ARRAY_ACCESS),
+    ]
+};
+
+/// The features a component requires: those of the component model, of [`FEATURES`], and those
+/// of core WebAssembly, of [`CORE_FEATURES`], each in their order. A feature is required when it
+/// doesn't validate without it: it's validated with every feature, and then without each one in
+/// turn, so a feature it uses, here or in a component or module nested in it, fails validation
+/// without it. A component that doesn't validate with every feature is an error.
+pub fn features(wasm: &[u8]) -> Result<(Vec<String>, Vec<String>)> {
+    use wasmparser::{Validator, WasmFeatures};
+    let all = WasmFeatures::all();
+    Validator::new_with_features(all)
+        .validate_all(wasm)
+        .context("validating the component")?;
+    let required = |table: &[(&str, WasmFeatures)]| -> Vec<String> {
+        table
+            .iter()
+            .filter(|(_, flag)| {
+                Validator::new_with_features(all.difference(*flag))
+                    .validate_all(wasm)
+                    .is_err()
+            })
+            .map(|(name, _)| name.to_string())
+            .collect()
+    };
+    Ok((required(FEATURES), required(CORE_FEATURES)))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1042,5 +1128,95 @@ package componentized:http@0.1.0 {
         );
         let mut again = Resolve::default();
         again.push_str("world.wit", &decoded.wit).unwrap();
+    }
+
+    /// A component of a world, its core module a dummy that does nothing.
+    fn component_of(wit: &str) -> Vec<u8> {
+        let mut resolve = Resolve::default();
+        let pkg = resolve.push_str("component.wit", wit).unwrap();
+        let world = resolve.select_world(&[pkg], None).unwrap();
+        let mut module =
+            wit_component::dummy_module(&resolve, world, wit_parser::ManglingAndAbi::Standard32);
+        wit_component::embed_component_metadata(
+            &mut module,
+            &resolve,
+            world,
+            wit_component::StringEncoding::UTF8,
+            false,
+        )
+        .unwrap();
+        wit_component::ComponentEncoder::default()
+            .module(&module)
+            .unwrap()
+            .validate(true)
+            .encode()
+            .unwrap()
+    }
+
+    #[test]
+    fn component_model_features_a_component_requires() {
+        // none, for a component of the component model's first release
+        let plain =
+            component_of("package a:b;\nworld w {\n  export run: func(s: string) -> u32;\n}\n");
+        assert_eq!(features(&plain).unwrap().0, Vec::<String>::new());
+        // 🔀 async, for an async function, or a stream
+        let lifted = component_of("package a:b;\nworld w {\n  export run: async func();\n}\n");
+        assert_eq!(features(&lifted).unwrap().0, ["async"]);
+        let streams =
+            component_of("package a:b;\nworld w {\n  export read: func() -> stream<u8>;\n}\n");
+        assert_eq!(features(&streams).unwrap().0, ["async"]);
+        // what isn't a component that validates is an error
+        assert!(features(b"\0asm\x0d\0\x01\0garbage").is_err());
+    }
+
+    #[test]
+    fn core_features_a_module_requires() {
+        use wasm_encoder::{
+            CodeSection, Function, FunctionSection, Instruction, MemArg, MemorySection, MemoryType,
+            Module, TypeSection, ValType,
+        };
+        // a function that copies memory, of bulk memory, and sign-extends a byte, of
+        // sign-extension, and loads a vector, of SIMD
+        let mut module = Module::new();
+        let mut types = TypeSection::new();
+        types.ty().function([ValType::I32], [ValType::I32]);
+        module.section(&types);
+        let mut functions = FunctionSection::new();
+        functions.function(0);
+        module.section(&functions);
+        let mut memories = MemorySection::new();
+        memories.memory(MemoryType {
+            minimum: 1,
+            maximum: None,
+            memory64: false,
+            shared: false,
+            page_size_log2: None,
+        });
+        module.section(&memories);
+        let mut code = CodeSection::new();
+        let mut f = Function::new([]);
+        f.instruction(&Instruction::I32Const(0))
+            .instruction(&Instruction::I32Const(0))
+            .instruction(&Instruction::I32Const(0))
+            .instruction(&Instruction::MemoryCopy {
+                src_mem: 0,
+                dst_mem: 0,
+            })
+            .instruction(&Instruction::I32Const(0))
+            .instruction(&Instruction::V128Load(MemArg {
+                offset: 0,
+                align: 4,
+                target: wasm_encoder::MemArgTarget::Memory(0),
+                ordering: None,
+            }))
+            .instruction(&Instruction::Drop)
+            .instruction(&Instruction::LocalGet(0))
+            .instruction(&Instruction::I32Extend8S)
+            .instruction(&Instruction::End);
+        code.function(&f);
+        module.section(&code);
+        let (component, core) = features(&module.finish()).unwrap();
+        assert!(component.is_empty());
+        assert_eq!(core, ["sign-extension", "bulk-memory", "simd"]);
     }
 }

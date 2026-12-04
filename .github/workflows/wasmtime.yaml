@@ -1,0 +1,77 @@
+name: Wasmtime
+
+# A pull request that moves the Wasmtime release the feature table is checked through, the major
+# version of `wasmtime-cli` in .config/wasmtime/Cargo.toml, as Dependabot's do: compares each new
+# release with the one before it, from Wasmtime's source, and reports what changed in the job's
+# summary. When a release changed nothing the table tracks, the pull request can merge as it is,
+# and the site then says the table is checked through it. When it changed something, the check
+# fails until src/features.rs is updated in the pull request, or the `wasmtime-checked` label says
+# a person read the report and nothing in the table needs to change. See CONTRIBUTING.md.
+
+on:
+  pull_request:
+    paths:
+      - .config/wasmtime/Cargo.toml
+    # labeled and unlabeled, for `wasmtime-checked`
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Compare the new releases
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          CHECKED: ${{ contains(github.event.pull_request.labels.*.name, 'wasmtime-checked') }}
+        run: |
+          # the major version of wasmtime-cli a manifest pins, e.g. 51 for `wasmtime-cli = "51"`
+          pinned() {
+            sed -n 's/^wasmtime-cli = "[\^=~]*\([0-9][0-9]*\).*/\1/p' | head -1
+          }
+          before=$( git show "${BASE_SHA}:.config/wasmtime/Cargo.toml" | pinned )
+          after=$( pinned < .config/wasmtime/Cargo.toml )
+          if [ -z "${before}" ] || [ -z "${after}" ] ; then
+            echo "::error::.config/wasmtime/Cargo.toml doesn't pin a major version of wasmtime-cli"
+            exit 1
+          fi
+          if [ "${after}" -le "${before}" ] ; then
+            echo "Wasmtime ${before} to ${after}: no new release to compare" >> "${GITHUB_STEP_SUMMARY}"
+            exit 0
+          fi
+
+          report="${RUNNER_TEMP}/report.txt"
+          : > "${report}"
+          # each release in turn, for Dependabot skipping one
+          for (( release = before + 1 ; release <= after ; release++ )) ; do
+            scripts/wasmtime-features.sh "${release}" >> "${report}"
+          done
+          {
+            echo "## Wasmtime ${before} to ${after}"
+            echo
+            echo '```diff'
+            cat "${report}"
+            echo '```'
+          } >> "${GITHUB_STEP_SUMMARY}"
+          cat "${report}"
+
+          # a change is a line the comparison added or removed
+          if ! grep -q '^[-+]' "${report}" ; then
+            echo "Wasmtime ${after} changed nothing the feature table tracks" >> "${GITHUB_STEP_SUMMARY}"
+            exit 0
+          fi
+          if ! git diff --quiet "${BASE_SHA}" HEAD -- src/features.rs ; then
+            echo "src/features.rs is updated for the changes" >> "${GITHUB_STEP_SUMMARY}"
+            exit 0
+          fi
+          if [ "${CHECKED}" = "true" ] ; then
+            echo "The wasmtime-checked label says nothing in the feature table needs to change" >> "${GITHUB_STEP_SUMMARY}"
+            exit 0
+          fi
+          echo "::error::Wasmtime ${after} changed what the feature table tracks: update src/features.rs in this pull request, as CONTRIBUTING.md says, or, when nothing in it needs to change, add the wasmtime-checked label"
+          exit 1

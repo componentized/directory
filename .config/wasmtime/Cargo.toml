@@ -1,0 +1,20 @@
+# The Wasmtime release the feature table in src/features.rs is checked through, its LATEST: the
+# major version of `wasmtime-cli`, which is Wasmtime's release, e.g. 51 for Wasmtime 51.0.0.
+#
+# Nothing builds this. Dependabot watches it, and opens a pull request for each new major release;
+# the Wasmtime workflow then compares the release with the one before it, as CONTRIBUTING.md says.
+# Minor and patch releases are ignored, as only a major release changes the features.
+[package]
+name = "wasmtime-release"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# apart from the directory's own workspace
+[workspace]
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
+wasmtime-cli = "51"
