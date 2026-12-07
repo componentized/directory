@@ -352,6 +352,26 @@
     "pkg:cargo/chrono@0.5.0-alpha.1": [
       "RUSTSEC-2026-0543"
     ],
+    "pkg:cargo/serde_json@1.0.138": [
+      "RUSTSEC-2026-0649",
+      "RUSTSEC-2026-0650"
+    ],
+    "pkg:cargo/serde_json@1.0.139": [
+      "RUSTSEC-2026-0649",
+      "RUSTSEC-2026-0650"
+    ],
+    "pkg:cargo/serde_json@1.0.150": [
+      "RUSTSEC-2026-0649",
+      "RUSTSEC-2026-0650"
+    ],
+    "pkg:cargo/serde_json@1.0.151": [
+      "RUSTSEC-2026-0649",
+      "RUSTSEC-2026-0650"
+    ],
+    "pkg:cargo/serde_json@1.0.154": [
+      "RUSTSEC-2026-0649",
+      "RUSTSEC-2026-0650"
+    ],
     "pkg:cargo/url@2.5.8": [
       "RUSTSEC-2026-0592"
     ]
@@ -380,6 +400,22 @@
         "2.5.9"
       ],
       "published": "2026-11-20"
+    },
+    "RUSTSEC-2026-0649": {
+      "summary": "Deserializing RawValue from Map skips JSON validation",
+      "kind": "vulnerability",
+      "fixed": [
+        "1.0.157"
+      ],
+      "published": "2026-12-06"
+    },
+    "RUSTSEC-2026-0650": {
+      "summary": "Parsing Value from untrusted input can overflow stack",
+      "kind": "vulnerability",
+      "fixed": [
+        "1.0.157"
+      ],
+      "published": "2026-12-06"
     }
   }
 }
