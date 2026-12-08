@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/keyvalue-credential-store",
     "tag": "0.0.6-dev",
-    "digest": "sha256:25c619aec291b98e3140b8d58bd65be3afd10228c415b2f546efd2b7a80e5e0e",
+    "digest": "sha256:192b58f885558e21a776a2bdb4d63b5390092a75b21c961fb2faf74f71e24785",
     "layer_digest": "sha256:fb1ca9a6c2c4eb3ef3e2b5b71c0d0f5346cc8b0d06ad0f2b7b137886247c44c7",
     "size": 166324,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4191998133
+      "log_index": 4292716640
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/keyvalue-credential-store",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:899dd610cb6c2a3262bf182aff59c3b2e7a7957faa740897f5ba9decb71ecb79",
+    "digest": "sha256:6bf444e782c2cd594aae056046b850b0ddfa031ca50758756ddfb8b3aa4971d7",
     "layer_digest": "sha256:6ef4cb88496a9227e1f408862d90068144b7ffe5ec2ad3743f6196f20006b7f1",
     "size": 448286,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4191998469
+      "log_index": 4292717156
     }
   },
-  "created": "2026-11-30T23:06:51.826768177Z",
+  "created": "2026-12-08T03:36:52.346328065Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/credential-store`, fetching the credentials of service bindings from a `wasi:keyvalue` bucket, named by the `bucket` key in `wasi:config`, `bindings` by default.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "d53fddcdb06509cf49d81d74a19d29c31afe0f3e",
+    "org.opencontainers.image.revision": "b576c8452ab6333faf860dc59bc18ab7927215dd",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-keyvalue-credential-store",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/d53fddcdb06509cf49d81d74a19d29c31afe0f3e/components/keyvalue-credential-store",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/b576c8452ab6333faf860dc59bc18ab7927215dd/components/keyvalue-credential-store",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -88,7 +88,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4191998258
+    "log_index": 4292716743
   },
-  "indexed_at": "2026-11-30T23:12:35Z"
+  "indexed_at": "2026-12-08T03:42:59Z"
 }
