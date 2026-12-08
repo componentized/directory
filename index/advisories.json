@@ -365,23 +365,28 @@
     ],
     "pkg:cargo/serde_json@1.0.138": [
       "RUSTSEC-2026-0649",
-      "RUSTSEC-2026-0650"
+      "RUSTSEC-2026-0650",
+      "RUSTSEC-2026-0659"
     ],
     "pkg:cargo/serde_json@1.0.139": [
       "RUSTSEC-2026-0649",
-      "RUSTSEC-2026-0650"
+      "RUSTSEC-2026-0650",
+      "RUSTSEC-2026-0659"
     ],
     "pkg:cargo/serde_json@1.0.150": [
       "RUSTSEC-2026-0649",
-      "RUSTSEC-2026-0650"
+      "RUSTSEC-2026-0650",
+      "RUSTSEC-2026-0659"
     ],
     "pkg:cargo/serde_json@1.0.151": [
       "RUSTSEC-2026-0649",
-      "RUSTSEC-2026-0650"
+      "RUSTSEC-2026-0650",
+      "RUSTSEC-2026-0659"
     ],
     "pkg:cargo/serde_json@1.0.154": [
       "RUSTSEC-2026-0649",
-      "RUSTSEC-2026-0650"
+      "RUSTSEC-2026-0650",
+      "RUSTSEC-2026-0659"
     ],
     "pkg:cargo/url@2.5.8": [
       "RUSTSEC-2026-0592"
@@ -425,6 +430,14 @@
       "kind": "vulnerability",
       "fixed": [
         "1.0.157"
+      ],
+      "published": "2026-12-06"
+    },
+    "RUSTSEC-2026-0659": {
+      "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+      "kind": "vulnerability",
+      "fixed": [
+        "1.0.156"
       ],
       "published": "2026-12-06"
     }
