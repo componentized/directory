@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-delegate-client",
     "tag": "0.1.2-dev",
-    "digest": "sha256:844ca291a6dda80e49c8bf509af85c016007c6e76c49bb64e320b396aec5c4f1",
-    "layer_digest": "sha256:f55540c380e1445ffc0648b246b79a7ec7346319b002f6c3c601c4409f5c52ba",
-    "size": 34138,
+    "digest": "sha256:6691bd5ad5a24d076f2184dffb1e5306ba359e229b9f11706bda4600b94d1dea",
+    "layer_digest": "sha256:e2251e50cd21ed4fce0405c44efb84a7df8e6966f4ec93ddbdc0003c09889371",
+    "size": 34137,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/http/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4285450590
+      "log_index": 4292560734
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-delegate-client",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:cea7b88c8e19aea6664c0c7fb3eef70b6777ae55a83061b8a33c8d40f014deb9",
-    "layer_digest": "sha256:61fcbbb8c0427e66cdbdeeaa2f7ddb5dc1f89c8367a449db2b9ed7ea11fee437",
-    "size": 115383,
+    "digest": "sha256:f77c8a2b947c01ea13a5467ffc64cc6203e817157b0f332d11c29a7b77e80037",
+    "layer_digest": "sha256:4e8af4f1594eb8b9ec4d72c7f20ae5fcc1d3423b38d633faac20514a69c42c2f",
+    "size": 114362,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/http/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4285450931
+      "log_index": 4292562098
     }
   },
-  "created": "2026-12-07T02:29:42.420656123Z",
+  "created": "2026-12-08T03:24:06.450361744Z",
   "annotations": {
     "org.opencontainers.image.description": "HTTP latch that wraps another latch, delegating only `wasi:http/client` requests to it. `wasi:http/handler` requests are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "60e77a4a9afd1bb6fde20fcd71fcbd0a7d8aa25c",
+    "org.opencontainers.image.revision": "3e0f6e9d2fc8f2713098c9e35cf91887a85b5a31",
     "org.opencontainers.image.source": "https://github.com/componentized/http.git",
     "org.opencontainers.image.title": "componentized:http-latch-delegate-client",
-    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/60e77a4a9afd1bb6fde20fcd71fcbd0a7d8aa25c/components/latch-delegate-client",
+    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/3e0f6e9d2fc8f2713098c9e35cf91887a85b5a31/components/latch-delegate-client",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -80,7 +80,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/http",
     "git_ref": "refs/heads/main",
-    "log_index": 4285450709
+    "log_index": 4292561313
   },
-  "indexed_at": "2026-12-07T02:42:17Z"
+  "indexed_at": "2026-12-08T03:35:26Z"
 }
