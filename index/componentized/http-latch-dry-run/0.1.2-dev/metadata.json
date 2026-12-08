@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-dry-run",
     "tag": "0.1.2-dev",
-    "digest": "sha256:6e3a3a68321cabb35765d2f55f56f58e0c549e6f07273a742367839b6204163b",
+    "digest": "sha256:040c226273e49a79f52b321740ea6d315e4ab8852688932a7d3bc6bd566554af",
     "layer_digest": "sha256:b78a269763d8fa57c5682381f1a3c23ec49f592c4746d2ce9efd308efc6ffdea",
     "size": 51838,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4292582291
+      "log_index": 4298426110
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-dry-run",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:14a50e52e83432d231cd4c58a45d74b341abe9567c11d875688f17af0ad6fe47",
+    "digest": "sha256:dd422c62882640bf45169eed8e710dde0e13dd8614e3ffa47eb163eacbf5a58c",
     "layer_digest": "sha256:c63bc6b972f29792743586813bd16eb394d11cfb507240b34ad83be82748b563",
     "size": 179575,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4292586541
+      "log_index": 4298426966
     }
   },
-  "created": "2026-12-08T03:25:44.399810237Z",
+  "created": "2026-12-08T11:24:31.997623808Z",
   "annotations": {
     "org.opencontainers.image.description": "HTTP latch that wraps another latch, logging the requests it would deny without denying them.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "3e0f6e9d2fc8f2713098c9e35cf91887a85b5a31",
+    "org.opencontainers.image.revision": "ae3db552ef59d870bf376275c07c038cb1336598",
     "org.opencontainers.image.source": "https://github.com/componentized/http.git",
     "org.opencontainers.image.title": "componentized:http-latch-dry-run",
-    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/3e0f6e9d2fc8f2713098c9e35cf91887a85b5a31/components/latch-dry-run",
+    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/ae3db552ef59d870bf376275c07c038cb1336598/components/latch-dry-run",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -85,7 +85,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/http",
     "git_ref": "refs/heads/main",
-    "log_index": 4292583597
+    "log_index": 4298426477
   },
-  "indexed_at": "2026-12-08T03:35:53Z"
+  "indexed_at": "2026-12-08T11:33:38Z"
 }

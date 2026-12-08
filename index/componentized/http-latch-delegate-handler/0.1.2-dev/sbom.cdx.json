@@ -1776,13 +1776,13 @@
       "description": "HTTP latch that wraps another latch, delegating only `wasi:http/handler` requests to it. `wasi:http/client` requests are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
       "externalReferences": [
         {
-          "comment": "revision 3e0f6e9d2fc8f2713098c9e35cf91887a85b5a31",
+          "comment": "revision ae3db552ef59d870bf376275c07c038cb1336598",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/3e0f6e9d2fc8f2713098c9e35cf91887a85b5a31/components/latch-delegate-handler"
+          "url": "https://github.com/componentized/http/tree/ae3db552ef59d870bf376275c07c038cb1336598/components/latch-delegate-handler"
         }
       ],
       "hashes": [
@@ -1797,11 +1797,11 @@
         }
       ],
       "name": "componentized:http-latch-delegate-handler",
-      "purl": "pkg:oci/latch-delegate-handler@sha256%3Aff6af32cdf0adff00481ca1a73bd3aee909ec5891487006cd532a4aff098dde4?repository_url=ghcr.io/componentized/http/latch-delegate-handler&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-delegate-handler@sha256%3A1520d81054871f579e10335e408d10d40f45c03ede0d3ce6a2239c87930dc9fb?repository_url=ghcr.io/componentized/http/latch-delegate-handler&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-08T03:16:02Z",
+    "timestamp": "2026-12-08T10:48:51Z",
     "tools": {
       "components": [
         {
