@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/logging/to-stderr",
     "tag": "0.3.3-dev",
-    "digest": "sha256:0870ec41f239f30f283d5c3d91d221f4501838281981c8949c44d805e730d7c0",
-    "layer_digest": "sha256:a375da6f83a6eba4b6e65435f150cf191571acefdc399925cb6bb1578fcfa0e5",
-    "size": 62467,
+    "digest": "sha256:e0f472f6a9cbed1dabca57a2e688451953c97e98913b80a28498fb60aee86121",
+    "layer_digest": "sha256:4da902d3683e8e9f64306512b3ff3cbb6df6de7a075efa72fb665ab6724e9560",
+    "size": 62414,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/logging/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/logging",
       "git_ref": "refs/heads/main",
-      "log_index": 4149056290
+      "log_index": 4292744806
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/logging/to-stderr",
     "tag": "0.3.3-dev_debug",
-    "digest": "sha256:527a783e3df09ea5247d0add2c8a30d32aa16e7ff014293eb679c2ab4251bb8a",
-    "layer_digest": "sha256:21fd8cfebde9de898fa2330e1b7531c099c8667e60462ef13c241a101fbd73b9",
-    "size": 319359,
+    "digest": "sha256:606a626aecd1c5ee80e0021aaafb42208b97057db13e82fe92c6d780460732a0",
+    "layer_digest": "sha256:ab34b83ac0b6c4c387c5244c14619bcb5dac5e52666985c217fff1666acae021",
+    "size": 358430,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/logging/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/logging",
       "git_ref": "refs/heads/main",
-      "log_index": 4149058321
+      "log_index": 4292748057
     }
   },
-  "created": "2026-11-27T13:08:58.667948713Z",
+  "created": "2026-12-08T03:45:22.114115106Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements wasi:logging/logging@0.1.0-draft writing log statements to stderr via wasi:cli/stderr@0.3.0. A composition of [`to-stdout`](../to-stdout/) with its wasi:cli/stdout@0.3.0 import satisfied by wasi:cli/stderr@0.3.0.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "4e332cc628abc6a412fc463f5713bb05a46848f7",
+    "org.opencontainers.image.revision": "bf0ed795639bb08f708a3ed8e106e1f6a4ebc310",
     "org.opencontainers.image.source": "https://github.com/componentized/logging.git",
     "org.opencontainers.image.title": "componentized:logging-to-stderr",
-    "org.opencontainers.image.url": "https://github.com/componentized/logging/tree/4e332cc628abc6a412fc463f5713bb05a46848f7/components/to-stderr",
+    "org.opencontainers.image.url": "https://github.com/componentized/logging/tree/bf0ed795639bb08f708a3ed8e106e1f6a4ebc310/components/to-stderr",
     "org.opencontainers.image.version": "v0.3.3-dev"
   },
   "imports": [
@@ -69,8 +69,8 @@
   ],
   "parts": [
     {
-      "digest": "sha256:e465376c87f82bd7dc1178d71b24f903a1c94f063596daf950b81dd106283c51",
-      "size": 61915,
+      "digest": "sha256:5051dcc5400b07fd7417673f75f29b59f23d7747b4645f36169171e0baf304e9",
+      "size": 61862,
       "code": true
     }
   ],
@@ -117,7 +117,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/logging",
     "git_ref": "refs/heads/main",
-    "log_index": 4149057085
+    "log_index": 4292745806
   },
-  "indexed_at": "2026-11-27T13:11:33Z"
+  "indexed_at": "2026-12-08T03:50:47Z"
 }

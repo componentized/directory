@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/logging/to-stdout",
     "tag": "0.3.3-dev",
-    "digest": "sha256:25fe4162b83c97a86164373cc4d74525d47f7772529d7aacb52d11894cd17b68",
-    "layer_digest": "sha256:e465376c87f82bd7dc1178d71b24f903a1c94f063596daf950b81dd106283c51",
-    "size": 61915,
+    "digest": "sha256:1c4ea2a7869d821799870de39b63062c0bf56c10854f09e6a999d4fef8797a13",
+    "layer_digest": "sha256:5051dcc5400b07fd7417673f75f29b59f23d7747b4645f36169171e0baf304e9",
+    "size": 61862,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/logging/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/logging",
       "git_ref": "refs/heads/main",
-      "log_index": 4149060002
+      "log_index": 4292752540
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/logging/to-stdout",
     "tag": "0.3.3-dev_debug",
-    "digest": "sha256:d6ab6d2c7070efd0256990f3584c9ca5c7fe00e63f0b415f096004a8e8dbcbd5",
-    "layer_digest": "sha256:ffc87dd5fbb276f5741769d08b916013fce7cbc47bc2f021a3a02c898f667fc6",
-    "size": 318807,
+    "digest": "sha256:9cfaad44e566b1a6b7c881f60e10cec3fce4769bc79dcb2970dadb6b43435d5c",
+    "layer_digest": "sha256:e4014a9afed98d07e2987370bae962e523e634c1301b27622082089e833309d7",
+    "size": 357878,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/logging/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/logging",
       "git_ref": "refs/heads/main",
-      "log_index": 4149062317
+      "log_index": 4292758166
     }
   },
-  "created": "2026-11-27T13:09:29.335264076Z",
+  "created": "2026-12-08T03:45:51.697044851Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements wasi:logging/logging@0.1.0-draft writing log statements to stdout via wasi:cli/stdout@0.2.3. Timestamps for each log statement are generated from wasi:clocks/wall-clock@0.2.3.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "4e332cc628abc6a412fc463f5713bb05a46848f7",
+    "org.opencontainers.image.revision": "bf0ed795639bb08f708a3ed8e106e1f6a4ebc310",
     "org.opencontainers.image.source": "https://github.com/componentized/logging.git",
     "org.opencontainers.image.title": "componentized:logging-to-stdout",
-    "org.opencontainers.image.url": "https://github.com/componentized/logging/tree/4e332cc628abc6a412fc463f5713bb05a46848f7/components/to-stdout",
+    "org.opencontainers.image.url": "https://github.com/componentized/logging/tree/bf0ed795639bb08f708a3ed8e106e1f6a4ebc310/components/to-stdout",
     "org.opencontainers.image.version": "v0.3.3-dev"
   },
   "imports": [
@@ -87,7 +87,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/logging",
     "git_ref": "refs/heads/main",
-    "log_index": 4149060677
+    "log_index": 4292754048
   },
-  "indexed_at": "2026-11-27T13:11:38Z"
+  "indexed_at": "2026-12-08T03:50:51Z"
 }
