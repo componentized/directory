@@ -1760,19 +1760,19 @@
       "description": "Filesystem latch that randomly denies operations, to prove a component is resilient to failures.",
       "externalReferences": [
         {
-          "comment": "revision d626f57af351c61fe36863747e8d6dfe9a5cf6ec",
+          "comment": "revision 922dc1b0dc53787b9058e339152fbca02dc7ff8c",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/d626f57af351c61fe36863747e8d6dfe9a5cf6ec/components/latch-deny-random"
+          "url": "https://github.com/componentized/filesystem/tree/922dc1b0dc53787b9058e339152fbca02dc7ff8c/components/latch-deny-random"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a2772fae363393ca3b1d31d0a30cb99f2edb205411dc3aaf63dd0f1b4f59d124"
+          "content": "c29dd3e8123ad5744fcb7c38b92f73a8363a7753a95efe927635f93e9a5402cc"
         }
       ],
       "licenses": [
@@ -1781,11 +1781,11 @@
         }
       ],
       "name": "componentized:filesystem-latch-deny-random",
-      "purl": "pkg:oci/latch-deny-random@sha256%3Ad3b77bc07a5b20d01d9b1cfbe1f81fc5c497ba99fdb2de30f782a74184d6cbab?repository_url=ghcr.io/componentized/filesystem/latch-deny-random&tag=0.3.2-dev",
+      "purl": "pkg:oci/latch-deny-random@sha256%3Adacc6dbaac326216f65751e5e3103658fce0310a10616f5ab1e0909590f50e16?repository_url=ghcr.io/componentized/filesystem/latch-deny-random&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-08T03:16:38Z",
+    "timestamp": "2026-12-08T03:29:15Z",
     "tools": {
       "components": [
         {

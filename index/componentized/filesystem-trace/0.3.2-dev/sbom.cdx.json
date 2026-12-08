@@ -530,7 +530,7 @@
           "name": "Andrew Gallant"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.0.2",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0",
       "description": "Low level datetime primitives for the Jiff library.",
       "externalReferences": [
         {
@@ -549,7 +549,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d44c923edf2bf456a982253f1a9ee1f6e89e421dffd0065d9b9a581da0def58f"
+          "content": "0df46fc314b4f458aee614afcd8676ed6cb3637413aa359d47d2646cbc038b79"
         }
       ],
       "licenses": [
@@ -558,10 +558,10 @@
         }
       ],
       "name": "jiff-core",
-      "purl": "pkg:cargo/jiff-core@1.0.2",
+      "purl": "pkg:cargo/jiff-core@1.1.0",
       "scope": "required",
       "type": "library",
-      "version": "1.0.2"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -570,7 +570,7 @@
           "name": "Andrew Gallant"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.0.3",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0",
       "description": "A date-time library that encourages you to jump into the pit of success.  This library is heavily inspired by the Temporal project. ",
       "externalReferences": [
         {
@@ -585,7 +585,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "107f2e89536b6818514025f6787b0d94d819e54fe3b40365275fc753de485b3f"
+          "content": "379ed44bd4e16d3926160e2b3a78b79ca0952ef5c037f124f554842ba272ef92"
         }
       ],
       "licenses": [
@@ -594,10 +594,10 @@
         }
       ],
       "name": "jiff",
-      "purl": "pkg:cargo/jiff@1.0.3",
+      "purl": "pkg:cargo/jiff@1.1.0",
       "scope": "required",
       "type": "library",
-      "version": "1.0.3"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1535,7 +1535,7 @@
     {
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0",
-        "registry+https://github.com/rust-lang/crates.io-index#jiff@1.0.3",
+        "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
       ],
       "ref": "path+file://./components/trace#0.1.0"
@@ -1623,15 +1623,15 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.0.2"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0"
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.0.2",
+        "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34",
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.229"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.0.3"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#leb128fmt@0.1.0"
@@ -1832,19 +1832,19 @@
       "description": "Virtualizes the wasi:filesystem interfaces logging all method calls at the TRACE level and 'filesystem' component.",
       "externalReferences": [
         {
-          "comment": "revision d626f57af351c61fe36863747e8d6dfe9a5cf6ec",
+          "comment": "revision 922dc1b0dc53787b9058e339152fbca02dc7ff8c",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/d626f57af351c61fe36863747e8d6dfe9a5cf6ec/components/trace"
+          "url": "https://github.com/componentized/filesystem/tree/922dc1b0dc53787b9058e339152fbca02dc7ff8c/components/trace"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "603b00bfe312dcbe47bca0750440eb88a298c8c1af5e4141c6c37cf508896c6a"
+          "content": "2b3b65fc97c9936ace94ccc6d43d98b6729a926d27326b0a14e1551b200a8d43"
         }
       ],
       "licenses": [
@@ -1853,11 +1853,11 @@
         }
       ],
       "name": "componentized:filesystem-trace",
-      "purl": "pkg:oci/trace@sha256%3A1661f2fbf9b4166e73211ced7ade1d2faf12c0fb75903d4d3c2b758412c09b8c?repository_url=ghcr.io/componentized/filesystem/trace&tag=0.3.2-dev",
+      "purl": "pkg:oci/trace@sha256%3Ad0e08810fd3c267d4468f1b392b9745f68da6a5e65a54c5da1b88be6829a5b4b?repository_url=ghcr.io/componentized/filesystem/trace&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-08T03:16:38Z",
+    "timestamp": "2026-12-08T03:29:15Z",
     "tools": {
       "components": [
         {

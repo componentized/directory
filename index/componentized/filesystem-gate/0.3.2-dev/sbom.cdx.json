@@ -543,7 +543,7 @@
           "name": "Andrew Gallant"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.0.2",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0",
       "description": "Low level datetime primitives for the Jiff library.",
       "externalReferences": [
         {
@@ -562,7 +562,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d44c923edf2bf456a982253f1a9ee1f6e89e421dffd0065d9b9a581da0def58f"
+          "content": "0df46fc314b4f458aee614afcd8676ed6cb3637413aa359d47d2646cbc038b79"
         }
       ],
       "licenses": [
@@ -571,10 +571,10 @@
         }
       ],
       "name": "jiff-core",
-      "purl": "pkg:cargo/jiff-core@1.0.2",
+      "purl": "pkg:cargo/jiff-core@1.1.0",
       "scope": "required",
       "type": "library",
-      "version": "1.0.2"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -583,7 +583,7 @@
           "name": "Andrew Gallant"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.0.3",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0",
       "description": "A date-time library that encourages you to jump into the pit of success.  This library is heavily inspired by the Temporal project. ",
       "externalReferences": [
         {
@@ -598,7 +598,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "107f2e89536b6818514025f6787b0d94d819e54fe3b40365275fc753de485b3f"
+          "content": "379ed44bd4e16d3926160e2b3a78b79ca0952ef5c037f124f554842ba272ef92"
         }
       ],
       "licenses": [
@@ -607,10 +607,10 @@
         }
       ],
       "name": "jiff",
-      "purl": "pkg:cargo/jiff@1.0.3",
+      "purl": "pkg:cargo/jiff@1.1.0",
       "scope": "required",
       "type": "library",
-      "version": "1.0.3"
+      "version": "1.1.0"
     },
     {
       "authors": [
@@ -1549,7 +1549,7 @@
       "dependsOn": [
         "path+file://./crates/componentized-rt#0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0",
-        "registry+https://github.com/rust-lang/crates.io-index#jiff@1.0.3",
+        "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
       ],
       "ref": "path+file://./components/gate#0.1.0"
@@ -1643,15 +1643,15 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.0.2"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0"
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.0.2",
+        "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34",
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.229"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.0.3"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#leb128fmt@0.1.0"
@@ -1852,19 +1852,19 @@
       "description": "Filesystem gate access control for preopens and descriptors.",
       "externalReferences": [
         {
-          "comment": "revision d626f57af351c61fe36863747e8d6dfe9a5cf6ec",
+          "comment": "revision 922dc1b0dc53787b9058e339152fbca02dc7ff8c",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/d626f57af351c61fe36863747e8d6dfe9a5cf6ec/components/gate"
+          "url": "https://github.com/componentized/filesystem/tree/922dc1b0dc53787b9058e339152fbca02dc7ff8c/components/gate"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "dd76f4bb0dc96c89d56eff7deb97aa9c2360cd0e14f58d3efc438c01e10edeb4"
+          "content": "7dc60b4a42b0099f63a20cbf70b494f54dc08e0c70d9ad7397b50fdc6211aa9a"
         }
       ],
       "licenses": [
@@ -1873,11 +1873,11 @@
         }
       ],
       "name": "componentized:filesystem-gate",
-      "purl": "pkg:oci/gate@sha256%3A76834316b2ce7211d2bacc230f18c51ac646c63b898c3e31788b81ef9ca1b280?repository_url=ghcr.io/componentized/filesystem/gate&tag=0.3.2-dev",
+      "purl": "pkg:oci/gate@sha256%3A33ce174f3648e395cf62ed7f5a26ada37f7449ecb3f94f4ac09cd277dbdbdea0?repository_url=ghcr.io/componentized/filesystem/gate&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-08T03:16:38Z",
+    "timestamp": "2026-12-08T03:29:15Z",
     "tools": {
       "components": [
         {
