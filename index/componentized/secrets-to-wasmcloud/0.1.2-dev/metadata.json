@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/secrets/to-wasmcloud",
     "tag": "0.1.2-dev",
-    "digest": "sha256:3f500be4fe444ae6961821e1e4fbc469d9c5b26fb7dddf6850484f1d8d27472c",
-    "layer_digest": "sha256:5ac10fb24d6368f05789098a070965bb340f6652e31e962e0983def0cb1aae7a",
-    "size": 58682,
+    "digest": "sha256:81342e1e0c51be5237ff7868986635ffc304f12664da6588c95ba1d0730c95a9",
+    "layer_digest": "sha256:0871e32df3b55b96ca7aa9936007c532929581adf722788600d4d14d9c76c9ec",
+    "size": 58618,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/secrets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4079268755
+      "log_index": 4292871208
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/secrets/to-wasmcloud",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:5f941b3c9cfdcba0f8cc85aabea4edf525b7b9a6fbbdb027682f6262bd3ea50b",
-    "layer_digest": "sha256:bd24f76110c850c9e4214f90b430390821b540044b30ca6f125a3a1157894dec",
-    "size": 188695,
+    "digest": "sha256:bc5361e28a0f85215982aef0cf9aa576ffd5f924930d71b9556ac0ca6ea1ffe4",
+    "layer_digest": "sha256:85ddbbf2c8637ee2516cb9e4ff1744853663fb5e3a91013797ea71b7980cac00",
+    "size": 188706,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/secrets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4079275170
+      "log_index": 4292875107
     }
   },
-  "created": "2026-11-24T13:44:52.514633766Z",
+  "created": "2026-12-08T03:51:02.612717495Z",
   "annotations": {
     "org.opencontainers.image.description": "Adapts a `componentized:secrets` store to `wasmcloud:secrets`, for components that use the secrets of a wasmCloud host. Plug a store into it, e.g. [`from-config`](../from-config/).",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "83b6d06df7310670e68044484693621823607dcd",
+    "org.opencontainers.image.revision": "af4297848da4183758e1526d833c28f6b0d6e3a0",
     "org.opencontainers.image.source": "https://github.com/componentized/secrets.git",
     "org.opencontainers.image.title": "componentized:secrets-to-wasmcloud",
-    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/83b6d06df7310670e68044484693621823607dcd/components/to-wasmcloud",
+    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/af4297848da4183758e1526d833c28f6b0d6e3a0/components/to-wasmcloud",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -87,7 +87,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/secrets",
     "git_ref": "refs/heads/main",
-    "log_index": 4079271122
+    "log_index": 4292872536
   },
-  "indexed_at": "2026-11-24T13:47:49Z"
+  "indexed_at": "2026-12-08T03:55:18Z"
 }
