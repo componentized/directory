@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/config/defaults",
     "tag": "0.3.1-dev",
-    "digest": "sha256:bdfda0872d62260047f2c70d5ebd6022703955cb79fbdf51676947152e0c783d",
-    "layer_digest": "sha256:5063e0b880660cf6247fc4b42de553eabef7ca08eece57b58d96f066105597f9",
-    "size": 34840,
+    "digest": "sha256:014129a5c4fe0945655798873f9f22ab451856a13099919544d0aadbc32e5c3b",
+    "layer_digest": "sha256:8ea0eacca809af905b68e8a72cfa4e97b9e1c607823c2ab6a48a45b901ceb83c",
+    "size": 34790,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/config/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/config",
       "git_ref": "refs/heads/main",
-      "log_index": 4127160855
+      "log_index": 4292738712
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/config/defaults",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:e51dbf049c958f97d9cc04a20f5d25f73fba26107158c6ef6ca5f51e9bf04f7d",
-    "layer_digest": "sha256:658628fe0e25d24f59815101db0222e9dfd3e9fc1ba482ae47a9a59293895860",
-    "size": 121584,
+    "digest": "sha256:a136661d785ed85405cb7bfb2b6495e2475c4152199654be35e01e6142e50b4c",
+    "layer_digest": "sha256:3863ed81b7d51ce11c7aa7b7e39f28e5ebc2382e9493d58b24ed28ced22a9fbc",
+    "size": 121385,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/config/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/config",
       "git_ref": "refs/heads/main",
-      "log_index": 4127162236
+      "log_index": 4292739506
     }
   },
-  "created": "2026-11-26T13:44:38.858450570Z",
+  "created": "2026-12-08T03:43:45.925835748Z",
   "annotations": {
     "org.opencontainers.image.description": "Combines value from two wasi:config/stores into a single store. The 'store' import is the base set of values, while the 'defaults' import, a mirror of the store interface, contributes default values when the config does not contain a value.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "cab0531bbaa048a23fca776998e98f8d72f7ac7a",
+    "org.opencontainers.image.revision": "3818d4b0552434e0b98589916eec14ef5e43f790",
     "org.opencontainers.image.source": "https://github.com/componentized/config.git",
     "org.opencontainers.image.title": "componentized:config-defaults",
-    "org.opencontainers.image.url": "https://github.com/componentized/config/tree/cab0531bbaa048a23fca776998e98f8d72f7ac7a/components/defaults",
+    "org.opencontainers.image.url": "https://github.com/componentized/config/tree/3818d4b0552434e0b98589916eec14ef5e43f790/components/defaults",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -78,7 +78,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/config",
     "git_ref": "refs/heads/main",
-    "log_index": 4127161386
+    "log_index": 4292739048
   },
-  "indexed_at": "2026-11-26T13:48:54Z"
+  "indexed_at": "2026-12-08T03:52:47Z"
 }
