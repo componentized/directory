@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/filesystem-credential-admin",
     "tag": "0.0.6-dev",
-    "digest": "sha256:0b9e005d5c18402dcd94684b6917f24bb5a6f384ae01be5d0b1c6db2c19ed905",
-    "layer_digest": "sha256:30b585164891fd00f0c35bab4d024d21c77e1da23e1504d934711ba231219a77",
-    "size": 151876,
+    "digest": "sha256:d6f64ba7fff1550bb6f6ae61f12413534e47828af92b24918b01e93e70761a67",
+    "layer_digest": "sha256:497712756a847e668c3f1b06b23e228d718cbb731288415e312772d2d2656168",
+    "size": 151973,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4292704135
+      "log_index": 4292803459
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/filesystem-credential-admin",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:4f5aee3aec03084a6add9117107440987870d92820aa11e00dbd1317067a7fae",
-    "layer_digest": "sha256:369b1defe227080473a4f5c6bf8057b64b9e7e680cb7d9b213a6fadf094f0aea",
-    "size": 485842,
+    "digest": "sha256:0e9c7dedd702da2d18d28767f3d5b8aa26c5af86a71940d7054562538f762415",
+    "layer_digest": "sha256:9c5e288ed4918bebdc6440b3d6624627b79cc5e5d389d6ea2fdb9a12473de6c9",
+    "size": 485757,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4292706267
+      "log_index": 4292807644
     }
   },
-  "created": "2026-12-08T03:34:47.251707632Z",
+  "created": "2026-12-08T03:48:01.953923908Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings as files in `wasi:filesystem`, under the directory of the `path` key in `wasi:config`, `services` by default.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "b576c8452ab6333faf860dc59bc18ab7927215dd",
+    "org.opencontainers.image.revision": "3db7576bd0f7d5e25ccef2904ac45e6c5b52c3ef",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-filesystem-credential-admin",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/b576c8452ab6333faf860dc59bc18ab7927215dd/components/filesystem-credential-admin",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/3db7576bd0f7d5e25ccef2904ac45e6c5b52c3ef/components/filesystem-credential-admin",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -88,7 +88,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4292704998
+    "log_index": 4292804758
   },
-  "indexed_at": "2026-12-08T03:42:28Z"
+  "indexed_at": "2026-12-08T03:58:55Z"
 }
