@@ -1,0 +1,36 @@
+{
+  "package": "wasi:filesystem",
+  "version": "0.3.3",
+  "kind": "interface",
+  "origin": "tracked",
+  "oci": {
+    "registry": "ghcr.io",
+    "repository": "webassembly/wasi/filesystem",
+    "tag": "0.3.3",
+    "digest": "sha256:01db42d1c57a11f07053dfbbd7280f6fa94eed1263d7207b35655e6bfc10030d",
+    "layer_digest": "sha256:122450ced2cc1b0d52a89d2dbf46363385bb1f81408d57225b8139a6fcf82f1e",
+    "size": 28872,
+    "signature": {
+      "status": "unsigned"
+    }
+  },
+  "created": "2026-12-08T14:16:45.630990805Z",
+  "annotations": {
+    "org.opencontainers.image.description": "WASI filesystem interfaces",
+    "org.opencontainers.image.licenses": "Apache-2.0 WITH LLVM-exception",
+    "org.opencontainers.image.source": "https://github.com/webassembly/wasi",
+    "org.opencontainers.image.url": "https://wasi.dev",
+    "org.opencontainers.image.version": "0.3.3"
+  },
+  "dependencies": [
+    {
+      "package": "wasi:clocks",
+      "version": "0.3.3"
+    }
+  ],
+  "release": "https://github.com/WebAssembly/WASI/releases/tag/v0.3.3",
+  "sbom": {
+    "status": "missing"
+  },
+  "indexed_at": "2026-12-08T20:36:17Z"
+}

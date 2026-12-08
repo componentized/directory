@@ -1,0 +1,30 @@
+{
+  "package": "wasi:random",
+  "version": "0.3.3",
+  "kind": "interface",
+  "origin": "tracked",
+  "oci": {
+    "registry": "ghcr.io",
+    "repository": "webassembly/wasi/random",
+    "tag": "0.3.3",
+    "digest": "sha256:b9c0c149fef25aa4145b9d81f48234795f372ad7d755f7a6d7786caf06636ca0",
+    "layer_digest": "sha256:3eb224c895674844274be7281bb4948a89f0f034415e8a1dd192133266ce1905",
+    "size": 4857,
+    "signature": {
+      "status": "unsigned"
+    }
+  },
+  "created": "2026-12-08T14:15:38.842407864Z",
+  "annotations": {
+    "org.opencontainers.image.description": "WASI random number generation interfaces",
+    "org.opencontainers.image.licenses": "Apache-2.0 WITH LLVM-exception",
+    "org.opencontainers.image.source": "https://github.com/webassembly/wasi",
+    "org.opencontainers.image.url": "https://wasi.dev",
+    "org.opencontainers.image.version": "0.3.3"
+  },
+  "release": "https://github.com/WebAssembly/WASI/releases/tag/v0.3.3",
+  "sbom": {
+    "status": "missing"
+  },
+  "indexed_at": "2026-12-08T20:36:20Z"
+}

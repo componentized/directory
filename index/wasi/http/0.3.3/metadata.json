@@ -1,0 +1,44 @@
+{
+  "package": "wasi:http",
+  "version": "0.3.3",
+  "kind": "interface",
+  "origin": "tracked",
+  "oci": {
+    "registry": "ghcr.io",
+    "repository": "webassembly/wasi/http",
+    "tag": "0.3.3",
+    "digest": "sha256:ee07463749a20139fe775a95f1d14b5318f47cf754c402921005274529d2239f",
+    "layer_digest": "sha256:9ade8e5cd75af4c5a1163bc822077db93af2b6020d9fb06089fe7bbf5d7f92ff",
+    "size": 44978,
+    "signature": {
+      "status": "unsigned"
+    }
+  },
+  "created": "2026-12-08T14:17:43.164804925Z",
+  "annotations": {
+    "org.opencontainers.image.description": "WASI HTTP interfaces for HTTP client and server",
+    "org.opencontainers.image.licenses": "Apache-2.0 WITH LLVM-exception",
+    "org.opencontainers.image.source": "https://github.com/webassembly/wasi",
+    "org.opencontainers.image.url": "https://wasi.dev",
+    "org.opencontainers.image.version": "0.3.3"
+  },
+  "dependencies": [
+    {
+      "package": "wasi:cli",
+      "version": "0.3.3"
+    },
+    {
+      "package": "wasi:clocks",
+      "version": "0.3.3"
+    },
+    {
+      "package": "wasi:random",
+      "version": "0.3.3"
+    }
+  ],
+  "release": "https://github.com/WebAssembly/WASI/releases/tag/v0.3.3",
+  "sbom": {
+    "status": "missing"
+  },
+  "indexed_at": "2026-12-08T20:36:19Z"
+}

@@ -1,0 +1,48 @@
+{
+  "package": "wasi:cli",
+  "version": "0.3.3",
+  "kind": "interface",
+  "origin": "tracked",
+  "oci": {
+    "registry": "ghcr.io",
+    "repository": "webassembly/wasi/cli",
+    "tag": "0.3.3",
+    "digest": "sha256:ce4117a06cd256f9f3e4b0bb29a32be7cc7edaf9763590bd238d0333e0b9df1d",
+    "layer_digest": "sha256:c98de9a1a2b9a50e825f759a7cb755ad0da7b5c3e90cba8d4c871ac31d93bc2f",
+    "size": 24862,
+    "signature": {
+      "status": "unsigned"
+    }
+  },
+  "created": "2026-12-08T14:17:17.836029174Z",
+  "annotations": {
+    "org.opencontainers.image.description": "WASI CLI interfaces for command-line programs",
+    "org.opencontainers.image.licenses": "Apache-2.0 WITH LLVM-exception",
+    "org.opencontainers.image.source": "https://github.com/webassembly/wasi",
+    "org.opencontainers.image.url": "https://wasi.dev",
+    "org.opencontainers.image.version": "0.3.3"
+  },
+  "dependencies": [
+    {
+      "package": "wasi:clocks",
+      "version": "0.3.3"
+    },
+    {
+      "package": "wasi:filesystem",
+      "version": "0.3.3"
+    },
+    {
+      "package": "wasi:random",
+      "version": "0.3.3"
+    },
+    {
+      "package": "wasi:sockets",
+      "version": "0.3.3"
+    }
+  ],
+  "release": "https://github.com/WebAssembly/WASI/releases/tag/v0.3.3",
+  "sbom": {
+    "status": "missing"
+  },
+  "indexed_at": "2026-12-08T20:36:15Z"
+}

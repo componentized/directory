@@ -1,0 +1,30 @@
+{
+  "package": "wasi:clocks",
+  "version": "0.3.3",
+  "kind": "interface",
+  "origin": "tracked",
+  "oci": {
+    "registry": "ghcr.io",
+    "repository": "webassembly/wasi/clocks",
+    "tag": "0.3.3",
+    "digest": "sha256:ab190408cfccc5a5a3678f039777f22fe355ffbc70c4883a9ab0d7ac09b7afc7",
+    "layer_digest": "sha256:247abece587a988733c63ea604790d62dfa4b5bab15abdeb8efe7bc812a7697a",
+    "size": 7375,
+    "signature": {
+      "status": "unsigned"
+    }
+  },
+  "created": "2026-12-08T14:16:16.642229396Z",
+  "annotations": {
+    "org.opencontainers.image.description": "WASI clock interfaces for monotonic and system clocks",
+    "org.opencontainers.image.licenses": "Apache-2.0 WITH LLVM-exception",
+    "org.opencontainers.image.source": "https://github.com/webassembly/wasi",
+    "org.opencontainers.image.url": "https://wasi.dev",
+    "org.opencontainers.image.version": "0.3.3"
+  },
+  "release": "https://github.com/WebAssembly/WASI/releases/tag/v0.3.3",
+  "sbom": {
+    "status": "missing"
+  },
+  "indexed_at": "2026-12-08T20:36:16Z"
+}
