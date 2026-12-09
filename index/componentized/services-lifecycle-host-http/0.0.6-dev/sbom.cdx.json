@@ -1026,7 +1026,7 @@
       "version": "1.0.228"
     },
     {
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "description": "A JSON serialization file format",
       "externalReferences": [
         {
@@ -1041,7 +1041,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+          "content": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
         }
       ],
       "licenses": [
@@ -1050,10 +1050,10 @@
         }
       ],
       "name": "serde_json",
-      "purl": "pkg:cargo/serde_json@1.0.154",
+      "purl": "pkg:cargo/serde_json@1.0.157",
       "scope": "excluded",
       "type": "library",
-      "version": "1.0.154"
+      "version": "1.0.157"
     },
     {
       "authors": [
@@ -1693,7 +1693,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.21"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#slab@0.4.12"
@@ -1792,7 +1792,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0",
@@ -1810,7 +1810,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.24",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
       ],
@@ -1830,19 +1830,19 @@
       "description": "Exposes a `componentized:services/lifecycle` over http, exporting `wasi:http/incoming-handler`.",
       "externalReferences": [
         {
-          "comment": "revision b05eb658e5635a3877398c9c496592f785d12b10",
+          "comment": "revision 93e48ce80a4ac3b451d007409409dc8deb9b4f4d",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/b05eb658e5635a3877398c9c496592f785d12b10/components/lifecycle-host-http"
+          "url": "https://github.com/componentized/services/tree/93e48ce80a4ac3b451d007409409dc8deb9b4f4d/components/lifecycle-host-http"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d468846f26429da9661856e84f316919dbc5915135c00d4d9ff6a44d0965a55e"
+          "content": "50e33d9e92676836a6a19666542f35caaba280622aa4a70aaa8c21c9639d5884"
         }
       ],
       "licenses": [
@@ -1851,11 +1851,11 @@
         }
       ],
       "name": "componentized:services-lifecycle-host-http",
-      "purl": "pkg:oci/lifecycle-host-http@sha256%3A4cb3d2269440e03b1af297d82abdef16e8f64adcf172919629459a9d46b9601b?repository_url=ghcr.io/componentized/services/lifecycle-host-http&tag=0.0.6-dev",
+      "purl": "pkg:oci/lifecycle-host-http@sha256%3A3aafa169c381711b52f992a95f9f1dd92d3ef1e63ed2e9ddba0fd195cc25e50b?repository_url=ghcr.io/componentized/services/lifecycle-host-http&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-08T10:47:59Z",
+    "timestamp": "2026-12-09T21:26:35Z",
     "tools": {
       "components": [
         {
