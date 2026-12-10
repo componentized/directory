@@ -1102,8 +1102,12 @@ package componentized:http@0.1.0 {
             )
             .unwrap();
         let world = resolve.select_world(&[pkg], Some("root")).unwrap();
-        let mut module =
-            wit_component::dummy_module(&resolve, world, wit_parser::ManglingAndAbi::Standard32);
+        let mut module = wit_component::dummy_module(
+            &resolve,
+            world,
+            wit_parser::ManglingAndAbi::Standard32,
+            wit_component::IndexType::I32,
+        );
         wit_component::embed_component_metadata(
             &mut module,
             &resolve,
@@ -1135,8 +1139,12 @@ package componentized:http@0.1.0 {
         let mut resolve = Resolve::default();
         let pkg = resolve.push_str("component.wit", wit).unwrap();
         let world = resolve.select_world(&[pkg], None).unwrap();
-        let mut module =
-            wit_component::dummy_module(&resolve, world, wit_parser::ManglingAndAbi::Standard32);
+        let mut module = wit_component::dummy_module(
+            &resolve,
+            world,
+            wit_parser::ManglingAndAbi::Standard32,
+            wit_component::IndexType::I32,
+        );
         wit_component::embed_component_metadata(
             &mut module,
             &resolve,
