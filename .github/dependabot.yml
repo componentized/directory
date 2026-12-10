@@ -4,10 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    versioning-strategy: auto
     groups:
       # crates released together from bytecodealliance/wasm-tools, which must move in lockstep
       wasm-tools:
-        versioning-strategy: auto
         patterns:
           - wasm-compose
           - wasm-encoder
