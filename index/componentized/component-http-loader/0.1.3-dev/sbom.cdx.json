@@ -25,6 +25,46 @@
     {
       "authors": [
         {
+          "email": "zaq.dev@icloud.com",
+          "name": "Zakarum"
+        }
+      ],
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.21",
+      "description": "Mirror of Rust's allocator API",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/allocator-api2"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/zakarumych/allocator-api2"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/zakarumych/allocator-api2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "name": "allocator-api2",
+      "purl": "pkg:cargo/allocator-api2@0.2.21",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.2.21"
+    },
+    {
+      "authors": [
+        {
           "email": "dtolnay@gmail.com",
           "name": "David Tolnay"
         }
@@ -96,6 +136,42 @@
       "scope": "required",
       "type": "library",
       "version": "2.13.2"
+    },
+    {
+      "authors": [
+        {
+          "email": "fitzgen@gmail.com",
+          "name": "Nick Fitzgerald"
+        }
+      ],
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#bumpalo@3.20.3",
+      "description": "A fast bump allocation arena for Rust.",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/bumpalo"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/fitzgen/bumpalo"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "name": "bumpalo",
+      "purl": "pkg:cargo/bumpalo@3.20.3",
+      "scope": "excluded",
+      "type": "library",
+      "version": "3.20.3"
     },
     {
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#equivalent@1.0.2",
@@ -862,6 +938,46 @@
     {
       "authors": [
         {
+          "email": "kwantam@gmail.com",
+          "name": "kwantam"
+        },
+        {
+          "email": "manishsmail@gmail.com",
+          "name": "Manish Goregaokar"
+        }
+      ],
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#unicode-width@0.2.2",
+      "description": "Determine displayed width of `char` and `str` types according to Unicode Standard Annex #11 rules. ",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/unicode-rs/unicode-width"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/unicode-rs/unicode-width"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b4ac048d71ede7ee76d585517add45da530660ef4390e49b098733c6e897f254"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "name": "unicode-width",
+      "purl": "pkg:cargo/unicode-width@0.2.2",
+      "scope": "excluded",
+      "type": "library",
+      "version": "0.2.2"
+    },
+    {
+      "authors": [
+        {
           "email": "fitzgen@gmail.com",
           "name": "Nick Fitzgerald"
         }
@@ -952,6 +1068,78 @@
       "scope": "excluded",
       "type": "library",
       "version": "0.264.0"
+    },
+    {
+      "authors": [
+        {
+          "email": "alex@alexcrichton.com",
+          "name": "Alex Crichton"
+        }
+      ],
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wast@264.0.0",
+      "description": "Customizable Rust parsers for the WebAssembly Text formats WAT and WAST ",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/wast"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/bytecodealliance/wasm-tools/tree/main/crates/wast"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "398d8ec24feb170a7225c6111ed41b3a25ed592c1fdd12671669036570352ef5"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT"
+        }
+      ],
+      "name": "wast",
+      "purl": "pkg:cargo/wast@264.0.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "264.0.0"
+    },
+    {
+      "authors": [
+        {
+          "email": "alex@alexcrichton.com",
+          "name": "Alex Crichton"
+        }
+      ],
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wat@1.264.0",
+      "description": "Rust parser for the WebAssembly Text format, WAT ",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/wat"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/bytecodealliance/wasm-tools/tree/main/crates/wat"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "503b6b35edf5f4dd672a2a3104a377744f340d65d10d4214546fe6892f956f93"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT"
+        }
+      ],
+      "name": "wat",
+      "purl": "pkg:cargo/wat@1.264.0",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.264.0"
     },
     {
       "authors": [
@@ -1205,10 +1393,19 @@
       "ref": "path+file://./components/http-loader#0.1.0"
     },
     {
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.21"
+    },
+    {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.105"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2"
+    },
+    {
+      "dependsOn": [
+        "registry+https://github.com/rust-lang/crates.io-index#allocator-api2@0.2.21"
+      ],
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#bumpalo@3.20.3"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#equivalent@1.0.2"
@@ -1321,6 +1518,9 @@
       "ref": "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.26"
     },
     {
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#unicode-width@0.2.2"
+    },
+    {
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#leb128fmt@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
@@ -1341,9 +1541,26 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
+    },
+    {
+      "dependsOn": [
+        "registry+https://github.com/rust-lang/crates.io-index#bumpalo@3.20.3",
+        "registry+https://github.com/rust-lang/crates.io-index#leb128fmt@0.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#memchr@2.8.3",
+        "registry+https://github.com/rust-lang/crates.io-index#unicode-width@0.2.2",
+        "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0"
+      ],
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wast@264.0.0"
+    },
+    {
+      "dependsOn": [
+        "registry+https://github.com/rust-lang/crates.io-index#wast@264.0.0"
+      ],
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wat@1.264.0"
     },
     {
       "dependsOn": [
@@ -1398,6 +1615,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0",
+        "registry+https://github.com/rust-lang/crates.io-index#wat@1.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wit-parser@0.264.0"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-component@0.264.0"
@@ -1432,13 +1650,13 @@
       "description": "Loads a component from an HTTP URL.",
       "externalReferences": [
         {
-          "comment": "revision c9e4c9ec13b6a9bc2f62bd429db73e702bb0c42c",
+          "comment": "revision b538ca9538942cdcc2ab70f9365007d4d10ba4e4",
           "type": "vcs",
           "url": "https://github.com/componentized/component.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/component/tree/c9e4c9ec13b6a9bc2f62bd429db73e702bb0c42c/components/http-loader"
+          "url": "https://github.com/componentized/component/tree/b538ca9538942cdcc2ab70f9365007d4d10ba4e4/components/http-loader"
         }
       ],
       "hashes": [
@@ -1453,11 +1671,11 @@
         }
       ],
       "name": "componentized:component-http-loader",
-      "purl": "pkg:oci/http-loader@sha256%3Aedeac1979e8dd526daa918606aef0139ff2783194c5137dd8d4125fa839854de?repository_url=ghcr.io/componentized/component/http-loader&tag=0.1.3-dev",
+      "purl": "pkg:oci/http-loader@sha256%3A8be2eb50e376d4f614b99e5b5a0e10f7b8011b5947f4e872a046a8abdc6cd117?repository_url=ghcr.io/componentized/component/http-loader&tag=0.1.3-dev",
       "type": "library",
       "version": "0.1.3-dev"
     },
-    "timestamp": "2026-12-09T00:24:30Z",
+    "timestamp": "2026-12-10T18:59:08Z",
     "tools": {
       "components": [
         {
