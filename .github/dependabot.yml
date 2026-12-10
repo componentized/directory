@@ -4,6 +4,25 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    groups:
+      # crates released together from bytecodealliance/wasm-tools, which must move in lockstep
+      wasm-tools:
+        patterns:
+          - wasm-compose
+          - wasm-encoder
+          - wasm-metadata
+          - wasm-mutate
+          - wasm-shrink
+          - wasm-smith
+          - wasm-wave
+          - wasmparser
+          - wasmprinter
+          - wast
+          - wat
+          - wit-component
+          - wit-encoder
+          - wit-parser
+          - wit-smith
   # the Wasmtime release the feature table is checked through, a major version each, which the
   # Wasmtime workflow compares with the one before it; minor and patch releases change no features
   - package-ecosystem: cargo
