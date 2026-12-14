@@ -2581,7 +2581,7 @@
           "name": "Peter Huene"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wac-graph@0.12.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wac-graph@0.12.1",
       "description": "A library for defining, encoding, and decoding WebAssembly composition graphs.",
       "externalReferences": [
         {
@@ -2592,7 +2592,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f0418130ea1c8f995ac51fd495080942604bca6455e6fb11f110aa1cefd3f549"
+          "content": "952fe782837c9034ab680ebabd5fff8a9ebf7b41c3baeae361a125a400860e19"
         }
       ],
       "licenses": [
@@ -2601,10 +2601,10 @@
         }
       ],
       "name": "wac-graph",
-      "purl": "pkg:cargo/wac-graph@0.12.0",
+      "purl": "pkg:cargo/wac-graph@0.12.1",
       "scope": "required",
       "type": "library",
-      "version": "0.12.0"
+      "version": "0.12.1"
     },
     {
       "authors": [
@@ -2613,7 +2613,7 @@
           "name": "Peter Huene"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wac-parser@0.12.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wac-parser@0.12.1",
       "description": "A library for parsing and encoding WebAssembly Composition (WAC) source files.",
       "externalReferences": [
         {
@@ -2624,7 +2624,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d411b5b87c7d6eeeff5df6f29c743186f1b8ddb5d0d818e1b481dc9e68318517"
+          "content": "765c0dc895aa4c9eb8ebc2d6eb338f61666b7f3b4c06a2ad90c2be33dbc083a3"
         }
       ],
       "licenses": [
@@ -2633,10 +2633,10 @@
         }
       ],
       "name": "wac-parser",
-      "purl": "pkg:cargo/wac-parser@0.12.0",
+      "purl": "pkg:cargo/wac-parser@0.12.1",
       "scope": "required",
       "type": "library",
-      "version": "0.12.0"
+      "version": "0.12.1"
     },
     {
       "authors": [
@@ -2645,7 +2645,7 @@
           "name": "Peter Huene"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wac-types@0.12.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wac-types@0.12.1",
       "description": "A library for the definition of WebAssembly component model types.",
       "externalReferences": [
         {
@@ -2656,7 +2656,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5580726576266490359b1457abbc0393e1780295e48a6892500f2b7e68edc74d"
+          "content": "4126af9f3eccb42507ca9a83dd11f8b2e4ce0ee8f5a878259c9f613cee95875c"
         }
       ],
       "licenses": [
@@ -2665,10 +2665,10 @@
         }
       ],
       "name": "wac-types",
-      "purl": "pkg:cargo/wac-types@0.12.0",
+      "purl": "pkg:cargo/wac-types@0.12.1",
       "scope": "required",
       "type": "library",
-      "version": "0.12.0"
+      "version": "0.12.1"
     },
     {
       "authors": [
@@ -3472,8 +3472,8 @@
     {
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#wac-graph@0.12.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wac-parser@0.12.0",
+        "registry+https://github.com/rust-lang/crates.io-index#wac-graph@0.12.1",
+        "registry+https://github.com/rust-lang/crates.io-index#wac-parser@0.12.1",
         "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
       ],
       "ref": "path+file://./components/wac-loader#0.1.0"
@@ -3890,12 +3890,12 @@
         "registry+https://github.com/rust-lang/crates.io-index#petgraph@0.6.5",
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@1.0.69",
-        "registry+https://github.com/rust-lang/crates.io-index#wac-types@0.12.0",
+        "registry+https://github.com/rust-lang/crates.io-index#wac-types@0.12.1",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.258.3",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.258.3",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.258.3"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wac-graph@0.12.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wac-graph@0.12.1"
     },
     {
       "dependsOn": [
@@ -3908,12 +3908,12 @@
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@1.0.69",
-        "registry+https://github.com/rust-lang/crates.io-index#wac-graph@0.12.0",
+        "registry+https://github.com/rust-lang/crates.io-index#wac-graph@0.12.1",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.258.3",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.258.3",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.258.3"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wac-parser@0.12.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wac-parser@0.12.1"
     },
     {
       "dependsOn": [
@@ -3924,7 +3924,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.258.3",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.258.3"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wac-types@0.12.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wac-types@0.12.1"
     },
     {
       "dependsOn": [
@@ -4151,19 +4151,19 @@
       "description": "Compose a component from other components using wac.",
       "externalReferences": [
         {
-          "comment": "revision b538ca9538942cdcc2ab70f9365007d4d10ba4e4",
+          "comment": "revision a12092b68ad09234c0ff6d60f1ea8517f2956340",
           "type": "vcs",
           "url": "https://github.com/componentized/component.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/component/tree/b538ca9538942cdcc2ab70f9365007d4d10ba4e4/components/wac-loader"
+          "url": "https://github.com/componentized/component/tree/a12092b68ad09234c0ff6d60f1ea8517f2956340/components/wac-loader"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ec306b3d12cc134a0de3eb213b2324009ca52b9a6e866651cf18151fadf200bf"
+          "content": "edfaf9700223ad571d00c98171860d44a1d236664a8fe6640fe10a66bfd39242"
         }
       ],
       "licenses": [
@@ -4172,11 +4172,11 @@
         }
       ],
       "name": "componentized:component-wac-loader",
-      "purl": "pkg:oci/wac-loader@sha256%3A19cb3f13c66e9683fc5e9dee4d2e0e19787ecbde19e0a6ea7bafe965a8e883b7?repository_url=ghcr.io/componentized/component/wac-loader&tag=0.1.3-dev",
+      "purl": "pkg:oci/wac-loader@sha256%3Ad5de6cfec8e14ba85fea8e500daa24fb7b8704f2515d42b41a5bc8e5b0a1aca7?repository_url=ghcr.io/componentized/component/wac-loader&tag=0.1.3-dev",
       "type": "library",
       "version": "0.1.3-dev"
     },
-    "timestamp": "2026-12-10T18:59:08Z",
+    "timestamp": "2026-12-14T20:10:33Z",
     "tools": {
       "components": [
         {
