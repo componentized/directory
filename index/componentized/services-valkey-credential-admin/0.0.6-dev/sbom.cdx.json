@@ -122,7 +122,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c03711cb38cb5ab8b3004ca0a9c9bf3ee5b4b68c1d0be3d03f27c573877e2e84"
+          "content": "b15b18fa63feaac680985194e92d6da8f0f377312ed22d4aa56abaa437536db9"
         }
       ],
       "name": "componentized:services-keyvalue-credential-admin",
@@ -2167,7 +2167,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
       "description": "Low-level support for bindings generation based on WIT files for use with `wit-bindgen-cli` and other languages. ",
       "externalReferences": [
         {
@@ -2178,7 +2178,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3c6867b6847414aa0a615dde361dacb9b575ea1feff3934e90a9c55b363a36d1"
+          "content": "f47b523ab185873fcbfdad6782663bbf88288a54629c54b98e469d47e8b5e72a"
         }
       ],
       "licenses": [
@@ -2187,10 +2187,10 @@
         }
       ],
       "name": "wit-bindgen-core",
-      "purl": "pkg:cargo/wit-bindgen-core@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-core@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -2231,7 +2231,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1",
       "description": "Procedural macro paired with the `wit-bindgen` crate. ",
       "externalReferences": [
         {
@@ -2242,7 +2242,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0abcc527a511256e40d3f998e3cebd0bf545f155851eb8a8e0ba63d8659573eb"
+          "content": "cc90abd5838a3af8dadb5555ab4cf5cc779668f7933663f8a0426e60825e839e"
         }
       ],
       "licenses": [
@@ -2251,10 +2251,10 @@
         }
       ],
       "name": "wit-bindgen-rust-macro",
-      "purl": "pkg:cargo/wit-bindgen-rust-macro@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-rust-macro@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -2295,7 +2295,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1",
       "description": "Rust bindings generator for WIT and the component model, typically used through the `wit-bindgen` crate's `generate!` macro. ",
       "externalReferences": [
         {
@@ -2306,7 +2306,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "94333f13cee499930e21d577ba3c7b8b223358481c33f287ff28733c30ce8037"
+          "content": "060be78dcf606c34c6bdd867382a5684d9b5a1b1d458ec4e2f6681b7fafd0eb9"
         }
       ],
       "licenses": [
@@ -2315,10 +2315,10 @@
         }
       ],
       "name": "wit-bindgen-rust",
-      "purl": "pkg:cargo/wit-bindgen-rust@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-rust@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -2359,7 +2359,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1",
       "description": "Rust bindings generator and runtime support for WIT and the component model. Used when compiling Rust programs to the component model. ",
       "externalReferences": [
         {
@@ -2370,7 +2370,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d21697886cf446ab875ae73f86177a988995a70b3b64f630564bcfb5a332f8e1"
+          "content": "6e39ee55f27363e394170791f507cfad3e6168c0ac7bd14a243c08f410855b46"
         }
       ],
       "licenses": [
@@ -2379,10 +2379,10 @@
         }
       ],
       "name": "wit-bindgen",
-      "purl": "pkg:cargo/wit-bindgen@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen@0.64.1",
       "scope": "required",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -2709,7 +2709,7 @@
     {
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
       ],
       "ref": "path+file://./components/keyvalue-credential-admin#0.1.0"
     },
@@ -3052,7 +3052,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0",
         "registry+https://github.com/rust-lang/crates.io-index#wit-parser@0.264.0"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1"
     },
     {
       "dependsOn": [
@@ -3075,10 +3075,10 @@
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.107",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.47",
         "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1"
     },
     {
       "dependsOn": [
@@ -3101,10 +3101,10 @@
         "registry+https://github.com/rust-lang/crates.io-index#prettyplease@0.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
         "registry+https://github.com/rust-lang/crates.io-index#wit-component@0.264.0"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1"
     },
     {
       "dependsOn": [
@@ -3118,9 +3118,9 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.34",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
     },
     {
       "dependsOn": [
@@ -3204,19 +3204,19 @@
       "description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings in a Valkey server.",
       "externalReferences": [
         {
-          "comment": "revision 93e48ce80a4ac3b451d007409409dc8deb9b4f4d",
+          "comment": "revision 9972c580081972822a4db38ca50eda33b84b42a8",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/93e48ce80a4ac3b451d007409409dc8deb9b4f4d/components/valkey-credential-admin"
+          "url": "https://github.com/componentized/services/tree/9972c580081972822a4db38ca50eda33b84b42a8/components/valkey-credential-admin"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "eb9316aaaf6e7ee3125f2ebf2f12b9eb0631a407e6dedef26fbdec7630484933"
+          "content": "4d8d13d3c1c33d86d5f79ad7a3f394ef51fff72a5d384df0cafd0451f51cf905"
         }
       ],
       "licenses": [
@@ -3225,11 +3225,11 @@
         }
       ],
       "name": "componentized:services-valkey-credential-admin",
-      "purl": "pkg:oci/valkey-credential-admin@sha256%3Acb67c1e2d1ddc8f032405cbd69ed724a12f316e30cb2befe122f2671f57528d8?repository_url=ghcr.io/componentized/services/valkey-credential-admin&tag=0.0.6-dev",
+      "purl": "pkg:oci/valkey-credential-admin@sha256%3A44a4feeb55b9566a6e82f9fbc840035f9fdb792299e73346aee0c6f680b26e8a?repository_url=ghcr.io/componentized/services/valkey-credential-admin&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-09T21:26:35Z",
+    "timestamp": "2026-12-14T21:52:14Z",
     "tools": {
       "components": [
         {

@@ -122,7 +122,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "196bfaf5bf2ec895ac441213d001cb2dc3ade6d9a7cc061e57fef694547982c9"
+          "content": "48867d50f6b44933a354ce66fe1a87dc13e243f91468ec23870e21312ac1f5c3"
         }
       ],
       "name": "componentized:services-internal-valkey-lifecycle",
@@ -982,7 +982,7 @@
           "name": "Andrew Gallant"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.1",
       "description": "Low level datetime primitives for the Jiff library.",
       "externalReferences": [
         {
@@ -1001,7 +1001,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0df46fc314b4f458aee614afcd8676ed6cb3637413aa359d47d2646cbc038b79"
+          "content": "b1f918f02a7e79250969f68b51dd20caaf737427f9d48d66067690338cbce62c"
         }
       ],
       "licenses": [
@@ -1010,10 +1010,10 @@
         }
       ],
       "name": "jiff-core",
-      "purl": "pkg:cargo/jiff-core@1.1.0",
+      "purl": "pkg:cargo/jiff-core@1.1.1",
       "scope": "required",
       "type": "library",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "authors": [
@@ -1022,7 +1022,7 @@
           "name": "Andrew Gallant"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.1",
       "description": "A date-time library that encourages you to jump into the pit of success.  This library is heavily inspired by the Temporal project. ",
       "externalReferences": [
         {
@@ -1037,7 +1037,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "379ed44bd4e16d3926160e2b3a78b79ca0952ef5c037f124f554842ba272ef92"
+          "content": "9d5393684dfd5427b4d4082e58d89fcbf1d7ed781ccb099fa4abd2274a77c2ec"
         }
       ],
       "licenses": [
@@ -1046,10 +1046,10 @@
         }
       ],
       "name": "jiff",
-      "purl": "pkg:cargo/jiff@1.1.0",
+      "purl": "pkg:cargo/jiff@1.1.1",
       "scope": "required",
       "type": "library",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "authors": [
@@ -2243,7 +2243,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
       "description": "Low-level support for bindings generation based on WIT files for use with `wit-bindgen-cli` and other languages. ",
       "externalReferences": [
         {
@@ -2254,7 +2254,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3c6867b6847414aa0a615dde361dacb9b575ea1feff3934e90a9c55b363a36d1"
+          "content": "f47b523ab185873fcbfdad6782663bbf88288a54629c54b98e469d47e8b5e72a"
         }
       ],
       "licenses": [
@@ -2263,10 +2263,10 @@
         }
       ],
       "name": "wit-bindgen-core",
-      "purl": "pkg:cargo/wit-bindgen-core@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-core@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -2307,7 +2307,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1",
       "description": "Procedural macro paired with the `wit-bindgen` crate. ",
       "externalReferences": [
         {
@@ -2318,7 +2318,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0abcc527a511256e40d3f998e3cebd0bf545f155851eb8a8e0ba63d8659573eb"
+          "content": "cc90abd5838a3af8dadb5555ab4cf5cc779668f7933663f8a0426e60825e839e"
         }
       ],
       "licenses": [
@@ -2327,10 +2327,10 @@
         }
       ],
       "name": "wit-bindgen-rust-macro",
-      "purl": "pkg:cargo/wit-bindgen-rust-macro@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-rust-macro@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -2371,7 +2371,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1",
       "description": "Rust bindings generator for WIT and the component model, typically used through the `wit-bindgen` crate's `generate!` macro. ",
       "externalReferences": [
         {
@@ -2382,7 +2382,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "94333f13cee499930e21d577ba3c7b8b223358481c33f287ff28733c30ce8037"
+          "content": "060be78dcf606c34c6bdd867382a5684d9b5a1b1d458ec4e2f6681b7fafd0eb9"
         }
       ],
       "licenses": [
@@ -2391,10 +2391,10 @@
         }
       ],
       "name": "wit-bindgen-rust",
-      "purl": "pkg:cargo/wit-bindgen-rust@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-rust@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -2435,7 +2435,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1",
       "description": "Rust bindings generator and runtime support for WIT and the component model. Used when compiling Rust programs to the component model. ",
       "externalReferences": [
         {
@@ -2446,7 +2446,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d21697886cf446ab875ae73f86177a988995a70b3b64f630564bcfb5a332f8e1"
+          "content": "6e39ee55f27363e394170791f507cfad3e6168c0ac7bd14a243c08f410855b46"
         }
       ],
       "licenses": [
@@ -2455,10 +2455,10 @@
         }
       ],
       "name": "wit-bindgen",
-      "purl": "pkg:cargo/wit-bindgen@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen@0.64.1",
       "scope": "required",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -2785,8 +2785,8 @@
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.1",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
       ],
       "ref": "path+file://./components/internal-valkey-lifecycle#0.1.0"
     },
@@ -2915,15 +2915,15 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.1"
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.1",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35",
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.1"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#leb128fmt@0.1.0"
@@ -3143,7 +3143,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0",
         "registry+https://github.com/rust-lang/crates.io-index#wit-parser@0.264.0"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1"
     },
     {
       "dependsOn": [
@@ -3166,10 +3166,10 @@
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.107",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.47",
         "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1"
     },
     {
       "dependsOn": [
@@ -3192,10 +3192,10 @@
         "registry+https://github.com/rust-lang/crates.io-index#prettyplease@0.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
         "registry+https://github.com/rust-lang/crates.io-index#wit-component@0.264.0"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1"
     },
     {
       "dependsOn": [
@@ -3209,9 +3209,9 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.34",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
     },
     {
       "dependsOn": [
@@ -3295,19 +3295,19 @@
       "description": "Implements `componentized:services/service-lifecycle` for `valkey` services on a Valkey server, at the `hostname` and `port` keys in `wasi:config`, `127.0.0.1:6379` by default.",
       "externalReferences": [
         {
-          "comment": "revision 93e48ce80a4ac3b451d007409409dc8deb9b4f4d",
+          "comment": "revision 9972c580081972822a4db38ca50eda33b84b42a8",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/93e48ce80a4ac3b451d007409409dc8deb9b4f4d/components/valkey-lifecycle"
+          "url": "https://github.com/componentized/services/tree/9972c580081972822a4db38ca50eda33b84b42a8/components/valkey-lifecycle"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "717bc934bd43ea1721c3dd3c16fcbf36c5f622b837a72db220db07976d4c733f"
+          "content": "fdacee70ec7cbe1ade474ad00f3795cc295cb218ed383ad66a40422c1a2b7d36"
         }
       ],
       "licenses": [
@@ -3316,11 +3316,11 @@
         }
       ],
       "name": "componentized:services-valkey-lifecycle",
-      "purl": "pkg:oci/valkey-lifecycle@sha256%3A426daddb79ee770441f2851c2d656e322a6321333bca78bfeac1d5c4a5792cbf?repository_url=ghcr.io/componentized/services/valkey-lifecycle&tag=0.0.6-dev",
+      "purl": "pkg:oci/valkey-lifecycle@sha256%3A0992075a18baf0419bfdb0a0deaf61c7fbcae747f6460ade91b1a2d9ce5bd168?repository_url=ghcr.io/componentized/services/valkey-lifecycle&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-09T21:26:35Z",
+    "timestamp": "2026-12-14T21:52:14Z",
     "tools": {
       "components": [
         {
