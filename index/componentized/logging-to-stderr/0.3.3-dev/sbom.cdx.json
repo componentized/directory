@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5051dcc5400b07fd7417673f75f29b59f23d7747b4645f36169171e0baf304e9"
+          "content": "95e195240e6497a377562977af341e25682a1813bdb82364fd3f71eecf85062b"
         }
       ],
       "name": "componentized:logging-to-stdout",
@@ -329,7 +329,7 @@
           "name": "Andrew Gallant"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.1",
       "description": "Low level datetime primitives for the Jiff library.",
       "externalReferences": [
         {
@@ -348,7 +348,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0df46fc314b4f458aee614afcd8676ed6cb3637413aa359d47d2646cbc038b79"
+          "content": "b1f918f02a7e79250969f68b51dd20caaf737427f9d48d66067690338cbce62c"
         }
       ],
       "licenses": [
@@ -357,10 +357,10 @@
         }
       ],
       "name": "jiff-core",
-      "purl": "pkg:cargo/jiff-core@1.1.0",
+      "purl": "pkg:cargo/jiff-core@1.1.1",
       "scope": "required",
       "type": "library",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "authors": [
@@ -369,7 +369,7 @@
           "name": "Andrew Gallant"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.1",
       "description": "A date-time library that encourages you to jump into the pit of success.  This library is heavily inspired by the Temporal project. ",
       "externalReferences": [
         {
@@ -384,7 +384,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "379ed44bd4e16d3926160e2b3a78b79ca0952ef5c037f124f554842ba272ef92"
+          "content": "9d5393684dfd5427b4d4082e58d89fcbf1d7ed781ccb099fa4abd2274a77c2ec"
         }
       ],
       "licenses": [
@@ -393,10 +393,10 @@
         }
       ],
       "name": "jiff",
-      "purl": "pkg:cargo/jiff@1.1.0",
+      "purl": "pkg:cargo/jiff@1.1.1",
       "scope": "required",
       "type": "library",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "authors": [
@@ -1335,7 +1335,7 @@
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.1",
         "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
       ],
       "ref": "path+file://./components/to-stdout#0.1.0"
@@ -1380,15 +1380,15 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.1"
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#jiff-core@1.1.1",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35",
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#jiff@1.1.1"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#leb128fmt@0.1.0"
@@ -1590,19 +1590,19 @@
       "description": "Implements wasi:logging/logging@0.1.0-draft writing log statements to stderr via wasi:cli/stderr@0.3.0. A composition of [`to-stdout`](../to-stdout/) with its wasi:cli/stdout@0.3.0 import satisfied by wasi:cli/stderr@0.3.0.",
       "externalReferences": [
         {
-          "comment": "revision bf0ed795639bb08f708a3ed8e106e1f6a4ebc310",
+          "comment": "revision 93bff01c2bfe235044d3ac57913219ac7295f1a3",
           "type": "vcs",
           "url": "https://github.com/componentized/logging.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/logging/tree/bf0ed795639bb08f708a3ed8e106e1f6a4ebc310/components/to-stderr"
+          "url": "https://github.com/componentized/logging/tree/93bff01c2bfe235044d3ac57913219ac7295f1a3/components/to-stderr"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4da902d3683e8e9f64306512b3ff3cbb6df6de7a075efa72fb665ab6724e9560"
+          "content": "c113cef87541d9560dbe26514a3ff2d226370e68e7c2818e62b041de99818ec1"
         }
       ],
       "licenses": [
@@ -1611,11 +1611,11 @@
         }
       ],
       "name": "componentized:logging-to-stderr",
-      "purl": "pkg:oci/to-stderr@sha256%3Ae0f472f6a9cbed1dabca57a2e688451953c97e98913b80a28498fb60aee86121?repository_url=ghcr.io/componentized/logging/to-stderr&tag=0.3.3-dev",
+      "purl": "pkg:oci/to-stderr@sha256%3Adae7eac565fca6fdb1aa91876e18779e36a91cd912624135c52bd8e666b78628?repository_url=ghcr.io/componentized/logging/to-stderr&tag=0.3.3-dev",
       "type": "library",
       "version": "0.3.3-dev"
     },
-    "timestamp": "2026-12-08T03:40:48Z",
+    "timestamp": "2026-12-14T20:11:22Z",
     "tools": {
       "components": [
         {
