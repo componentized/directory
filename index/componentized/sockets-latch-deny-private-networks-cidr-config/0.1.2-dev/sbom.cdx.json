@@ -27,13 +27,13 @@
       "description": "Static config for `latch-cidr-egress` that denies originating outbound traffic to addresses that are not globally reachable, like private networks, loopback, link local and cloud metadata endpoints.",
       "externalReferences": [
         {
-          "comment": "revision 68accc52c362e21b3dc6753ec6628078e3d4d3d5",
+          "comment": "revision fd8f57083815b848db07c162e43079b5d0a1e971",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/68accc52c362e21b3dc6753ec6628078e3d4d3d5/components/latch-deny-private-networks-cidr-config"
+          "url": "https://github.com/componentized/sockets/tree/fd8f57083815b848db07c162e43079b5d0a1e971/components/latch-deny-private-networks-cidr-config"
         }
       ],
       "hashes": [
@@ -48,11 +48,11 @@
         }
       ],
       "name": "componentized:sockets-latch-deny-private-networks-cidr-config",
-      "purl": "pkg:oci/latch-deny-private-networks-cidr-config@sha256%3Af9860f2383d1893056244eda179081eb0c9049ef67786de168d9590b4ba08369?repository_url=ghcr.io/componentized/sockets/latch-deny-private-networks-cidr-config&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-deny-private-networks-cidr-config@sha256%3A871af2e1f70a2a14c3ba35c94ddad788d07e279d89f4223885aebaad7b38903f?repository_url=ghcr.io/componentized/sockets/latch-deny-private-networks-cidr-config&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-08T12:41:53Z",
+    "timestamp": "2026-12-14T20:14:08Z",
     "tools": {
       "components": [
         {

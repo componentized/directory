@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-tcp",
     "tag": "0.1.2-dev",
-    "digest": "sha256:2c92fa40de0f55b5ab8e26ea29694f4b717ec42581709eecf7eec8fbe551759e",
+    "digest": "sha256:32015ee7215e2007677fdb4130955373c06f8eda407af9976ee27c8867e587bb",
     "layer_digest": "sha256:49dff152642bb2a94756f363ad03d7372cdffdb43910b2123c2d7ac60528baf9",
     "size": 30876,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4299151858
+      "log_index": 4406448799
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-tcp",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:f849df1aa3a618b5902e00fdd2958fa8151ffa397382a2e299cd3bd97745c1d0",
+    "digest": "sha256:3436b299eecccdd87acf98b15bb83905b92215d4e7729eea995f78724fccf1d1",
     "layer_digest": "sha256:bccffa3479ae362b061d952692a31d7955e1fb5228af884f4751d46bb4c55500",
     "size": 305805,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4299152422
+      "log_index": 4406450249
     }
   },
-  "created": "2026-12-08T12:58:56.050700134Z",
+  "created": "2026-12-14T20:29:48.496310199Z",
   "annotations": {
     "org.opencontainers.image.description": "Sockets latch that implicitly denies all TCP operations.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "68accc52c362e21b3dc6753ec6628078e3d4d3d5",
+    "org.opencontainers.image.revision": "fd8f57083815b848db07c162e43079b5d0a1e971",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-deny-tcp",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/68accc52c362e21b3dc6753ec6628078e3d4d3d5/components/latch-deny-tcp",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/fd8f57083815b848db07c162e43079b5d0a1e971/components/latch-deny-tcp",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -79,7 +79,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4299152070
+    "log_index": 4406449449
   },
-  "indexed_at": "2026-12-08T13:08:11Z"
+  "indexed_at": "2026-12-14T20:40:10Z"
 }
