@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/config/overlay",
     "tag": "0.3.1-dev",
-    "digest": "sha256:6aec3a8720612ab1394b9165b9c1e09882060d299cbd60eaf1c1cee7477d78c8",
-    "layer_digest": "sha256:fc266adb7a5c300ea5e7511ba966bd90977eebe885279ace9d01b195a6006b91",
+    "digest": "sha256:691e31706c2096f54952da29cf3f2a8a5f6a8eb49cf6caa212effd6bd626d63b",
+    "layer_digest": "sha256:80b53dc8f511ed4f13a38ffcbb5ce08ff16b22100fd3244ef0bfdbb75262d7b1",
     "size": 34787,
     "signature": {
       "status": "verified",
@@ -16,33 +16,33 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/config",
       "git_ref": "refs/heads/main",
-      "log_index": 4410525910
+      "log_index": 4418728407
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/config/overlay",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:fc97e67fa2c643be011dfcc77e6f860fd64513f336a742b367440152352dd101",
-    "layer_digest": "sha256:d3800078fb4eb0e863ac872c20d9e56454dede77a9730886f28bbfa17a48daaa",
-    "size": 121152,
+    "digest": "sha256:98a8798c00e29cbe24414dd3b8fcbe058eb9141391bd04cf6244cbce6d50528e",
+    "layer_digest": "sha256:ac252e7e15c2587fc84af0729008b87ea2da4390d348160757a67b994e7a8ce7",
+    "size": 120951,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/config/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/config",
       "git_ref": "refs/heads/main",
-      "log_index": 4410526508
+      "log_index": 4418732926
     }
   },
-  "created": "2026-12-15T01:37:04.743439305Z",
+  "created": "2026-12-15T13:59:05.859462926Z",
   "annotations": {
     "org.opencontainers.image.description": "Combines value from two wasi:config/stores into a single store. The 'store' import is the base set of values, while the 'overlay' import, a mirror of the store interface, contributes additional values overriding in the case of a conflict.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "34dbb5017ab7994fdc0bc56e63596162189b5460",
+    "org.opencontainers.image.revision": "c1836e7ae668e0aac7bd7530f84ab0b3423d3f58",
     "org.opencontainers.image.source": "https://github.com/componentized/config.git",
     "org.opencontainers.image.title": "componentized:config-overlay",
-    "org.opencontainers.image.url": "https://github.com/componentized/config/tree/34dbb5017ab7994fdc0bc56e63596162189b5460/components/overlay",
+    "org.opencontainers.image.url": "https://github.com/componentized/config/tree/c1836e7ae668e0aac7bd7530f84ab0b3423d3f58/components/overlay",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -78,7 +78,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/config",
     "git_ref": "refs/heads/main",
-    "log_index": 4410526202
+    "log_index": 4418729881
   },
-  "indexed_at": "2026-12-15T01:39:49Z"
+  "indexed_at": "2026-12-15T14:04:59Z"
 }
