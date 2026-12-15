@@ -841,42 +841,6 @@
           "name": "David Tolnay"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.19",
-      "description": "Fast floating point to string conversion",
-      "externalReferences": [
-        {
-          "type": "documentation",
-          "url": "https://docs.rs/ryu"
-        },
-        {
-          "type": "vcs",
-          "url": "https://github.com/dtolnay/ryu"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "6ea1a2d0a644769cc99faa24c3ad26b379b786fe7c36fd3c546254801650e6dd"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "Apache-2.0 OR BSL-1.0"
-        }
-      ],
-      "name": "ryu",
-      "purl": "pkg:cargo/ryu@1.0.19",
-      "scope": "excluded",
-      "type": "library",
-      "version": "1.0.19"
-    },
-    {
-      "authors": [
-        {
-          "email": "dtolnay@gmail.com",
-          "name": "David Tolnay"
-        }
-      ],
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
       "description": "Parser and evaluator for Cargo's flavor of Semantic Versioning",
       "externalReferences": [
@@ -1039,17 +1003,7 @@
       "version": "1.0.228"
     },
     {
-      "authors": [
-        {
-          "email": "erick.tryzelaar@gmail.com",
-          "name": "Erick Tryzelaar"
-        },
-        {
-          "email": "dtolnay@gmail.com",
-          "name": "David Tolnay"
-        }
-      ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.138",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "description": "A JSON serialization file format",
       "externalReferences": [
         {
@@ -1064,7 +1018,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d434192e7da787e94a6ea7e9670b26a036d0ca41e0b7efb2676dd32bae872949"
+          "content": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
         }
       ],
       "licenses": [
@@ -1073,10 +1027,10 @@
         }
       ],
       "name": "serde_json",
-      "purl": "pkg:cargo/serde_json@1.0.138",
+      "purl": "pkg:cargo/serde_json@1.0.157",
       "scope": "excluded",
       "type": "library",
-      "version": "1.0.138"
+      "version": "1.0.157"
     },
     {
       "authors": [
@@ -1511,6 +1465,42 @@
       "scope": "excluded",
       "type": "library",
       "version": "0.264.0"
+    },
+    {
+      "authors": [
+        {
+          "email": "dtolnay@gmail.com",
+          "name": "David Tolnay"
+        }
+      ],
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23",
+      "description": "A double-to-string conversion algorithm based on Schubfach and xjb",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/zmij"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/dtolnay/zmij"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "zmij",
+      "purl": "pkg:cargo/zmij@1.0.23",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.23"
     }
   ],
   "dependencies": [
@@ -1654,9 +1644,6 @@
       "ref": "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.45"
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.19"
-    },
-    {
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228"
       ],
@@ -1684,10 +1671,10 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.14",
         "registry+https://github.com/rust-lang/crates.io-index#memchr@2.7.4",
-        "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.19",
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
+        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.138"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#slab@0.4.12"
@@ -1786,7 +1773,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.138",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0",
@@ -1804,11 +1791,14 @@
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.138",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.26",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-parser@0.264.0"
+    },
+    {
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
     },
     {
       "dependsOn": [],
@@ -1821,19 +1811,19 @@
       "description": "Sockets latch that randomly denies operations, to prove a component is resilient to failures.",
       "externalReferences": [
         {
-          "comment": "revision 2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24",
+          "comment": "revision 3452a0e69b1b2da8542799b24e20408e7e39a755",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24/components/latch-deny-random"
+          "url": "https://github.com/componentized/sockets/tree/3452a0e69b1b2da8542799b24e20408e7e39a755/components/latch-deny-random"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "66edbee39550b29c0e1f22f7c62be3ed6b432f2577790336b2ac56e38b69e586"
+          "content": "1c7d7cda25acf845e31100254dccffe5b3687ad890e0f433283124f5b53ab0a7"
         }
       ],
       "licenses": [
@@ -1842,11 +1832,11 @@
         }
       ],
       "name": "componentized:sockets-latch-deny-random",
-      "purl": "pkg:oci/latch-deny-random@sha256%3A3daf838d5d19510036cb24510ddc281f9b2a440bef5b5b2b653feee512aa4172?repository_url=ghcr.io/componentized/sockets/latch-deny-random&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-deny-random@sha256%3A21a5b65520e12d5b0d125185a2006f05f2daa4b48ee46dc4dc296684a2048476?repository_url=ghcr.io/componentized/sockets/latch-deny-random&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-15T00:44:59Z",
+    "timestamp": "2026-12-15T01:51:13Z",
     "tools": {
       "components": [
         {

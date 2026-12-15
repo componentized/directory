@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-ipv6",
     "tag": "0.1.2-dev",
-    "digest": "sha256:cf6db07dfa2210bcc2df5846e58b57f317d040bf273dd62eea21e31c9edee0fd",
-    "layer_digest": "sha256:509bd6326257a064c8da821cf275e16a5115ef19eb9bc506cc85f0fb45b95bde",
+    "digest": "sha256:16dbc6c6281cb34fa5a1b9ee79c4406f9ee0a2f94f07dcba19421e76f7842659",
+    "layer_digest": "sha256:16fe0540d05a239488bf21d305025e9318e2a73ab958e5379e288d9a5e7701dd",
     "size": 63486,
     "signature": {
       "status": "verified",
@@ -16,33 +16,33 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4410069432
+      "log_index": 4410828664
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-ipv6",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:9b4f5c285040e53f3dc3d28a28a4faa40777e1d47228e37406578e99ee531db4",
-    "layer_digest": "sha256:3915f40999628950aa773afa90e497fc672fb0446405ec84fb48865007954ea1",
-    "size": 487634,
+    "digest": "sha256:82b3932a679628c0def0d43948e0109059531b344dc06ece5aac7654ce03880d",
+    "layer_digest": "sha256:5f306d40630f49acb4bb47034ffae7a094f25f137d8e2da2e7b4322a2d96718a",
+    "size": 487636,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4410071537
+      "log_index": 4410830279
     }
   },
-  "created": "2026-12-15T01:00:17.917686236Z",
+  "created": "2026-12-15T02:06:59.561945408Z",
   "annotations": {
     "org.opencontainers.image.description": "Sockets latch that implicitly denies all IPv6 operations.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24",
+    "org.opencontainers.image.revision": "3452a0e69b1b2da8542799b24e20408e7e39a755",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-deny-ipv6",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24/components/latch-deny-ipv6",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/3452a0e69b1b2da8542799b24e20408e7e39a755/components/latch-deny-ipv6",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -79,7 +79,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4410070211
+    "log_index": 4410829177
   },
-  "indexed_at": "2026-12-15T01:13:47Z"
+  "indexed_at": "2026-12-15T02:18:35Z"
 }

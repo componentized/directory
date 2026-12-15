@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "51062badaf0b9206f3eeb82b8250cbf6ae6e85b98d59b20bb341a16262027a6c"
+          "content": "afab91eb5f66145278139b6385e9083038fdf01c93bbda161e8be029caf041aa"
         }
       ],
       "name": "componentized:sockets-latch-cidr-egress",
@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "46273d5186c13887f181c6111d3b51a2cddac2f0093ac40f4e4331a7afa91b40"
+          "content": "545502b91885e589bd54361fbb3da64df099a427e7e4c134ce049e4c2465288f"
         }
       ],
       "name": "componentized:sockets-latch-cidr-ingress",
@@ -28,7 +28,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "fd4e7bdba4ef4e09b7a018e36f1d730e94fc5fab4929509c948fde011991eb3a"
+          "content": "7a00dfa5591e8770e03f6bbb89d312dd7320d4e940c6d237f8293e79f0085c41"
         }
       ],
       "name": "componentized:sockets-latch-n2",
@@ -954,42 +954,6 @@
           "name": "David Tolnay"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.19",
-      "description": "Fast floating point to string conversion",
-      "externalReferences": [
-        {
-          "type": "documentation",
-          "url": "https://docs.rs/ryu"
-        },
-        {
-          "type": "vcs",
-          "url": "https://github.com/dtolnay/ryu"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "6ea1a2d0a644769cc99faa24c3ad26b379b786fe7c36fd3c546254801650e6dd"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "Apache-2.0 OR BSL-1.0"
-        }
-      ],
-      "name": "ryu",
-      "purl": "pkg:cargo/ryu@1.0.19",
-      "scope": "excluded",
-      "type": "library",
-      "version": "1.0.19"
-    },
-    {
-      "authors": [
-        {
-          "email": "dtolnay@gmail.com",
-          "name": "David Tolnay"
-        }
-      ],
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
       "description": "Parser and evaluator for Cargo's flavor of Semantic Versioning",
       "externalReferences": [
@@ -1152,17 +1116,7 @@
       "version": "1.0.228"
     },
     {
-      "authors": [
-        {
-          "email": "erick.tryzelaar@gmail.com",
-          "name": "Erick Tryzelaar"
-        },
-        {
-          "email": "dtolnay@gmail.com",
-          "name": "David Tolnay"
-        }
-      ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.138",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "description": "A JSON serialization file format",
       "externalReferences": [
         {
@@ -1177,7 +1131,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d434192e7da787e94a6ea7e9670b26a036d0ca41e0b7efb2676dd32bae872949"
+          "content": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
         }
       ],
       "licenses": [
@@ -1186,10 +1140,10 @@
         }
       ],
       "name": "serde_json",
-      "purl": "pkg:cargo/serde_json@1.0.138",
+      "purl": "pkg:cargo/serde_json@1.0.157",
       "scope": "excluded",
       "type": "library",
-      "version": "1.0.138"
+      "version": "1.0.157"
     },
     {
       "authors": [
@@ -1626,6 +1580,42 @@
       "version": "0.264.0"
     },
     {
+      "authors": [
+        {
+          "email": "dtolnay@gmail.com",
+          "name": "David Tolnay"
+        }
+      ],
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23",
+      "description": "A double-to-string conversion algorithm based on Schubfach and xjb",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/zmij"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/dtolnay/zmij"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "zmij",
+      "purl": "pkg:cargo/zmij@1.0.23",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.23"
+    },
+    {
       "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
@@ -1826,9 +1816,6 @@
       "ref": "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.45"
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.19"
-    },
-    {
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228"
       ],
@@ -1856,10 +1843,10 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.14",
         "registry+https://github.com/rust-lang/crates.io-index#memchr@2.7.4",
-        "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.19",
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
+        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.138"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#slab@0.4.12"
@@ -1958,7 +1945,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.138",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0",
@@ -1976,11 +1963,14 @@
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.138",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.26",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-parser@0.264.0"
+    },
+    {
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
     },
     {
       "dependsOn": [],
@@ -1993,19 +1983,19 @@
       "description": "Socket latch that uses CIDR ranges to grant or deny traffic originating in either direction based on the remote address. Return traffic is not restricted.",
       "externalReferences": [
         {
-          "comment": "revision 2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24",
+          "comment": "revision 3452a0e69b1b2da8542799b24e20408e7e39a755",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24/components/latch-cidr"
+          "url": "https://github.com/componentized/sockets/tree/3452a0e69b1b2da8542799b24e20408e7e39a755/components/latch-cidr"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "42f8257587b24956ea0ffad6267f8abdcc68e8aa8a80d1ea69faad3c20b6f95d"
+          "content": "f04ab2b11526a107f86021214dba5cc6ea4ae17a258edc804940cda6f71e94b9"
         }
       ],
       "licenses": [
@@ -2014,11 +2004,11 @@
         }
       ],
       "name": "componentized:sockets-latch-cidr",
-      "purl": "pkg:oci/latch-cidr@sha256%3A2d43acd94529a2541be5d4ca1c3dc1294ce7357ac97a8a49697f758ffe5d6880?repository_url=ghcr.io/componentized/sockets/latch-cidr&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-cidr@sha256%3Aa8455ba46fa7b422aeac5970987e1781561bc8d8b97c8d8768751a5e7378c68d?repository_url=ghcr.io/componentized/sockets/latch-cidr&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-15T00:44:59Z",
+    "timestamp": "2026-12-15T01:51:13Z",
     "tools": {
       "components": [
         {

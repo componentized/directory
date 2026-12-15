@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-bind",
     "tag": "0.1.2-dev",
-    "digest": "sha256:2627ddb556265cdc0184bcf60a18120ee461e204d8dfdbceb595b74d40b5d027",
-    "layer_digest": "sha256:d47f8a4fc809c9245dfadd6f0fa829f67574f0bb617ee008747e8b9e632901ec",
+    "digest": "sha256:7df8c5871273ae2076e0781e3f65b15393e5593b9c7d79920ecf46048657e27d",
+    "layer_digest": "sha256:70da85a8732889d862d5b8989ee12c6e5a10bd95c3b3ba8a27602c8171f5510a",
     "size": 33469,
     "signature": {
       "status": "verified",
@@ -16,15 +16,15 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4410048765
+      "log_index": 4410812761
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-bind",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:d202e22e7530c752ad5089f1245d428e7e0a026f1090401a4163e5c80cb76396",
-    "layer_digest": "sha256:f5cd47453fb526c45d816309602a937ed0f15396154141f801644c02f6571847",
+    "digest": "sha256:0b24ca75a0a73333c9c143bf1c32ad7b97e958765d9f33d8c0b8da6e31c7b1f1",
+    "layer_digest": "sha256:2526144a835dae8e21cbe0d5dca166f24977776c7fd794792a09d4cc5dccd597",
     "size": 305583,
     "signature": {
       "status": "verified",
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4410050986
+      "log_index": 4410813829
     }
   },
-  "created": "2026-12-15T00:57:27.277336688Z",
+  "created": "2026-12-15T02:04:37.669858769Z",
   "annotations": {
     "org.opencontainers.image.description": "Sockets latch that implicitly denies explicitly binding tcp and udp sockets to a local address.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24",
+    "org.opencontainers.image.revision": "3452a0e69b1b2da8542799b24e20408e7e39a755",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-deny-bind",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24/components/latch-deny-bind",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/3452a0e69b1b2da8542799b24e20408e7e39a755/components/latch-deny-bind",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -79,7 +79,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4410049227
+    "log_index": 4410813031
   },
-  "indexed_at": "2026-12-15T01:13:09Z"
+  "indexed_at": "2026-12-15T02:17:48Z"
 }

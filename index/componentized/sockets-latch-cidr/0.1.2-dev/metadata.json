@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-cidr",
     "tag": "0.1.2-dev",
-    "digest": "sha256:2d43acd94529a2541be5d4ca1c3dc1294ce7357ac97a8a49697f758ffe5d6880",
-    "layer_digest": "sha256:42f8257587b24956ea0ffad6267f8abdcc68e8aa8a80d1ea69faad3c20b6f95d",
-    "size": 291695,
+    "digest": "sha256:a8455ba46fa7b422aeac5970987e1781561bc8d8b97c8d8768751a5e7378c68d",
+    "layer_digest": "sha256:f04ab2b11526a107f86021214dba5cc6ea4ae17a258edc804940cda6f71e94b9",
+    "size": 291697,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4410011439
+      "log_index": 4410789080
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-cidr",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:c8655c8f153d6f83af249025b0ffc90cc0f37a49f20040ac3ca97584494a1f45",
-    "layer_digest": "sha256:853cc637fb2896a2111728ae77821c2d00e370246b3c981022aa268da58add30",
-    "size": 3399374,
+    "digest": "sha256:c26634dc0d04473b623a735326d4599468052fbdd76f261759976b764e2bd635",
+    "layer_digest": "sha256:f1c3f8b241687594e6082b1e8cd6c692782c7cea1cf3210323a13f91bf7cc7eb",
+    "size": 3397939,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4410018946
+      "log_index": 4410790425
     }
   },
-  "created": "2026-12-15T00:52:30.802987070Z",
+  "created": "2026-12-15T02:01:03.607377512Z",
   "annotations": {
     "org.opencontainers.image.description": "Socket latch that uses CIDR ranges to grant or deny traffic originating in either direction based on the remote address. Return traffic is not restricted.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24",
+    "org.opencontainers.image.revision": "3452a0e69b1b2da8542799b24e20408e7e39a755",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-cidr",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24/components/latch-cidr",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/3452a0e69b1b2da8542799b24e20408e7e39a755/components/latch-cidr",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -73,18 +73,18 @@
   ],
   "parts": [
     {
-      "digest": "sha256:51062badaf0b9206f3eeb82b8250cbf6ae6e85b98d59b20bb341a16262027a6c",
+      "digest": "sha256:afab91eb5f66145278139b6385e9083038fdf01c93bbda161e8be029caf041aa",
       "size": 121554,
       "code": true
     },
     {
-      "digest": "sha256:46273d5186c13887f181c6111d3b51a2cddac2f0093ac40f4e4331a7afa91b40",
+      "digest": "sha256:545502b91885e589bd54361fbb3da64df099a427e7e4c134ce049e4c2465288f",
       "size": 123572,
       "code": true
     },
     {
-      "digest": "sha256:fd4e7bdba4ef4e09b7a018e36f1d730e94fc5fab4929509c948fde011991eb3a",
-      "size": 44973,
+      "digest": "sha256:7a00dfa5591e8770e03f6bbb89d312dd7320d4e940c6d237f8293e79f0085c41",
+      "size": 44975,
       "code": true
     }
   ],
@@ -168,7 +168,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4410018341
+    "log_index": 4410789493
   },
-  "indexed_at": "2026-12-15T01:12:17Z"
+  "indexed_at": "2026-12-15T02:16:40Z"
 }
