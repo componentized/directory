@@ -2,23 +2,23 @@
   "bomFormat": "CycloneDX",
   "components": [
     {
-      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.1",
       "name": "componentized-constants-cli",
-      "purl": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "purl": "pkg:cargo/componentized-constants-cli@0.2.1",
       "type": "library",
-      "version": "0.2.0"
+      "version": "0.2.1"
     }
   ],
   "dependencies": [
     {
       "dependsOn": [
-        "pkg:cargo/componentized-constants-cli@0.2.0"
+        "pkg:cargo/componentized-constants-cli@0.2.1"
       ],
       "ref": "component:componentized:valkey-as-keyvalue-constants"
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-constants-cli@0.2.0"
+      "ref": "pkg:cargo/componentized-constants-cli@0.2.1"
     }
   ],
   "metadata": {
@@ -27,19 +27,19 @@
       "description": "The keys of the `as-keyvalue` secrets and their defaults, as constants.",
       "externalReferences": [
         {
-          "comment": "revision 7453e12c922dbc75e6593bb1342e924ef2269339",
+          "comment": "revision 08ab1a9a04687e3f7126d9516d4298234aac45b8",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/7453e12c922dbc75e6593bb1342e924ef2269339/components/as-keyvalue-constants"
+          "url": "https://github.com/componentized/valkey/tree/08ab1a9a04687e3f7126d9516d4298234aac45b8/components/as-keyvalue-constants"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "86b8a05292135975f20a38fced65dc29ae3c24c9a6aa7059e6d75ddfe8e6bcd1"
+          "content": "1b71eb890471d55f5ed594d94c89f4643653f728a3f916710db1f85ddea32cd0"
         }
       ],
       "licenses": [
@@ -48,17 +48,17 @@
         }
       ],
       "name": "componentized:valkey-as-keyvalue-constants",
-      "purl": "pkg:oci/as-keyvalue-constants@sha256%3Aa8d14118a3585890013803d7ea897cecfd4567f79304f43484d442af60af5112?repository_url=ghcr.io/componentized/valkey/as-keyvalue-constants&tag=0.3.1-dev",
+      "purl": "pkg:oci/as-keyvalue-constants@sha256%3A927b08f87ec8bb5b681913e6295edef519ec170bc1405f645e9f72872241f4b5?repository_url=ghcr.io/componentized/valkey/as-keyvalue-constants&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-10T14:54:02Z",
+    "timestamp": "2026-12-15T00:49:06Z",
     "tools": {
       "components": [
         {
           "name": "componentized-constants-cli",
           "type": "application",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ]
     }

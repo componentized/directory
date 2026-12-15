@@ -122,7 +122,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4315edbe3e28c77af1d7c3f0c41ff57a886c67271fb0e790e3a8451f60ea2937"
+          "content": "34a8248e48968fd7749af2d37fc319358f8141f657596f47fb92c11a506301ab"
         }
       ],
       "name": "componentized:valkey-as-keyvalue",
@@ -133,7 +133,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "86b8a05292135975f20a38fced65dc29ae3c24c9a6aa7059e6d75ddfe8e6bcd1"
+          "content": "1b71eb890471d55f5ed594d94c89f4643653f728a3f916710db1f85ddea32cd0"
         }
       ],
       "name": "componentized:valkey-as-keyvalue-constants",
@@ -144,7 +144,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "027f4fc2a0bd857f71c7ece6a6bdb61cc92f3523d35385a4002955fd7ffc1847"
+          "content": "ed6468532c09841a0680e4cf0ae20af6ef12d11ba46016dd40155060cd056312"
         }
       ],
       "name": "componentized:valkey-as-keyvalue-latch-key-config",
@@ -155,7 +155,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "584fdce97c983cca6a542b168471eb38fc81b1d4f5812e0d7601e93c697f99fa"
+          "content": "db255c678c596bf69e04211401dc006a05db12458b6900a5fdb055b393aa72c4"
         }
       ],
       "name": "componentized:valkey-commands",
@@ -166,7 +166,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "50bd670382c747c63e4745d8512256607ba84766ec008a013b7a1ec1dcf706ab"
+          "content": "f08964f0a7f8296889c028dd5bd175069c7e9e43126e56ceb3e782cea2a9a918"
         }
       ],
       "name": "componentized:valkey-connection",
@@ -177,7 +177,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5f7462c88c2fb7c290bafeedae8f9a44fa7952ce50bf4a0ca02f3e7a110d8c5b"
+          "content": "c1bf4dc38c28ede21fea97d40eb4300fe5963c2062c81b92eccbc0d63b81e074"
         }
       ],
       "name": "componentized:valkey-tcp",
@@ -188,7 +188,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c7cfccfc80417f4d3e4067cb3119dd733cef5711b8834df9322202d3c599e85f"
+          "content": "f9773bb2c58f916bf65384e2731c867575d20368126632312ef00df6875a2818"
         }
       ],
       "name": "componentized:valkey-tcp-connector",
@@ -199,7 +199,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "43dd0b8606e3486cc628b26c6c40e4efbdef8f11b6e6687e30b2873b483e7386"
+          "content": "8b8d41e2fbdef99e5b3f2f12e16165ee215c4a9848b7bc421923b8606c546c76"
         }
       ],
       "name": "componentized:valkey-tcp-connector-constants",
@@ -311,18 +311,18 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.1",
       "name": "componentized-constants-cli",
-      "purl": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "purl": "pkg:cargo/componentized-constants-cli@0.2.1",
       "type": "library",
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
-      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "name": "componentized-static-config-cli",
-      "purl": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "purl": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "type": "library",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
     {
       "authors": [
@@ -2400,13 +2400,13 @@
     },
     {
       "dependsOn": [
-        "pkg:cargo/componentized-constants-cli@0.2.0"
+        "pkg:cargo/componentized-constants-cli@0.2.1"
       ],
       "ref": "component:componentized:valkey-as-keyvalue-constants"
     },
     {
       "dependsOn": [
-        "pkg:cargo/componentized-static-config-cli@0.3.0"
+        "pkg:cargo/componentized-static-config-cli@0.3.1"
       ],
       "ref": "component:componentized:valkey-as-keyvalue-latch-key-config"
     },
@@ -2440,7 +2440,7 @@
     },
     {
       "dependsOn": [
-        "pkg:cargo/componentized-constants-cli@0.2.0"
+        "pkg:cargo/componentized-constants-cli@0.2.1"
       ],
       "ref": "component:componentized:valkey-tcp-connector-constants"
     },
@@ -2502,11 +2502,11 @@
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-constants-cli@0.2.0"
+      "ref": "pkg:cargo/componentized-constants-cli@0.2.1"
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-static-config-cli@0.3.0"
+      "ref": "pkg:cargo/componentized-static-config-cli@0.3.1"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.104"
@@ -2939,19 +2939,19 @@
       "description": "Client for interacting with a Valkey server, as `componentized:valkey` and `wasmcloud:keyvalue`.",
       "externalReferences": [
         {
-          "comment": "revision 7453e12c922dbc75e6593bb1342e924ef2269339",
+          "comment": "revision 08ab1a9a04687e3f7126d9516d4298234aac45b8",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/7453e12c922dbc75e6593bb1342e924ef2269339/components/client"
+          "url": "https://github.com/componentized/valkey/tree/08ab1a9a04687e3f7126d9516d4298234aac45b8/components/client"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a5c8f1daa08d63e80b73fa930c6f5525038bbdd8c731ae4affe244c631f98857"
+          "content": "15b293b8381ec4a397480b8208e39d79cbfe1de357e061f2b918f27cfc292095"
         }
       ],
       "licenses": [
@@ -2960,11 +2960,11 @@
         }
       ],
       "name": "componentized:valkey-client",
-      "purl": "pkg:oci/client@sha256%3A8ce98eda3b227695181f9f2063d7408464c7025924811fc82c484ddf08cb5168?repository_url=ghcr.io/componentized/valkey/client&tag=0.3.1-dev",
+      "purl": "pkg:oci/client@sha256%3A1731e009bbd7742e7e59b5d532bd4dceed2c3dbb4f08b743fb710f530c7ddac3?repository_url=ghcr.io/componentized/valkey/client&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-10T14:54:02Z",
+    "timestamp": "2026-12-15T00:49:06Z",
     "tools": {
       "components": [
         {
@@ -2975,12 +2975,12 @@
         {
           "name": "componentized-constants-cli",
           "type": "application",
-          "version": "0.2.0"
+          "version": "0.2.1"
         },
         {
           "name": "componentized-static-config-cli",
           "type": "application",
-          "version": "0.3.0"
+          "version": "0.3.1"
         },
         {
           "name": "cosign",

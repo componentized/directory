@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/valkey/tcp-connector",
     "tag": "0.3.1-dev",
-    "digest": "sha256:5e83d421eba1dcc449cac49d73a805909225c6d4ecc45bbed965b96d7c2c3e5f",
-    "layer_digest": "sha256:c7cfccfc80417f4d3e4067cb3119dd733cef5711b8834df9322202d3c599e85f",
+    "digest": "sha256:42a11762c46a9b1b31237a4ed762f54a1438ca609f3641e633005c682fa0f7b6",
+    "layer_digest": "sha256:f9773bb2c58f916bf65384e2731c867575d20368126632312ef00df6875a2818",
     "size": 73387,
     "signature": {
       "status": "verified",
@@ -16,15 +16,15 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4332953677
+      "log_index": 4410078815
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/valkey/tcp-connector",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:91f1775f96eecacc193a9964ab002ff2c2f5ebb253c1a173d2ccb6d4621f446c",
-    "layer_digest": "sha256:9b979a3b8d4e5c1ec55949aaeb9dad4f8d5327aa8ab61c5e28e8776445efcf9d",
+    "digest": "sha256:e35eda049e2a8420285acf6bd79f3a12ffa920f7f383213ab8c70bdd5d3893e2",
+    "layer_digest": "sha256:07c97883f830d95b56b7548fdb613f80b2e08e319975eaf6d3ffeb31fec7506e",
     "size": 919262,
     "signature": {
       "status": "verified",
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4332954954
+      "log_index": 4410080507
     }
   },
-  "created": "2026-12-10T15:10:39.565976969Z",
+  "created": "2026-12-15T01:01:41.026017824Z",
   "annotations": {
     "org.opencontainers.image.description": "A connector for connections over TCP, to the server configured with `componentized:secrets@0.1.1`, every key is a secret, a secret that is not found is unset.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "7453e12c922dbc75e6593bb1342e924ef2269339",
+    "org.opencontainers.image.revision": "08ab1a9a04687e3f7126d9516d4298234aac45b8",
     "org.opencontainers.image.source": "https://github.com/componentized/valkey.git",
     "org.opencontainers.image.title": "componentized:valkey-tcp-connector",
-    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/7453e12c922dbc75e6593bb1342e924ef2269339/components/tcp-connector",
+    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/08ab1a9a04687e3f7126d9516d4298234aac45b8/components/tcp-connector",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -86,7 +86,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/valkey",
     "git_ref": "refs/heads/main",
-    "log_index": 4332954087
+    "log_index": 4410079342
   },
-  "indexed_at": "2026-12-10T15:14:23Z"
+  "indexed_at": "2026-12-15T01:17:55Z"
 }

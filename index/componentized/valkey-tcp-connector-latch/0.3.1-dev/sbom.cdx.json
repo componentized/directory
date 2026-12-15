@@ -234,7 +234,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "72067b04cac9861e4c31ee23d885a5006c443de32dcb70144c394d1065a14d7d"
+          "content": "de68b3250982e11d397a195007c62055653661b7326ffbde64af8153fad2debc"
         }
       ],
       "name": "componentized:valkey-internal-tcp-connector-egress-config",
@@ -245,7 +245,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "671b499b847dea80e7f4034882115792ccc1acb52f828565d9eb2d1e3309c1d7"
+          "content": "d137aacadeae1d6aa3ec41953186cb2c38b87ebbdb5b738295fcf4ff944e8f08"
         }
       ],
       "name": "componentized:valkey-internal-tcp-connector-lookup-config",
@@ -256,7 +256,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "43dd0b8606e3486cc628b26c6c40e4efbdef8f11b6e6687e30b2873b483e7386"
+          "content": "8b8d41e2fbdef99e5b3f2f12e16165ee215c4a9848b7bc421923b8606c546c76"
         }
       ],
       "name": "componentized:valkey-tcp-connector-constants",
@@ -289,11 +289,11 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.1",
       "name": "componentized-constants-cli",
-      "purl": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "purl": "pkg:cargo/componentized-constants-cli@0.2.1",
       "type": "library",
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
       "authors": [
@@ -1836,7 +1836,7 @@
     },
     {
       "dependsOn": [
-        "pkg:cargo/componentized-constants-cli@0.2.0"
+        "pkg:cargo/componentized-constants-cli@0.2.1"
       ],
       "ref": "component:componentized:valkey-tcp-connector-constants"
     },
@@ -1854,7 +1854,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-constants-cli@0.2.0"
+      "ref": "pkg:cargo/componentized-constants-cli@0.2.1"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.104"
@@ -2142,19 +2142,19 @@
       "description": "A `componentized:sockets` latch limiting network access to the Valkey server in the `tcp-connector` secrets, denying every other socket.",
       "externalReferences": [
         {
-          "comment": "revision 7453e12c922dbc75e6593bb1342e924ef2269339",
+          "comment": "revision 08ab1a9a04687e3f7126d9516d4298234aac45b8",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/7453e12c922dbc75e6593bb1342e924ef2269339/components/tcp-connector-latch"
+          "url": "https://github.com/componentized/valkey/tree/08ab1a9a04687e3f7126d9516d4298234aac45b8/components/tcp-connector-latch"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b952a6e1ddecccec4cecb33de75b42f7a88600ce21bcb425d404a93c9f6ba602"
+          "content": "626530f238f8d921110800aa7e3dd64043810b0e1e52f837c6a5be4e30ed2f2d"
         }
       ],
       "licenses": [
@@ -2163,11 +2163,11 @@
         }
       ],
       "name": "componentized:valkey-tcp-connector-latch",
-      "purl": "pkg:oci/tcp-connector-latch@sha256%3Ac9143bd3bf7a0c620c70a356fe6513a1040049bb72184130c6878e27d553c524?repository_url=ghcr.io/componentized/valkey/tcp-connector-latch&tag=0.3.1-dev",
+      "purl": "pkg:oci/tcp-connector-latch@sha256%3Aef95b3a3663fdeb2c6aa263350e371f605cc2a95bf298506f0b50ce081d03e2a?repository_url=ghcr.io/componentized/valkey/tcp-connector-latch&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-10T14:54:02Z",
+    "timestamp": "2026-12-15T00:49:06Z",
     "tools": {
       "components": [
         {
@@ -2178,7 +2178,7 @@
         {
           "name": "componentized-constants-cli",
           "type": "application",
-          "version": "0.2.0"
+          "version": "0.2.1"
         },
         {
           "name": "wkg",

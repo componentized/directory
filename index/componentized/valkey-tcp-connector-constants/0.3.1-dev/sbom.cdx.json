@@ -2,23 +2,23 @@
   "bomFormat": "CycloneDX",
   "components": [
     {
-      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.1",
       "name": "componentized-constants-cli",
-      "purl": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "purl": "pkg:cargo/componentized-constants-cli@0.2.1",
       "type": "library",
-      "version": "0.2.0"
+      "version": "0.2.1"
     }
   ],
   "dependencies": [
     {
       "dependsOn": [
-        "pkg:cargo/componentized-constants-cli@0.2.0"
+        "pkg:cargo/componentized-constants-cli@0.2.1"
       ],
       "ref": "component:componentized:valkey-tcp-connector-constants"
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-constants-cli@0.2.0"
+      "ref": "pkg:cargo/componentized-constants-cli@0.2.1"
     }
   ],
   "metadata": {
@@ -27,19 +27,19 @@
       "description": "The keys of the `tcp-connector` config and their defaults, as constants.",
       "externalReferences": [
         {
-          "comment": "revision 7453e12c922dbc75e6593bb1342e924ef2269339",
+          "comment": "revision 08ab1a9a04687e3f7126d9516d4298234aac45b8",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/7453e12c922dbc75e6593bb1342e924ef2269339/components/tcp-connector-constants"
+          "url": "https://github.com/componentized/valkey/tree/08ab1a9a04687e3f7126d9516d4298234aac45b8/components/tcp-connector-constants"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "43dd0b8606e3486cc628b26c6c40e4efbdef8f11b6e6687e30b2873b483e7386"
+          "content": "8b8d41e2fbdef99e5b3f2f12e16165ee215c4a9848b7bc421923b8606c546c76"
         }
       ],
       "licenses": [
@@ -48,17 +48,17 @@
         }
       ],
       "name": "componentized:valkey-tcp-connector-constants",
-      "purl": "pkg:oci/tcp-connector-constants@sha256%3A775ab6d712d2c9aee0890f081ea9db0d91626b7544d65f9f55fbb814096ff90f?repository_url=ghcr.io/componentized/valkey/tcp-connector-constants&tag=0.3.1-dev",
+      "purl": "pkg:oci/tcp-connector-constants@sha256%3A5e638024ac158eaf9351a72c81dbc80d8d1c1a1dd4333475ca9e7d126c277c0b?repository_url=ghcr.io/componentized/valkey/tcp-connector-constants&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-10T14:54:02Z",
+    "timestamp": "2026-12-15T00:49:06Z",
     "tools": {
       "components": [
         {
           "name": "componentized-constants-cli",
           "type": "application",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ]
     }
