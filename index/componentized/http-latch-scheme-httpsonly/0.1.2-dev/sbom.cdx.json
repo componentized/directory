@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ce823e3132d6bf3ddaf8e6636429cacd464b37251d0837f14daaec525dc9e87c"
+          "content": "7be0710cb85f15b0ee2d58556b1e157a4364b51e8cdf47ed98b9905f687eb229"
         }
       ],
       "name": "componentized:http-latch-scheme",
@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d9ff925a2c5573cb2fa27fc00968b0042ee240b974e493b067b0d01a984e1e57"
+          "content": "75a822273e6bdf5c9ade5a29c289427a3302dd55a4847c89432cb728d4cc090a"
         }
       ],
       "name": "componentized:http-latch-scheme-httpsonly-config",
@@ -63,11 +63,11 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "name": "componentized-static-config-cli",
-      "purl": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "purl": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "type": "library",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
     {
       "authors": [
@@ -1520,7 +1520,7 @@
     },
     {
       "dependsOn": [
-        "pkg:cargo/componentized-static-config-cli@0.3.0"
+        "pkg:cargo/componentized-static-config-cli@0.3.1"
       ],
       "ref": "component:componentized:http-latch-scheme-httpsonly-config"
     },
@@ -1542,7 +1542,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-static-config-cli@0.3.0"
+      "ref": "pkg:cargo/componentized-static-config-cli@0.3.1"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.104"
@@ -1822,19 +1822,19 @@
       "description": "HTTP latch that denies every request scheme except HTTPS.",
       "externalReferences": [
         {
-          "comment": "revision ac6e551a5d4c436c9779709c853db58245c8313e",
+          "comment": "revision 4642610fec88cba2b3d0058b11cba9150904ca22",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/ac6e551a5d4c436c9779709c853db58245c8313e/components/latch-scheme-httpsonly"
+          "url": "https://github.com/componentized/http/tree/4642610fec88cba2b3d0058b11cba9150904ca22/components/latch-scheme-httpsonly"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "093142a8de012fef1ece49d6390c03cd2230c4ecbb72bfc983e7d982fba39ce9"
+          "content": "e08b1d85eb109312424d9cdb208d578075d9eb35e39bafcc8925973ae6a266db"
         }
       ],
       "licenses": [
@@ -1843,11 +1843,11 @@
         }
       ],
       "name": "componentized:http-latch-scheme-httpsonly",
-      "purl": "pkg:oci/latch-scheme-httpsonly@sha256%3A6feae828356a617174997f8e3c9cce5ea45bfd3b9d827d11ff38b5e418ffecd5?repository_url=ghcr.io/componentized/http/latch-scheme-httpsonly&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-scheme-httpsonly@sha256%3A21ce33d3cd89124164f51cc5e0b0c90b574b2f82f9dfa630f6aed6037c5ebbe6?repository_url=ghcr.io/componentized/http/latch-scheme-httpsonly&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-14T20:09:56Z",
+    "timestamp": "2026-12-15T00:35:56Z",
     "tools": {
       "components": [
         {
@@ -1858,7 +1858,7 @@
         {
           "name": "componentized-static-config-cli",
           "type": "application",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       ]
     }

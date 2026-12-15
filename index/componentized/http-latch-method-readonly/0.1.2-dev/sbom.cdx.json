@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8f3fcf2c7887bda57fd3d74084a246811d15a9823a67682e9079fc878b0550f7"
+          "content": "0e68bdd059b955f8317f3b3b76a3c936bf28c1bbd13447d339b4c8936760bf04"
         }
       ],
       "name": "componentized:http-latch-method",
@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c23a06ebaf759b1d7ccc78246dbbe09e73b2a0ef0c8605acbb5c27a3c2493732"
+          "content": "7e5f1252ba25c2f9382a84a0269d3d1ad3076e61a0997c95982837530dfce270"
         }
       ],
       "name": "componentized:http-latch-method-readonly-config",
@@ -63,11 +63,11 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "name": "componentized-static-config-cli",
-      "purl": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "purl": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "type": "library",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
     {
       "authors": [
@@ -1520,7 +1520,7 @@
     },
     {
       "dependsOn": [
-        "pkg:cargo/componentized-static-config-cli@0.3.0"
+        "pkg:cargo/componentized-static-config-cli@0.3.1"
       ],
       "ref": "component:componentized:http-latch-method-readonly-config"
     },
@@ -1542,7 +1542,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-static-config-cli@0.3.0"
+      "ref": "pkg:cargo/componentized-static-config-cli@0.3.1"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.104"
@@ -1822,19 +1822,19 @@
       "description": "HTTP latch that denies every request method except GET, HEAD, QUERY and OPTIONS.",
       "externalReferences": [
         {
-          "comment": "revision ac6e551a5d4c436c9779709c853db58245c8313e",
+          "comment": "revision 4642610fec88cba2b3d0058b11cba9150904ca22",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/ac6e551a5d4c436c9779709c853db58245c8313e/components/latch-method-readonly"
+          "url": "https://github.com/componentized/http/tree/4642610fec88cba2b3d0058b11cba9150904ca22/components/latch-method-readonly"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b33634e811d589ebae07a24d0f82e590de75e43d8a45db6b9c84614ae545e1f4"
+          "content": "c80732ccf6f289a80900fa2d0c6bd9d8612fd57f76f5c85ef9cd670ce6676085"
         }
       ],
       "licenses": [
@@ -1843,11 +1843,11 @@
         }
       ],
       "name": "componentized:http-latch-method-readonly",
-      "purl": "pkg:oci/latch-method-readonly@sha256%3A647a5f0d56d7ce9d78ef88ca32adccb0e4c876a7a955227c449e13b5faa039ae?repository_url=ghcr.io/componentized/http/latch-method-readonly&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-method-readonly@sha256%3Af2e5fec6230c9d5c0d608c17162368b44890ff579c4256cdc95dce797324418f?repository_url=ghcr.io/componentized/http/latch-method-readonly&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-14T20:09:56Z",
+    "timestamp": "2026-12-15T00:35:56Z",
     "tools": {
       "components": [
         {
@@ -1858,7 +1858,7 @@
         {
           "name": "componentized-static-config-cli",
           "type": "application",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       ]
     }

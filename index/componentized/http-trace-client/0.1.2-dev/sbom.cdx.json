@@ -23,15 +23,15 @@
       "version": "1.100.1"
     },
     {
-      "bom-ref": "pkg:github/webassembly/wasi-libc@f6e9006376e6f8e8f91ab84fc956be4e345588bc",
-      "description": "built from source with wasi-sdk 34.0",
+      "bom-ref": "pkg:github/webassembly/wasi-libc@1b72a152edb3",
+      "description": "the sysroot of wasi-sdk 35.0+m",
       "name": "wasi-libc",
       "pedigree": {
         "notes": "its WASI 0.3 bindings rewritten to import WASI 0.3.0"
       },
-      "purl": "pkg:github/webassembly/wasi-libc@f6e9006376e6f8e8f91ab84fc956be4e345588bc",
+      "purl": "pkg:github/webassembly/wasi-libc@1b72a152edb3",
       "type": "library",
-      "version": "f6e9006376e6f8e8f91ab84fc956be4e345588bc"
+      "version": "1b72a152edb3"
     },
     {
       "bom-ref": "path+file://./crates/http-utils#0.1.0",
@@ -1490,7 +1490,7 @@
       "dependsOn": [
         "path+file://./components/trace-client#0.1.0",
         "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-wasip3",
-        "pkg:github/webassembly/wasi-libc@f6e9006376e6f8e8f91ab84fc956be4e345588bc"
+        "pkg:github/webassembly/wasi-libc@1b72a152edb3"
       ],
       "ref": "component:componentized:http-trace-client"
     },
@@ -1777,13 +1777,13 @@
     },
     {
       "dependsOn": [
-        "pkg:github/webassembly/wasi-libc@f6e9006376e6f8e8f91ab84fc956be4e345588bc"
+        "pkg:github/webassembly/wasi-libc@1b72a152edb3"
       ],
       "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-wasip3"
     },
     {
       "dependsOn": [],
-      "ref": "pkg:github/webassembly/wasi-libc@f6e9006376e6f8e8f91ab84fc956be4e345588bc"
+      "ref": "pkg:github/webassembly/wasi-libc@1b72a152edb3"
     }
   ],
   "metadata": {
@@ -1792,19 +1792,19 @@
       "description": "Virtualizes the wasi:http/types and wasi:http/client interfaces logging all method calls at the TRACE level and 'componentized-trace' component.",
       "externalReferences": [
         {
-          "comment": "revision ac6e551a5d4c436c9779709c853db58245c8313e",
+          "comment": "revision 4642610fec88cba2b3d0058b11cba9150904ca22",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/ac6e551a5d4c436c9779709c853db58245c8313e/components/trace-client"
+          "url": "https://github.com/componentized/http/tree/4642610fec88cba2b3d0058b11cba9150904ca22/components/trace-client"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a55e12a66f7b87ed1c8547a9e0a7738af3497f960e60ec8fcb73042f9d99cc8f"
+          "content": "adc71974f40f20cee11eb7c3bbd376c448d00bcf64d9a8d83d39527ba6487527"
         }
       ],
       "licenses": [
@@ -1813,11 +1813,11 @@
         }
       ],
       "name": "componentized:http-trace-client",
-      "purl": "pkg:oci/trace-client@sha256%3A47ed4bb0516446c4a2329b0e36ffc0f5ae7c381d157efcd83044db3f57a3e312?repository_url=ghcr.io/componentized/http/trace-client&tag=0.1.2-dev",
+      "purl": "pkg:oci/trace-client@sha256%3A1ca636939acf6b0ee25a20c6c0748d27f010a56260af18e84c0d4a128c9eae49?repository_url=ghcr.io/componentized/http/trace-client&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-14T20:09:56Z",
+    "timestamp": "2026-12-15T00:35:56Z",
     "tools": {
       "components": [
         {
@@ -1828,7 +1828,7 @@
         {
           "name": "wasi-sdk",
           "type": "application",
-          "version": "34.0"
+          "version": "35.0+m"
         }
       ]
     }

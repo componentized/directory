@@ -2,23 +2,23 @@
   "bomFormat": "CycloneDX",
   "components": [
     {
-      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "name": "componentized-static-config-cli",
-      "purl": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "purl": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "type": "library",
-      "version": "0.3.0"
+      "version": "0.3.1"
     }
   ],
   "dependencies": [
     {
       "dependsOn": [
-        "pkg:cargo/componentized-static-config-cli@0.3.0"
+        "pkg:cargo/componentized-static-config-cli@0.3.1"
       ],
       "ref": "component:componentized:http-latch-scheme-httpsonly-config"
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-static-config-cli@0.3.0"
+      "ref": "pkg:cargo/componentized-static-config-cli@0.3.1"
     }
   ],
   "metadata": {
@@ -27,19 +27,19 @@
       "description": "Config for `latch-scheme` that denies every request scheme except HTTPS.",
       "externalReferences": [
         {
-          "comment": "revision ac6e551a5d4c436c9779709c853db58245c8313e",
+          "comment": "revision 4642610fec88cba2b3d0058b11cba9150904ca22",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/ac6e551a5d4c436c9779709c853db58245c8313e/components/latch-scheme-httpsonly-config"
+          "url": "https://github.com/componentized/http/tree/4642610fec88cba2b3d0058b11cba9150904ca22/components/latch-scheme-httpsonly-config"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d9ff925a2c5573cb2fa27fc00968b0042ee240b974e493b067b0d01a984e1e57"
+          "content": "75a822273e6bdf5c9ade5a29c289427a3302dd55a4847c89432cb728d4cc090a"
         }
       ],
       "licenses": [
@@ -48,17 +48,17 @@
         }
       ],
       "name": "componentized:http-latch-scheme-httpsonly-config",
-      "purl": "pkg:oci/latch-scheme-httpsonly-config@sha256%3A83392cca5b0ea6051f5e4d8e3f0cdcb8664c3b27c4ab02b0ecc63eba0f88f5a3?repository_url=ghcr.io/componentized/http/latch-scheme-httpsonly-config&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-scheme-httpsonly-config@sha256%3A22c1c727d8806ceafd54af9a6a6b9154dbf94c6a6bd8f0f37d21d0e4c8b737e0?repository_url=ghcr.io/componentized/http/latch-scheme-httpsonly-config&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-14T20:09:56Z",
+    "timestamp": "2026-12-15T00:35:56Z",
     "tools": {
       "components": [
         {
           "name": "componentized-static-config-cli",
           "type": "application",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       ]
     }
