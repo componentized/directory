@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/latch-deny-symlink-at",
     "tag": "0.3.2-dev",
-    "digest": "sha256:57aff6e80befd977c69b41da55c0f671d8e79eaba63151e94f0b66f486557f9f",
-    "layer_digest": "sha256:54368ba2a087d06be3cd34787af8ec9e42d3281eda18c466a436bdb619b9b6aa",
+    "digest": "sha256:bedd76417d1630acf8873391e0408c9f9ac305bbf1fef83693c04431ed8e50d7",
+    "layer_digest": "sha256:0dad513b7991702ff8d1c9eb42428045e8362f86341918e558d9802004f1b325",
     "size": 41627,
     "signature": {
       "status": "verified",
@@ -16,15 +16,15 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4410681342
+      "log_index": 4412106054
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/latch-deny-symlink-at",
     "tag": "0.3.2-dev_debug",
-    "digest": "sha256:acfa4fe8e373710ac5faff0450a04163e1e447b4566065f19aeb5df6244a321f",
-    "layer_digest": "sha256:cbb0cb40b9a34452aef0614cc0d294af3025ac1a6b394858ad5b47558b4b9bd2",
+    "digest": "sha256:939ea0bf3ad85a8c69213e1792cb4643f439f7377fbd334cb76e0dbb2ffe0fba",
+    "layer_digest": "sha256:4c64540226d052f7f5e2ce5ad89d0098b24b77ce37e084c7332c8f05c8fcf722",
     "size": 429283,
     "signature": {
       "status": "verified",
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4410684136
+      "log_index": 4412110075
     }
   },
-  "created": "2026-12-15T01:48:38.301998644Z",
+  "created": "2026-12-15T03:50:44.422292087Z",
   "annotations": {
     "org.opencontainers.image.description": "Filesystem latch that denies creating symlinks.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "297561323bc81898da7ea04a3849bab856b04f2b",
+    "org.opencontainers.image.revision": "35e9e09f8e1dc73f0653fa7b91504df6eebe9aca",
     "org.opencontainers.image.source": "https://github.com/componentized/filesystem.git",
     "org.opencontainers.image.title": "componentized:filesystem-latch-deny-symlink-at",
-    "org.opencontainers.image.url": "https://github.com/componentized/filesystem/tree/297561323bc81898da7ea04a3849bab856b04f2b/components/latch-deny-symlink-at",
+    "org.opencontainers.image.url": "https://github.com/componentized/filesystem/tree/35e9e09f8e1dc73f0653fa7b91504df6eebe9aca/components/latch-deny-symlink-at",
     "org.opencontainers.image.version": "v0.3.2-dev"
   },
   "imports": [
@@ -84,7 +84,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/filesystem",
     "git_ref": "refs/heads/main",
-    "log_index": 4410682549
+    "log_index": 4412108176
   },
-  "indexed_at": "2026-12-15T01:54:42Z"
+  "indexed_at": "2026-12-15T03:54:38Z"
 }

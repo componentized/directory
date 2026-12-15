@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/chroot",
     "tag": "0.3.2-dev",
-    "digest": "sha256:2d44b63aa512f8c40191f2832c2106b1bb145e0d3920b3e8f626b5e416ea5637",
-    "layer_digest": "sha256:f6c5831e670eb648a31c2dc0be104ab1f623edd105966d1c6c1da37e202780f6",
+    "digest": "sha256:dc4bfae6e7cfd53eb46d295e70ef1b2ad40adf7c62cdf9eebf7ea985c5e97d09",
+    "layer_digest": "sha256:71d835606a13302a2adfa7e5105ab3133883ab8f1bc1bfb83fea8e4677fbfa46",
     "size": 331905,
     "signature": {
       "status": "verified",
@@ -16,33 +16,33 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4410643845
+      "log_index": 4412029366
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/chroot",
     "tag": "0.3.2-dev_debug",
-    "digest": "sha256:5a0f81b7a18e6340cfff313a3a434bb91d3d21e4e2570898c28f929843cce0d0",
-    "layer_digest": "sha256:a6db66eae505330b02baf615e4d4679c25a96ac17b99d510a19b1d4c24d19043",
-    "size": 3112826,
+    "digest": "sha256:8c6c2e5ee2720672fe27f7aa9254bbb26f10f9bb99eace28ef267d746695aa6d",
+    "layer_digest": "sha256:77b2d1cbc5711c821e177d413b0232fd0bf24f2706cd05030af6361e773d4041",
+    "size": 3115333,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/filesystem/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4410647097
+      "log_index": 4412038812
     }
   },
-  "created": "2026-12-15T01:46:29.902970409Z",
+  "created": "2026-12-15T03:47:38.910657105Z",
   "annotations": {
     "org.opencontainers.image.description": "Virtualizes the `wasi:filesystem` interfaces limiting all access to a specific directory defined by the 'path' key in a `wasi:config/store`, mimicking the GNU chroot command.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "297561323bc81898da7ea04a3849bab856b04f2b",
+    "org.opencontainers.image.revision": "35e9e09f8e1dc73f0653fa7b91504df6eebe9aca",
     "org.opencontainers.image.source": "https://github.com/componentized/filesystem.git",
     "org.opencontainers.image.title": "componentized:filesystem-chroot",
-    "org.opencontainers.image.url": "https://github.com/componentized/filesystem/tree/297561323bc81898da7ea04a3849bab856b04f2b/components/chroot",
+    "org.opencontainers.image.url": "https://github.com/componentized/filesystem/tree/35e9e09f8e1dc73f0653fa7b91504df6eebe9aca/components/chroot",
     "org.opencontainers.image.version": "v0.3.2-dev"
   },
   "imports": [
@@ -94,7 +94,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/filesystem",
     "git_ref": "refs/heads/main",
-    "log_index": 4410644691
+    "log_index": 4412033727
   },
-  "indexed_at": "2026-12-15T01:53:29Z"
+  "indexed_at": "2026-12-15T03:54:10Z"
 }
