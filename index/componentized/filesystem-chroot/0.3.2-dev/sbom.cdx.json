@@ -1760,19 +1760,19 @@
       "description": "Virtualizes the `wasi:filesystem` interfaces limiting all access to a specific directory defined by the 'path' key in a `wasi:config/store`, mimicking the GNU chroot command.",
       "externalReferences": [
         {
-          "comment": "revision b8969f45767eed0437b0a1a5909a220daf175ddc",
+          "comment": "revision aeb223e55fbed1ed8323b887ba7dc7b356a74141",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/b8969f45767eed0437b0a1a5909a220daf175ddc/components/chroot"
+          "url": "https://github.com/componentized/filesystem/tree/aeb223e55fbed1ed8323b887ba7dc7b356a74141/components/chroot"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "08a855d6e0d94964a275c8cd85e0e19c32af9d7a5dd1a114b8822325457e10c0"
+          "content": "b57eb8ef2806099b72012e5a14c39ce2f46830ee683208dd1b0d544c11e876e4"
         }
       ],
       "licenses": [
@@ -1781,11 +1781,11 @@
         }
       ],
       "name": "componentized:filesystem-chroot",
-      "purl": "pkg:oci/chroot@sha256%3Aea85febeaabb41b669a4c70fd2bdb7d8ccc367ae7f03ba62731661b01128b3c0?repository_url=ghcr.io/componentized/filesystem/chroot&tag=0.3.2-dev",
+      "purl": "pkg:oci/chroot@sha256%3A048435c63e94c29f32c567316adef87471c2ddf8cf2257ee311b01e8b2acaaed?repository_url=ghcr.io/componentized/filesystem/chroot&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-14T20:14:27Z",
+    "timestamp": "2026-12-15T00:45:00Z",
     "tools": {
       "components": [
         {

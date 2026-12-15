@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2e5c2ab4a4cbeda932c309f141754c69c4ed9fd91296adc27b6a12648cd3dbc2"
+          "content": "1b43fda3497a4f0a793fd80b4e23775a2836d63a65eb258de18d0c37368e2b86"
         }
       ],
       "name": "componentized:filesystem-latch-path-glob",
@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "054c6a4d0f8ca68df9fa980f1e801e932abf366ba8e110f2c7783c3c1a0fc9f9"
+          "content": "099486aa7ccc8825bbae70bc49192f1f987c8a3769bd6810ddb4260ca6f23088"
         }
       ],
       "name": "componentized:filesystem-latch-readonly-config",
@@ -50,11 +50,11 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "name": "componentized-static-config-cli",
-      "purl": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "purl": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "type": "library",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
     {
       "authors": [
@@ -1546,7 +1546,7 @@
     },
     {
       "dependsOn": [
-        "pkg:cargo/componentized-static-config-cli@0.3.0"
+        "pkg:cargo/componentized-static-config-cli@0.3.1"
       ],
       "ref": "component:componentized:filesystem-latch-readonly-config"
     },
@@ -1566,7 +1566,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-static-config-cli@0.3.0"
+      "ref": "pkg:cargo/componentized-static-config-cli@0.3.1"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.104"
@@ -1849,19 +1849,19 @@
       "description": "Filesystem latch that denies operations which would mutate the filesystem.",
       "externalReferences": [
         {
-          "comment": "revision fb92f2c9492ac01875d9a051eba4518e36903ba1",
+          "comment": "revision aeb223e55fbed1ed8323b887ba7dc7b356a74141",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/fb92f2c9492ac01875d9a051eba4518e36903ba1/components/latch-readonly"
+          "url": "https://github.com/componentized/filesystem/tree/aeb223e55fbed1ed8323b887ba7dc7b356a74141/components/latch-readonly"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "afae039f05a8a9a483f776418260fbb5cc619832f20a7af0271e976d62d5a0cc"
+          "content": "28043853c8a1346262ee6b3701656eb73131f9bfc3b9d2aa2f6b34d7bcd5480c"
         }
       ],
       "licenses": [
@@ -1870,11 +1870,11 @@
         }
       ],
       "name": "componentized:filesystem-latch-readonly",
-      "purl": "pkg:oci/latch-readonly@sha256%3A32f0f56741fd41b408ccf7cea74bbd8c6d8217c588155841b6b69e52ed567109?repository_url=ghcr.io/componentized/filesystem/latch-readonly&tag=0.3.2-dev",
+      "purl": "pkg:oci/latch-readonly@sha256%3A1a86527fe6d59ae3a934456c06b41176836efd1beab7842530832821c018b737?repository_url=ghcr.io/componentized/filesystem/latch-readonly&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-14T20:13:46Z",
+    "timestamp": "2026-12-15T00:45:00Z",
     "tools": {
       "components": [
         {
@@ -1885,7 +1885,7 @@
         {
           "name": "componentized-static-config-cli",
           "type": "application",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       ]
     }
