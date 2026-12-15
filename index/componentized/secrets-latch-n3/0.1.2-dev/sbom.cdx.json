@@ -1005,7 +1005,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
       "description": "Low-level support for bindings generation based on WIT files for use with `wit-bindgen-cli` and other languages. ",
       "externalReferences": [
         {
@@ -1016,7 +1016,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3c6867b6847414aa0a615dde361dacb9b575ea1feff3934e90a9c55b363a36d1"
+          "content": "f47b523ab185873fcbfdad6782663bbf88288a54629c54b98e469d47e8b5e72a"
         }
       ],
       "licenses": [
@@ -1025,10 +1025,10 @@
         }
       ],
       "name": "wit-bindgen-core",
-      "purl": "pkg:cargo/wit-bindgen-core@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-core@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -1037,7 +1037,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1",
       "description": "Procedural macro paired with the `wit-bindgen` crate. ",
       "externalReferences": [
         {
@@ -1048,7 +1048,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0abcc527a511256e40d3f998e3cebd0bf545f155851eb8a8e0ba63d8659573eb"
+          "content": "cc90abd5838a3af8dadb5555ab4cf5cc779668f7933663f8a0426e60825e839e"
         }
       ],
       "licenses": [
@@ -1057,10 +1057,10 @@
         }
       ],
       "name": "wit-bindgen-rust-macro",
-      "purl": "pkg:cargo/wit-bindgen-rust-macro@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-rust-macro@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -1069,7 +1069,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1",
       "description": "Rust bindings generator for WIT and the component model, typically used through the `wit-bindgen` crate's `generate!` macro. ",
       "externalReferences": [
         {
@@ -1080,7 +1080,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "94333f13cee499930e21d577ba3c7b8b223358481c33f287ff28733c30ce8037"
+          "content": "060be78dcf606c34c6bdd867382a5684d9b5a1b1d458ec4e2f6681b7fafd0eb9"
         }
       ],
       "licenses": [
@@ -1089,10 +1089,10 @@
         }
       ],
       "name": "wit-bindgen-rust",
-      "purl": "pkg:cargo/wit-bindgen-rust@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-rust@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -1101,7 +1101,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1",
       "description": "Rust bindings generator and runtime support for WIT and the component model. Used when compiling Rust programs to the component model. ",
       "externalReferences": [
         {
@@ -1112,7 +1112,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d21697886cf446ab875ae73f86177a988995a70b3b64f630564bcfb5a332f8e1"
+          "content": "6e39ee55f27363e394170791f507cfad3e6168c0ac7bd14a243c08f410855b46"
         }
       ],
       "licenses": [
@@ -1121,10 +1121,10 @@
         }
       ],
       "name": "wit-bindgen",
-      "purl": "pkg:cargo/wit-bindgen@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen@0.64.1",
       "scope": "required",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -1251,7 +1251,7 @@
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
       ],
       "ref": "path+file://./crates/secrets-latch-n#0.1.0"
     },
@@ -1410,7 +1410,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0",
         "registry+https://github.com/rust-lang/crates.io-index#wit-parser@0.264.0"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1"
     },
     {
       "dependsOn": [
@@ -1420,10 +1420,10 @@
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.107",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.47",
         "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.5",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1"
     },
     {
       "dependsOn": [
@@ -1433,17 +1433,17 @@
         "registry+https://github.com/rust-lang/crates.io-index#prettyplease@0.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.5",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
         "registry+https://github.com/rust-lang/crates.io-index#wit-component@0.264.0"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1"
     },
     {
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
     },
     {
       "dependsOn": [
@@ -1491,19 +1491,19 @@
       "description": "`componentized:secrets` latch that aggregates 3 latches, any latch can deny an operation.",
       "externalReferences": [
         {
-          "comment": "revision 9e98258df790f00d149de6d4b2400a1848bad7a4",
+          "comment": "revision f69eb4ecb4e1addf8273e8f09de322a31c4602b3",
           "type": "vcs",
           "url": "https://github.com/componentized/secrets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/secrets/tree/9e98258df790f00d149de6d4b2400a1848bad7a4/components/latch-n3"
+          "url": "https://github.com/componentized/secrets/tree/f69eb4ecb4e1addf8273e8f09de322a31c4602b3/components/latch-n3"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "48d6689c5feab057e9378ee7c464df9272d619b3ac404bc9f83bd2fe0e7e6125"
+          "content": "84ee11a68cc5cd6429ff7c666142fb752469aadde1646689e63dfa79d1759401"
         }
       ],
       "licenses": [
@@ -1512,11 +1512,11 @@
         }
       ],
       "name": "componentized:secrets-latch-n3",
-      "purl": "pkg:oci/latch-n3@sha256%3Aa9c3086de97a2d44ca5d99cec22066140ace57916951ade65ec26cb2980b2efa?repository_url=ghcr.io/componentized/secrets/latch-n3&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-n3@sha256%3A6b7831ec424635e20c10cb021cb4069867aad5257e025ef5305fd69263ecf49c?repository_url=ghcr.io/componentized/secrets/latch-n3&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-15T15:17:41Z",
+    "timestamp": "2026-12-15T15:17:45Z",
     "tools": {
       "components": [
         {

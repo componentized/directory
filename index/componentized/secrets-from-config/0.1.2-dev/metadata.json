@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/secrets/from-config",
     "tag": "0.1.2-dev",
-    "digest": "sha256:5588d254c7116cf6c7afe4e76b45d5ae4ad647f3ee2f31b62a67f0d7d19478e6",
-    "layer_digest": "sha256:670c40a890117589653749839525d2b564fb936f2d172358ac903e491c906a96",
-    "size": 60609,
+    "digest": "sha256:0c04ff68a31f4c6071ccd1141f34a774964991691badca965141e678d4fa906b",
+    "layer_digest": "sha256:df7f6f2ef6c8eae0088fb7b2b3cba40771a345c359ae0619ef845d9f5b1a7a79",
+    "size": 64206,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/secrets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4419962677
+      "log_index": 4420296242
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/secrets/from-config",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:49f337fb446ebc1681834c92745707700d0e363a7b810ad967cb5249c4c445c6",
-    "layer_digest": "sha256:b3f58f883cd4207bf0f9aafe9bb9af1c5d5f5cf3dd192f8e61d8f53faba39864",
-    "size": 205217,
+    "digest": "sha256:b81ec45a0620f4ab57b90980c776069d9a1bf4de39243d6fce20bdc0f3cb5e5a",
+    "layer_digest": "sha256:2242a0a7975df6a2787a207b4469cb18fd504a85aed8846f3c5f4c841e2d72ef",
+    "size": 216020,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/secrets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4419963657
+      "log_index": 4420297863
     }
   },
-  "created": "2026-12-15T15:22:11.925839292Z",
+  "created": "2026-12-15T15:58:47.720658377Z",
   "annotations": {
     "org.opencontainers.image.description": "`componentized:secrets`, backed by `wasi:config`, for hosts without secrets, e.g. wasmtime. Each secret is the config value of the same key, a missing key is not found. The config values are read once, when the store is initialized.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "9e98258df790f00d149de6d4b2400a1848bad7a4",
+    "org.opencontainers.image.revision": "f69eb4ecb4e1addf8273e8f09de322a31c4602b3",
     "org.opencontainers.image.source": "https://github.com/componentized/secrets.git",
     "org.opencontainers.image.title": "componentized:secrets-from-config",
-    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/9e98258df790f00d149de6d4b2400a1848bad7a4/components/from-config",
+    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/f69eb4ecb4e1addf8273e8f09de322a31c4602b3/components/from-config",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -86,7 +86,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/secrets",
     "git_ref": "refs/heads/main",
-    "log_index": 4419962906
+    "log_index": 4420296825
   },
-  "indexed_at": "2026-12-15T15:29:38Z"
+  "indexed_at": "2026-12-15T16:05:35Z"
 }

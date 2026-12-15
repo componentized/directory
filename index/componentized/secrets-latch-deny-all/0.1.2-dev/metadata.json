@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/secrets/latch-deny-all",
     "tag": "0.1.2-dev",
-    "digest": "sha256:8fbc2a25d66ef3c1b573f1a4e3c2df9b84f9361a3f42f5e9dca7fe9724e75594",
-    "layer_digest": "sha256:257dc67d3c14e013819d21bc7a3fa5158865c17643b70cbdf58e0108051337f1",
+    "digest": "sha256:21de8d4f216620b12e199e38dbb1c03754c33e77cce618eb6e1443cf485a8cb1",
+    "layer_digest": "sha256:35c889f5cc232e91056b5a0ca8c7f431754e1a497218ab774dc7cf2d391d0a39",
     "size": 24135,
     "signature": {
       "status": "verified",
@@ -16,15 +16,15 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4419971645
+      "log_index": 4420304547
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/secrets/latch-deny-all",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:c371a646804b21230334f56868a325b07dafdb8b975b49b1ace8dbc68638b5e2",
-    "layer_digest": "sha256:27ddd32f8ae09449099aa6b2a45bfdf31e2d9e8ae7d3409c5d2bd547ec900811",
+    "digest": "sha256:39237587da11db373d2a5e2a796f030c6bb757999588249ca9bf1c85aa777018",
+    "layer_digest": "sha256:56e5178eaaa8786eb607637c32a9515044f1b83506a00e88e45de200029d477b",
     "size": 60034,
     "signature": {
       "status": "verified",
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4419975738
+      "log_index": 4420305673
     }
   },
-  "created": "2026-12-15T15:23:55.173392863Z",
+  "created": "2026-12-15T16:00:30.184771574Z",
   "annotations": {
     "org.opencontainers.image.description": "`componentized:secrets` latch that denies every operation with `not-found`, allowing no secrets.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "9e98258df790f00d149de6d4b2400a1848bad7a4",
+    "org.opencontainers.image.revision": "f69eb4ecb4e1addf8273e8f09de322a31c4602b3",
     "org.opencontainers.image.source": "https://github.com/componentized/secrets.git",
     "org.opencontainers.image.title": "componentized:secrets-latch-deny-all",
-    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/9e98258df790f00d149de6d4b2400a1848bad7a4/components/latch-deny-all",
+    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/f69eb4ecb4e1addf8273e8f09de322a31c4602b3/components/latch-deny-all",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -75,7 +75,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/secrets",
     "git_ref": "refs/heads/main",
-    "log_index": 4419972730
+    "log_index": 4420304987
   },
-  "indexed_at": "2026-12-15T15:30:06Z"
+  "indexed_at": "2026-12-15T16:06:06Z"
 }
