@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/chroot",
     "tag": "0.3.2-dev",
-    "digest": "sha256:dc4bfae6e7cfd53eb46d295e70ef1b2ad40adf7c62cdf9eebf7ea985c5e97d09",
+    "digest": "sha256:052162abd00980fc9dcf23e2f637e0bb789e36f6630151183031ac97248abfc6",
     "layer_digest": "sha256:71d835606a13302a2adfa7e5105ab3133883ab8f1bc1bfb83fea8e4677fbfa46",
     "size": 331905,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4412029366
+      "log_index": 4412682537
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/chroot",
     "tag": "0.3.2-dev_debug",
-    "digest": "sha256:8c6c2e5ee2720672fe27f7aa9254bbb26f10f9bb99eace28ef267d746695aa6d",
+    "digest": "sha256:a84e991092c2a88d9a03d447df0256f0410c5ffd15d69946413b600f4d107792",
     "layer_digest": "sha256:77b2d1cbc5711c821e177d413b0232fd0bf24f2706cd05030af6361e773d4041",
     "size": 3115333,
     "signature": {
@@ -32,10 +32,10 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4412038812
+      "log_index": 4412685093
     }
   },
-  "created": "2026-12-15T03:47:38.910657105Z",
+  "created": "2026-12-15T04:28:06.915050348Z",
   "annotations": {
     "org.opencontainers.image.description": "Virtualizes the `wasi:filesystem` interfaces limiting all access to a specific directory defined by the 'path' key in a `wasi:config/store`, mimicking the GNU chroot command.",
     "org.opencontainers.image.licenses": "Apache-2.0",
@@ -94,7 +94,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/filesystem",
     "git_ref": "refs/heads/main",
-    "log_index": 4412033727
+    "log_index": 4412683385
   },
-  "indexed_at": "2026-12-15T03:54:10Z"
+  "indexed_at": "2026-12-15T04:35:57Z"
 }
