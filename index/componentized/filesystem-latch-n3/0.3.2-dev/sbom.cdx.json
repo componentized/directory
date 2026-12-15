@@ -997,7 +997,7 @@
       "version": "1.0.229"
     },
     {
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "description": "A JSON serialization file format",
       "externalReferences": [
         {
@@ -1012,7 +1012,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+          "content": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
         }
       ],
       "licenses": [
@@ -1021,10 +1021,10 @@
         }
       ],
       "name": "serde_json",
-      "purl": "pkg:cargo/serde_json@1.0.154",
+      "purl": "pkg:cargo/serde_json@1.0.157",
       "scope": "excluded",
       "type": "library",
-      "version": "1.0.154"
+      "version": "1.0.157"
     },
     {
       "authors": [
@@ -1630,7 +1630,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#slab@0.4.12"
@@ -1721,7 +1721,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.229",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0",
@@ -1739,7 +1739,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.229",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.27",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
       ],
@@ -1759,19 +1759,19 @@
       "description": "Filesystem latch that aggregates three other filesystem latches.",
       "externalReferences": [
         {
-          "comment": "revision aeb223e55fbed1ed8323b887ba7dc7b356a74141",
+          "comment": "revision 297561323bc81898da7ea04a3849bab856b04f2b",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/aeb223e55fbed1ed8323b887ba7dc7b356a74141/components/latch-n3"
+          "url": "https://github.com/componentized/filesystem/tree/297561323bc81898da7ea04a3849bab856b04f2b/components/latch-n3"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "9f17e435c03ab75dc71b144af2fed64e88564c627efab3bd9055f87f07d7fb5b"
+          "content": "65f00b1d8bd0a003e4887a2d83668a7a5379f6f970c48a62996a7c36421270ee"
         }
       ],
       "licenses": [
@@ -1780,11 +1780,11 @@
         }
       ],
       "name": "componentized:filesystem-latch-n3",
-      "purl": "pkg:oci/latch-n3@sha256%3A9c9931b27898fedfeab6d847c85e1d7f97dece1a59c133eaa2a62a9657d05571?repository_url=ghcr.io/componentized/filesystem/latch-n3&tag=0.3.2-dev",
+      "purl": "pkg:oci/latch-n3@sha256%3A688aa2639feaebed0f91b4c2ef2b5b706a06539275452704f58be610a6639abf?repository_url=ghcr.io/componentized/filesystem/latch-n3&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-15T00:45:00Z",
+    "timestamp": "2026-12-15T01:41:08Z",
     "tools": {
       "components": [
         {

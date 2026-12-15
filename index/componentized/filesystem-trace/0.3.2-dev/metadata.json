@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/trace",
     "tag": "0.3.2-dev",
-    "digest": "sha256:c9f46cb6ac4d0d63976bf1098f6bc339b7164e43fb38eeb8bada6a43859726aa",
-    "layer_digest": "sha256:2ef8d8835e5c8b22c08c6ee4b7556f0225cc498192ed824fa28b367e1fa79259",
+    "digest": "sha256:5b6a31c2a5f809427b2f5df9deb8714fe864a549447d6445984e86a0837a66e5",
+    "layer_digest": "sha256:036d2db8e386afa4e75d4567e0dfe6e65f07add938dd36ecb17c7feeb47e32e2",
     "size": 279664,
     "signature": {
       "status": "verified",
@@ -16,33 +16,33 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4410043568
+      "log_index": 4410715099
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/trace",
     "tag": "0.3.2-dev_debug",
-    "digest": "sha256:19bd2c65db412557deed36e39e20c1f3d86bf988c4e6b0f2fc5f74702f026174",
-    "layer_digest": "sha256:bd07dc7a04a08ce53b42d538ddd2a01f06089d903ec0373d530a40886b330efa",
-    "size": 2830530,
+    "digest": "sha256:dd007442bb74e627a943aeef2d0d822eff958b30ea035f6b0a2fb9ead1373e5e",
+    "layer_digest": "sha256:c92f3c15e7fbc099761a472bb6a642daebf115eba0e866100ed825afc098c79d",
+    "size": 2833328,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/filesystem/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4410045752
+      "log_index": 4410716706
     }
   },
-  "created": "2026-12-15T00:56:50.428829962Z",
+  "created": "2026-12-15T01:51:52.425584310Z",
   "annotations": {
     "org.opencontainers.image.description": "Virtualizes the wasi:filesystem interfaces logging all method calls at the TRACE level and 'filesystem' component.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "aeb223e55fbed1ed8323b887ba7dc7b356a74141",
+    "org.opencontainers.image.revision": "297561323bc81898da7ea04a3849bab856b04f2b",
     "org.opencontainers.image.source": "https://github.com/componentized/filesystem.git",
     "org.opencontainers.image.title": "componentized:filesystem-trace",
-    "org.opencontainers.image.url": "https://github.com/componentized/filesystem/tree/aeb223e55fbed1ed8323b887ba7dc7b356a74141/components/trace",
+    "org.opencontainers.image.url": "https://github.com/componentized/filesystem/tree/297561323bc81898da7ea04a3849bab856b04f2b/components/trace",
     "org.opencontainers.image.version": "v0.3.2-dev"
   },
   "imports": [
@@ -93,7 +93,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/filesystem",
     "git_ref": "refs/heads/main",
-    "log_index": 4410044188
+    "log_index": 4410715817
   },
-  "indexed_at": "2026-12-15T01:08:33Z"
+  "indexed_at": "2026-12-15T01:55:42Z"
 }
