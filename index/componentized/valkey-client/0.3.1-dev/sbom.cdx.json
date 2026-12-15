@@ -122,7 +122,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "34a8248e48968fd7749af2d37fc319358f8141f657596f47fb92c11a506301ab"
+          "content": "7041b56d0bbf6fc94fa2657357c339eba61017fc80335a38377b9763a39303ea"
         }
       ],
       "name": "componentized:valkey-as-keyvalue",
@@ -155,7 +155,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "db255c678c596bf69e04211401dc006a05db12458b6900a5fdb055b393aa72c4"
+          "content": "88dabb100c4e39b7f9755f3a44cbcd0d016dc92c1b65fb8e4f8943c1a1000843"
         }
       ],
       "name": "componentized:valkey-commands",
@@ -166,7 +166,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f08964f0a7f8296889c028dd5bd175069c7e9e43126e56ceb3e782cea2a9a918"
+          "content": "ea6b10e8e69e36dd92c9fb721b1bdd7c34ee0849d4a4c2d9d3f096ca1b22bcac"
         }
       ],
       "name": "componentized:valkey-connection",
@@ -177,7 +177,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c1bf4dc38c28ede21fea97d40eb4300fe5963c2062c81b92eccbc0d63b81e074"
+          "content": "963d563d8c09658d659a750d9b48aa41dc4995f29e84ceb6f58916c15e48a5fc"
         }
       ],
       "name": "componentized:valkey-tcp",
@@ -188,7 +188,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f9773bb2c58f916bf65384e2731c867575d20368126632312ef00df6875a2818"
+          "content": "27f9bcbd72aae68f3e41541af1a6d0a8532e71e1535fcc25b94daa6032cad7b5"
         }
       ],
       "name": "componentized:valkey-tcp-connector",
@@ -1505,17 +1505,7 @@
       "version": "1.0.138"
     },
     {
-      "authors": [
-        {
-          "email": "erick.tryzelaar@gmail.com",
-          "name": "Erick Tryzelaar"
-        },
-        {
-          "email": "dtolnay@gmail.com",
-          "name": "David Tolnay"
-        }
-      ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.139",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "description": "A JSON serialization file format",
       "externalReferences": [
         {
@@ -1530,7 +1520,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "44f86c3acccc9c65b153fe1b85a3be07fe5515274ec9f0653b4a0875731c72a6"
+          "content": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
         }
       ],
       "licenses": [
@@ -1539,10 +1529,10 @@
         }
       ],
       "name": "serde_json",
-      "purl": "pkg:cargo/serde_json@1.0.139",
+      "purl": "pkg:cargo/serde_json@1.0.157",
       "scope": "excluded",
       "type": "library",
-      "version": "1.0.139"
+      "version": "1.0.157"
     },
     {
       "authors": [
@@ -2345,6 +2335,42 @@
       "version": "0.264.0"
     },
     {
+      "authors": [
+        {
+          "email": "dtolnay@gmail.com",
+          "name": "David Tolnay"
+        }
+      ],
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23",
+      "description": "A double-to-string conversion algorithm based on Schubfach and xjb",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/zmij"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/dtolnay/zmij"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "zmij",
+      "purl": "pkg:cargo/zmij@1.0.23",
+      "scope": "excluded",
+      "type": "library",
+      "version": "1.0.23"
+    },
+    {
       "bom-ref": "rust-std:0ef1bc386059596dada8fb65b50425aab2ea637a:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
@@ -2684,10 +2710,10 @@
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.14",
         "registry+https://github.com/rust-lang/crates.io-index#memchr@2.7.4",
-        "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.19",
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
+        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.139"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#slab@0.4.12"
@@ -2884,7 +2910,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.139",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0",
@@ -2918,11 +2944,14 @@
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.139",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.24",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-parser@0.264.0"
+    },
+    {
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
     },
     {
       "dependsOn": [],
@@ -2939,19 +2968,19 @@
       "description": "Client for interacting with a Valkey server, as `componentized:valkey` and `wasmcloud:keyvalue`.",
       "externalReferences": [
         {
-          "comment": "revision 08ab1a9a04687e3f7126d9516d4298234aac45b8",
+          "comment": "revision bd46476353fd59d7c6fa3df5aba0fa629f604a8c",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/08ab1a9a04687e3f7126d9516d4298234aac45b8/components/client"
+          "url": "https://github.com/componentized/valkey/tree/bd46476353fd59d7c6fa3df5aba0fa629f604a8c/components/client"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "15b293b8381ec4a397480b8208e39d79cbfe1de357e061f2b918f27cfc292095"
+          "content": "c9175dac97adc4a1f913e481213190659c5db369ca70f3cfa710d20eab1fbfc5"
         }
       ],
       "licenses": [
@@ -2960,11 +2989,11 @@
         }
       ],
       "name": "componentized:valkey-client",
-      "purl": "pkg:oci/client@sha256%3A1731e009bbd7742e7e59b5d532bd4dceed2c3dbb4f08b743fb710f530c7ddac3?repository_url=ghcr.io/componentized/valkey/client&tag=0.3.1-dev",
+      "purl": "pkg:oci/client@sha256%3A1ac22bcd33ed11dc16372f142471eab48f3f550f876136632cd2a047f6c2243e?repository_url=ghcr.io/componentized/valkey/client&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-15T00:49:06Z",
+    "timestamp": "2026-12-15T01:53:37Z",
     "tools": {
       "components": [
         {

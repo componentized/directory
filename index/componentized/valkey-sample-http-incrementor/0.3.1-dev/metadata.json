@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/valkey/sample-http-incrementor",
     "tag": "0.3.1-dev",
-    "digest": "sha256:56d6f25bb7342df6b4ec0c60eacbf439f974eb19e1743dea2d482e79e79b5721",
-    "layer_digest": "sha256:24cf3b2543358af947033b9ffa2ec14d3252f929a8f6e53fa15f074efbaf681f",
-    "size": 119346,
+    "digest": "sha256:c366b5ba66c9f13a22023f70c2e7d20695801b1d737bf7fff24e0d320f90b148",
+    "layer_digest": "sha256:83bfa39cc16cc09ae03db284d9887367fd25d6ee1f4238e5d14739890b0aaa17",
+    "size": 119349,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/valkey/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4410073152
+      "log_index": 4410818123
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/valkey/sample-http-incrementor",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:3b75e0f4f2c4bfc3685bb4053a42aae65533bf539784299849f1845710a873ef",
-    "layer_digest": "sha256:800a8193b8a4c72683e2510c3d12a1cb25c3db99671827f74dc6d8c8383ac696",
-    "size": 1305357,
+    "digest": "sha256:33662efc6d95f7b5a707ed1a4a3817dd8f1a24407a6720ced51938a8ae93d29b",
+    "layer_digest": "sha256:08deeadea096b787c348a0f97cabc059b982b58de0d1a37c9fd8a5994b73035e",
+    "size": 1305355,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/valkey/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4410074771
+      "log_index": 4410819656
     }
   },
-  "created": "2026-12-15T01:00:45.806395171Z",
+  "created": "2026-12-15T02:05:44.136861461Z",
   "annotations": {
     "org.opencontainers.image.description": "Sample component that exposes `wasi:http` incrementing a counter based on the http path.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "08ab1a9a04687e3f7126d9516d4298234aac45b8",
+    "org.opencontainers.image.revision": "bd46476353fd59d7c6fa3df5aba0fa629f604a8c",
     "org.opencontainers.image.source": "https://github.com/componentized/valkey.git",
     "org.opencontainers.image.title": "componentized:valkey-sample-http-incrementor",
-    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/08ab1a9a04687e3f7126d9516d4298234aac45b8/components/sample-http-incrementor",
+    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/bd46476353fd59d7c6fa3df5aba0fa629f604a8c/components/sample-http-incrementor",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -84,7 +84,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/valkey",
     "git_ref": "refs/heads/main",
-    "log_index": 4410073774
+    "log_index": 4410818539
   },
-  "indexed_at": "2026-12-15T01:17:41Z"
+  "indexed_at": "2026-12-15T02:11:11Z"
 }
