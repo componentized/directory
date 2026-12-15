@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "95e195240e6497a377562977af341e25682a1813bdb82364fd3f71eecf85062b"
+          "content": "e1cde0f05148c69ee5fdcd99919b5dda2a92ea248ab95e22b75bb67d0b7bd9d3"
         }
       ],
       "name": "componentized:logging-to-stdout",
@@ -1590,19 +1590,19 @@
       "description": "Implements wasi:logging/logging@0.1.0-draft writing log statements to stderr via wasi:cli/stderr@0.3.0. A composition of [`to-stdout`](../to-stdout/) with its wasi:cli/stdout@0.3.0 import satisfied by wasi:cli/stderr@0.3.0.",
       "externalReferences": [
         {
-          "comment": "revision 93bff01c2bfe235044d3ac57913219ac7295f1a3",
+          "comment": "revision 91c60d42b9ef3972f7f0150dd666c3a927a74b15",
           "type": "vcs",
           "url": "https://github.com/componentized/logging.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/logging/tree/93bff01c2bfe235044d3ac57913219ac7295f1a3/components/to-stderr"
+          "url": "https://github.com/componentized/logging/tree/91c60d42b9ef3972f7f0150dd666c3a927a74b15/components/to-stderr"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c113cef87541d9560dbe26514a3ff2d226370e68e7c2818e62b041de99818ec1"
+          "content": "d2f136807704a01bdc357a99e664c0b744100c4e1436bc0d496b2d4bc95a03b0"
         }
       ],
       "licenses": [
@@ -1611,11 +1611,11 @@
         }
       ],
       "name": "componentized:logging-to-stderr",
-      "purl": "pkg:oci/to-stderr@sha256%3Adae7eac565fca6fdb1aa91876e18779e36a91cd912624135c52bd8e666b78628?repository_url=ghcr.io/componentized/logging/to-stderr&tag=0.3.3-dev",
+      "purl": "pkg:oci/to-stderr@sha256%3Afaadf08244ed48dfb9fe757285ea9f80d4391d1b9b2d11d0d840dd4d26054062?repository_url=ghcr.io/componentized/logging/to-stderr&tag=0.3.3-dev",
       "type": "library",
       "version": "0.3.3-dev"
     },
-    "timestamp": "2026-12-14T20:11:22Z",
+    "timestamp": "2026-12-15T00:41:04Z",
     "tools": {
       "components": [
         {
