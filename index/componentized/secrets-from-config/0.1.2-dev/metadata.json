@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/secrets/from-config",
     "tag": "0.1.2-dev",
-    "digest": "sha256:2f41c0762e1fc51bdec88089ca945bd977828752eab02a5003a946b0c9079a8b",
-    "layer_digest": "sha256:d8043bf7e1921647cfa703c0034e03d935d0cb8b7680f0940178e569b5daa1aa",
+    "digest": "sha256:6d038803635004a82e35fc0df121e0abedf3f2f50a5dcc55916bc1f754183fed",
+    "layer_digest": "sha256:670c40a890117589653749839525d2b564fb936f2d172358ac903e491c906a96",
     "size": 60609,
     "signature": {
       "status": "verified",
@@ -16,15 +16,15 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4409913610
+      "log_index": 4410728976
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/secrets/from-config",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:44077819210cc94c1710e630de3e8157c83b7f713a41a1829aa7d323dbdc2604",
-    "layer_digest": "sha256:0f9850561b51c3c1bbe97c5b4a3e650a4828832d5d15f1d0c9e8654d85b27cc3",
+    "digest": "sha256:3b56bbdb101e27bcc4fe7f5aa50a87416296aa42f9fa96c28e82e20421cbfcf0",
+    "layer_digest": "sha256:b3f58f883cd4207bf0f9aafe9bb9af1c5d5f5cf3dd192f8e61d8f53faba39864",
     "size": 205217,
     "signature": {
       "status": "verified",
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4409930275
+      "log_index": 4410732501
     }
   },
-  "created": "2026-12-15T00:43:40.393016759Z",
+  "created": "2026-12-15T01:53:16.977299535Z",
   "annotations": {
     "org.opencontainers.image.description": "`componentized:secrets`, backed by `wasi:config`, for hosts without secrets, e.g. wasmtime. Each secret is the config value of the same key, a missing key is not found. The config values are read once, when the store is initialized.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "37a799d99a423e7c86066e19480a5bd6e5b9bd27",
+    "org.opencontainers.image.revision": "06e0135a40e67b64bf1853f689bcc23b39ddd206",
     "org.opencontainers.image.source": "https://github.com/componentized/secrets.git",
     "org.opencontainers.image.title": "componentized:secrets-from-config",
-    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/37a799d99a423e7c86066e19480a5bd6e5b9bd27/components/from-config",
+    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/06e0135a40e67b64bf1853f689bcc23b39ddd206/components/from-config",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -86,7 +86,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/secrets",
     "git_ref": "refs/heads/main",
-    "log_index": 4409914795
+    "log_index": 4410730029
   },
-  "indexed_at": "2026-12-15T00:54:56Z"
+  "indexed_at": "2026-12-15T01:58:50Z"
 }
