@@ -1791,19 +1791,19 @@
       "description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings in a `wasi:keyvalue` bucket, named by the `bucket` key in `wasi:config`, `bindings` by default.",
       "externalReferences": [
         {
-          "comment": "revision 9972c580081972822a4db38ca50eda33b84b42a8",
+          "comment": "revision 3dc1319f18b992842875b54eb1f414c0f1f36de3",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/9972c580081972822a4db38ca50eda33b84b42a8/components/keyvalue-credential-admin"
+          "url": "https://github.com/componentized/services/tree/3dc1319f18b992842875b54eb1f414c0f1f36de3/components/keyvalue-credential-admin"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b15b18fa63feaac680985194e92d6da8f0f377312ed22d4aa56abaa437536db9"
+          "content": "8e3db6de0c6890f20e2f4e62b6500dd82247b5d778f20731380c0036dd83ea0d"
         }
       ],
       "licenses": [
@@ -1812,11 +1812,11 @@
         }
       ],
       "name": "componentized:services-keyvalue-credential-admin",
-      "purl": "pkg:oci/keyvalue-credential-admin@sha256%3A0b79e39ee498320fb91b2176b2cdd418d62897bca18e2c8c9abb2991ceab6003?repository_url=ghcr.io/componentized/services/keyvalue-credential-admin&tag=0.0.6-dev",
+      "purl": "pkg:oci/keyvalue-credential-admin@sha256%3A1053908924d1805c87923ee2c430840f28c3fb1b674d7da43986ccef37120c02?repository_url=ghcr.io/componentized/services/keyvalue-credential-admin&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-14T21:52:14Z",
+    "timestamp": "2026-12-15T00:43:56Z",
     "tools": {
       "components": [
         {

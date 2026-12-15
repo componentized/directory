@@ -1791,19 +1791,19 @@
       "description": "Implements `componentized:services/credential-store`, fetching the credentials of service bindings from files in `wasi:filesystem`, under the directory of the `path` key in `wasi:config`, `services` by default.",
       "externalReferences": [
         {
-          "comment": "revision 9972c580081972822a4db38ca50eda33b84b42a8",
+          "comment": "revision 3dc1319f18b992842875b54eb1f414c0f1f36de3",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/9972c580081972822a4db38ca50eda33b84b42a8/components/filesystem-credential-store"
+          "url": "https://github.com/componentized/services/tree/3dc1319f18b992842875b54eb1f414c0f1f36de3/components/filesystem-credential-store"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "957782b695f70c5451273d1daf6bb67facbc228e84029c02337e74afd7735171"
+          "content": "6adacea84f4e836d808599bff28a3e97e3a894e4f23ec6659e0edefcb45eec26"
         }
       ],
       "licenses": [
@@ -1812,11 +1812,11 @@
         }
       ],
       "name": "componentized:services-filesystem-credential-store",
-      "purl": "pkg:oci/filesystem-credential-store@sha256%3Af3172081af8257d1c88153a9503aa97f2420f61ded0b271c0248c6d925e43793?repository_url=ghcr.io/componentized/services/filesystem-credential-store&tag=0.0.6-dev",
+      "purl": "pkg:oci/filesystem-credential-store@sha256%3Ac736c1e63f46c7ca485ccc33d30e117a8b9bcb565b46d6572b67c952bc48508e?repository_url=ghcr.io/componentized/services/filesystem-credential-store&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-14T21:52:14Z",
+    "timestamp": "2026-12-15T00:43:56Z",
     "tools": {
       "components": [
         {

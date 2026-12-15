@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/lifecycle-host-cli",
     "tag": "0.0.6-dev",
-    "digest": "sha256:8685ea8b3ad33bb46d2f293394d80d4d47f1dbfbccacc56734ceb800d236e84d",
-    "layer_digest": "sha256:f858eff6d01164941bfd796752668ac2f160ac0ca80f55124ad8eb6b45cc05fd",
+    "digest": "sha256:7288add950c3692be959f1335e2bf2f137f41efb3a34829b476d2c8da644265b",
+    "layer_digest": "sha256:aad5a80e851f8ae3e8ccedf09be484dfc76e395ef1add51be4ac149314509c6d",
     "size": 637982,
     "signature": {
       "status": "verified",
@@ -16,15 +16,15 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4408276598
+      "log_index": 4410001555
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/lifecycle-host-cli",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:a203b1d4018c51a5a07c76e097fe3170b76a8dd6a71a7ec463fc5cbb097efeff",
-    "layer_digest": "sha256:d52c6cad814ea0fa9bc048a499377126f55afbbea6161a82acc82a0cac9196ac",
+    "digest": "sha256:21c9d5f6b46a9d9d787702cba48510011566b5ba30d909391d7bd41705553231",
+    "layer_digest": "sha256:7aa076e3672439bde738117cc321826755f287c6d497c6cf33983c1495acbdfc",
     "size": 2546413,
     "signature": {
       "status": "verified",
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4408282350
+      "log_index": 4410005334
     }
   },
-  "created": "2026-12-14T22:00:18.187569532Z",
+  "created": "2026-12-15T00:51:16.751668326Z",
   "annotations": {
     "org.opencontainers.image.description": "Exposes a `componentized:services/lifecycle` as a cli, exporting `wasi:cli/run`.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "9972c580081972822a4db38ca50eda33b84b42a8",
+    "org.opencontainers.image.revision": "3dc1319f18b992842875b54eb1f414c0f1f36de3",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-lifecycle-host-cli",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/9972c580081972822a4db38ca50eda33b84b42a8/components/lifecycle-host-cli",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/3dc1319f18b992842875b54eb1f414c0f1f36de3/components/lifecycle-host-cli",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -96,7 +96,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4408278087
+    "log_index": 4410002832
   },
-  "indexed_at": "2026-12-14T22:07:48Z"
+  "indexed_at": "2026-12-15T00:58:09Z"
 }

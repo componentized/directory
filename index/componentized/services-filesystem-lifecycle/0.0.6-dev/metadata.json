@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/filesystem-lifecycle",
     "tag": "0.0.6-dev",
-    "digest": "sha256:dcb4c3999afd3e6113fec20818a23c1687845f386a6a2b33b6cff2904f92e448",
-    "layer_digest": "sha256:391e604705c6acb09f2b81ba26ba0cf2954ec6ccf54e259b223a24c7f531799a",
+    "digest": "sha256:585104874226773fc215aed8fab6775836fb5d418b0caf686edb061909ea28a5",
+    "layer_digest": "sha256:c36e040b1fd01ef08eef1ed47f99fce239f1b9b99481731ecdeb2fe146b25652",
     "size": 204548,
     "signature": {
       "status": "verified",
@@ -16,15 +16,15 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4408246929
+      "log_index": 4409982916
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/filesystem-lifecycle",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:347df62609b5084d9f1a921e4289f7373058e9522dc8fff1063f627a20a40eb6",
-    "layer_digest": "sha256:c4d25166b6256eb649dc401269e93602d8b7b42dfcd748076546aaa9ce7abbbb",
+    "digest": "sha256:5b20133ff08ac4b81f6788c83764f35aca7b438b70a575c560e3914cc58ba38c",
+    "layer_digest": "sha256:ee18b059228a77d1302b6ba0efc03feb6c8add8bee3aa4fce0543671f218b044",
     "size": 731145,
     "signature": {
       "status": "verified",
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4408254098
+      "log_index": 4409986169
     }
   },
-  "created": "2026-12-14T21:58:38.974160046Z",
+  "created": "2026-12-15T00:49:44.600915848Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/service-lifecycle` for `filesystem` services, each service instance a directory in `wasi:filesystem`, under the directory of the `path` key in `wasi:config`, `services` by default.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "9972c580081972822a4db38ca50eda33b84b42a8",
+    "org.opencontainers.image.revision": "3dc1319f18b992842875b54eb1f414c0f1f36de3",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-filesystem-lifecycle",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/9972c580081972822a4db38ca50eda33b84b42a8/components/filesystem-lifecycle",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/3dc1319f18b992842875b54eb1f414c0f1f36de3/components/filesystem-lifecycle",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -94,7 +94,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4408248993
+    "log_index": 4409984203
   },
-  "indexed_at": "2026-12-14T22:07:12Z"
+  "indexed_at": "2026-12-15T00:57:50Z"
 }

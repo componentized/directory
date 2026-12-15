@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/valkey-credential-store",
     "tag": "0.0.6-dev",
-    "digest": "sha256:f7ffaac2e01c4ef47342f8a8c696376f41373381d6b4ba3cf0e7388a63d726f5",
-    "layer_digest": "sha256:d99341206bef570c27f28665229c43672ff5c2837b8f9314a66654f0be5d7e2e",
-    "size": 2913352,
+    "digest": "sha256:9059277f18e98a45418244ea7fb49f874e40fce784626a76834908e30cd89ea2",
+    "layer_digest": "sha256:c2a9d87be2d92be0f8ff8eae73320dc814ac5e2da742b442a73359cf814918f1",
+    "size": 2913337,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4408327732
+      "log_index": 4410013628
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/valkey-credential-store",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:c59a0e510bd1957c5aff56cbbf61f897e59ba8cc2bda40f0ec1f22b169e05f6a",
-    "layer_digest": "sha256:6aba464d2e75ca2686b29524d283dd05ef34313f4a0cf6ff07fc6766486b5579",
-    "size": 31382236,
+    "digest": "sha256:6787235fd2e37f903195a60b0cac6c68dab127b875a034e3f6580033afee2ef5",
+    "layer_digest": "sha256:7d813b5718142f20b235c0b017f0b2542c69870ee6c606c15cb2dce3639ec010",
+    "size": 31382221,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4408336522
+      "log_index": 4410016885
     }
   },
-  "created": "2026-12-14T22:02:18.434435961Z",
+  "created": "2026-12-15T00:52:53.833673697Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/credential-store`, fetching the credentials of service bindings from a Valkey server.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "9972c580081972822a4db38ca50eda33b84b42a8",
+    "org.opencontainers.image.revision": "3dc1319f18b992842875b54eb1f414c0f1f36de3",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-valkey-credential-store",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/9972c580081972822a4db38ca50eda33b84b42a8/components/valkey-credential-store",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/3dc1319f18b992842875b54eb1f414c0f1f36de3/components/valkey-credential-store",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -97,7 +97,7 @@
       "code": true
     },
     {
-      "digest": "sha256:ff96ebc670afeaddd7ba7537d699b8562077985bf3bca27d1f6b6618b7753825",
+      "digest": "sha256:5a53e01402170ff34db5b554e3ac87221cdea95cb09a4c0d224476a06ce541f6",
       "size": 169935,
       "code": true
     }
@@ -188,7 +188,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4408330600
+    "log_index": 4410014098
   },
-  "indexed_at": "2026-12-14T22:08:27Z"
+  "indexed_at": "2026-12-15T00:58:30Z"
 }
