@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "db816f796eadb0242f4735ee37abc458995a73a794d9b81b9f04efcac41964d8"
+          "content": "2b8f9bf32f9a100fe082024f9557b56a43656f52d9375fe212d4d4349ca8fbe5"
         }
       ],
       "name": "componentized:oci-internal-client",
@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "beca43eda16c5292d6b32269b764248ac2b1c2426cae24d84ac49d3fcdbed97a"
+          "content": "ec93318770583a594571347bead367743d8829541d0c0a92d3405570229cee7e"
         }
       ],
       "name": "componentized:oci-media-types",
@@ -37,11 +37,11 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.1",
       "name": "componentized-constants-cli",
-      "purl": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "purl": "pkg:cargo/componentized-constants-cli@0.2.1",
       "type": "library",
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     {
       "authors": [
@@ -2963,7 +2963,7 @@
     },
     {
       "dependsOn": [
-        "pkg:cargo/componentized-constants-cli@0.2.0"
+        "pkg:cargo/componentized-constants-cli@0.2.1"
       ],
       "ref": "component:componentized:oci-media-types"
     },
@@ -2981,7 +2981,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-constants-cli@0.2.0"
+      "ref": "pkg:cargo/componentized-constants-cli@0.2.1"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.104"
@@ -3533,19 +3533,19 @@
       "description": "OCI image client component.",
       "externalReferences": [
         {
-          "comment": "revision c5e38a3dd26391c32deea54cde6a7c7c6a97e37a",
+          "comment": "revision 677cc40c93db4a0ab186db7cfb4b1a629b8e250d",
           "type": "vcs",
           "url": "https://github.com/componentized/oci.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/oci/tree/c5e38a3dd26391c32deea54cde6a7c7c6a97e37a/components/client"
+          "url": "https://github.com/componentized/oci/tree/677cc40c93db4a0ab186db7cfb4b1a629b8e250d/components/client"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "940be0b2b9715c23b19bef1a50a92abf13ce4462c2c0a8beaa88657dadc0484a"
+          "content": "a8bd8fead1ced3fb126fef2ad40e500f0b3b1e2720cfd32a475f50931f78376f"
         }
       ],
       "licenses": [
@@ -3554,11 +3554,11 @@
         }
       ],
       "name": "componentized:oci-client",
-      "purl": "pkg:oci/client@sha256%3A606a2acd4301f57fc0e49e27e37ee8ac0b77374621d7a984fa7d41d39f29d77b?repository_url=ghcr.io/componentized/oci/client&tag=0.1.2-dev",
+      "purl": "pkg:oci/client@sha256%3Ab0637691b37ff70a14c3b73fb91b55af3ef0c7d8533337b86ba5bb4e60b2f5f4?repository_url=ghcr.io/componentized/oci/client&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-14T20:12:01Z",
+    "timestamp": "2026-12-15T00:41:33Z",
     "tools": {
       "components": [
         {
@@ -3569,7 +3569,7 @@
         {
           "name": "componentized-constants-cli",
           "type": "application",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ]
     }

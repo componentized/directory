@@ -2,23 +2,23 @@
   "bomFormat": "CycloneDX",
   "components": [
     {
-      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "bom-ref": "pkg:cargo/componentized-constants-cli@0.2.1",
       "name": "componentized-constants-cli",
-      "purl": "pkg:cargo/componentized-constants-cli@0.2.0",
+      "purl": "pkg:cargo/componentized-constants-cli@0.2.1",
       "type": "library",
-      "version": "0.2.0"
+      "version": "0.2.1"
     }
   ],
   "dependencies": [
     {
       "dependsOn": [
-        "pkg:cargo/componentized-constants-cli@0.2.0"
+        "pkg:cargo/componentized-constants-cli@0.2.1"
       ],
       "ref": "component:componentized:oci-media-types"
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-constants-cli@0.2.0"
+      "ref": "pkg:cargo/componentized-constants-cli@0.2.1"
     }
   ],
   "metadata": {
@@ -27,19 +27,19 @@
       "description": "Common OCI related media types.",
       "externalReferences": [
         {
-          "comment": "revision c5e38a3dd26391c32deea54cde6a7c7c6a97e37a",
+          "comment": "revision 677cc40c93db4a0ab186db7cfb4b1a629b8e250d",
           "type": "vcs",
           "url": "https://github.com/componentized/oci.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/oci/tree/c5e38a3dd26391c32deea54cde6a7c7c6a97e37a/components/media-types"
+          "url": "https://github.com/componentized/oci/tree/677cc40c93db4a0ab186db7cfb4b1a629b8e250d/components/media-types"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "beca43eda16c5292d6b32269b764248ac2b1c2426cae24d84ac49d3fcdbed97a"
+          "content": "ec93318770583a594571347bead367743d8829541d0c0a92d3405570229cee7e"
         }
       ],
       "licenses": [
@@ -48,17 +48,17 @@
         }
       ],
       "name": "componentized:oci-media-types",
-      "purl": "pkg:oci/media-types@sha256%3A23fc0ff6451b8a19f1ee1465fd22798db8d462f5e10202a2515d33e1a5b8fe16?repository_url=ghcr.io/componentized/oci/media-types&tag=0.1.2-dev",
+      "purl": "pkg:oci/media-types@sha256%3Af2c70be1e77198a371d0ae0ff38ae32ac71c40279acb3a06399b812c8de11b3e?repository_url=ghcr.io/componentized/oci/media-types&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-14T20:12:01Z",
+    "timestamp": "2026-12-15T00:41:33Z",
     "tools": {
       "components": [
         {
           "name": "componentized-constants-cli",
           "type": "application",
-          "version": "0.2.0"
+          "version": "0.2.1"
         }
       ]
     }
