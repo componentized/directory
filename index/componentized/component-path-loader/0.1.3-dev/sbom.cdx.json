@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "55e2f069dc8362f7932a042077224673c56cda75171d0276fb9979e5b660a93c"
+          "content": "28db9d18ef20a589f32dccffdc661cb7a9797638ff7f785538f65b5a79f0c5c7"
         }
       ],
       "name": "componentized:component-filesystem-loader",
@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "7818621a78e700d1f6b08f2887c88ee0da99e7636030c9066068b7f54700cb37"
+          "content": "c0aa8e8f8fe62a9d987dbf807808c3853533e4695043e1d2d4caf53eb77e16e4"
         }
       ],
       "name": "componentized:component-http-loader",
@@ -28,7 +28,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "98bfe18bfcc0d4e08c27529fa484a463d04cde87a4e083462aa49ebd453bbd69"
+          "content": "811f5d41efbc2cd9bd0292c25fca3fc36c9aeda87fceeb314408b9f458e504b7"
         }
       ],
       "name": "componentized:component-oci-loader",
@@ -39,7 +39,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "aa17acbfd6b011bab8f734dd0c092fb5144c39867c887e6416188e0fd63b30ea"
+          "content": "fca03a9f7cdc4420d3dfbab6aed1c4fe8e55010fbb2ce98048bd9b370b1daf1f"
         }
       ],
       "name": "componentized:component-path-loader-router",
@@ -899,17 +899,7 @@
       "version": "1.0.229"
     },
     {
-      "authors": [
-        {
-          "email": "erick.tryzelaar@gmail.com",
-          "name": "Erick Tryzelaar"
-        },
-        {
-          "email": "dtolnay@gmail.com",
-          "name": "David Tolnay"
-        }
-      ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.151",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "description": "A JSON serialization file format",
       "externalReferences": [
         {
@@ -924,7 +914,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14"
+          "content": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
         }
       ],
       "licenses": [
@@ -933,10 +923,10 @@
         }
       ],
       "name": "serde_json",
-      "purl": "pkg:cargo/serde_json@1.0.151",
+      "purl": "pkg:cargo/serde_json@1.0.157",
       "scope": "excluded",
       "type": "library",
-      "version": "1.0.151"
+      "version": "1.0.157"
     },
     {
       "authors": [
@@ -1635,7 +1625,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.151"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157"
     },
     {
       "dependsOn": [
@@ -1742,7 +1732,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.229",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.151",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0",
@@ -1761,7 +1751,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.229",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.151",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.26",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
       ],
@@ -1781,19 +1771,19 @@
       "description": "Loads a component from a path.",
       "externalReferences": [
         {
-          "comment": "revision 7f975cc821b998ff88c2fda2ed6ff0787341b152",
+          "comment": "revision ab17c580aac2185a717a8d2df81403ce236dc45a",
           "type": "vcs",
           "url": "https://github.com/componentized/component.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/component/tree/7f975cc821b998ff88c2fda2ed6ff0787341b152/components/path-loader"
+          "url": "https://github.com/componentized/component/tree/ab17c580aac2185a717a8d2df81403ce236dc45a/components/path-loader"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "016aa8d2c91425ab421d2b29767e76a5101723151f9687384d27bae31dcffddb"
+          "content": "d72f3ee4fb9372aa711375e69e42ad05c4292f8287fab1e2b93e4c897f8e12d9"
         }
       ],
       "licenses": [
@@ -1802,11 +1792,11 @@
         }
       ],
       "name": "componentized:component-path-loader",
-      "purl": "pkg:oci/path-loader@sha256%3Ab87de16351c6167913e20e8a81c9849e770a47365d665cbd5a35f3197979398b?repository_url=ghcr.io/componentized/component/path-loader&tag=0.1.3-dev",
+      "purl": "pkg:oci/path-loader@sha256%3A5eec40fccc9c4d1011800e39d8e5efc6e64b17e78177ec00e2da2778ec504b46?repository_url=ghcr.io/componentized/component/path-loader&tag=0.1.3-dev",
       "type": "library",
       "version": "0.1.3-dev"
     },
-    "timestamp": "2026-12-15T00:41:39Z",
+    "timestamp": "2026-12-15T01:34:11Z",
     "tools": {
       "components": [
         {
