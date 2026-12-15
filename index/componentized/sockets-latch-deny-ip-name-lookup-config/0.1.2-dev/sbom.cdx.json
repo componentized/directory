@@ -2,23 +2,23 @@
   "bomFormat": "CycloneDX",
   "components": [
     {
-      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "bom-ref": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "name": "componentized-static-config-cli",
-      "purl": "pkg:cargo/componentized-static-config-cli@0.3.0",
+      "purl": "pkg:cargo/componentized-static-config-cli@0.3.1",
       "type": "library",
-      "version": "0.3.0"
+      "version": "0.3.1"
     }
   ],
   "dependencies": [
     {
       "dependsOn": [
-        "pkg:cargo/componentized-static-config-cli@0.3.0"
+        "pkg:cargo/componentized-static-config-cli@0.3.1"
       ],
       "ref": "component:componentized:sockets-latch-deny-ip-name-lookup-config"
     },
     {
       "dependsOn": [],
-      "ref": "pkg:cargo/componentized-static-config-cli@0.3.0"
+      "ref": "pkg:cargo/componentized-static-config-cli@0.3.1"
     }
   ],
   "metadata": {
@@ -27,19 +27,19 @@
       "description": "Internal config for latch-deny-ip-name-lookup.",
       "externalReferences": [
         {
-          "comment": "revision fd8f57083815b848db07c162e43079b5d0a1e971",
+          "comment": "revision 2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/fd8f57083815b848db07c162e43079b5d0a1e971/components/latch-deny-ip-name-lookup-config"
+          "url": "https://github.com/componentized/sockets/tree/2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24/components/latch-deny-ip-name-lookup-config"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "cf314ee84acf8a29df9860849680e39b0a644e762904a20334b7bf4adebdad99"
+          "content": "2108439baba0ab76f9635593937080af923bed423938687100826948ae2cb970"
         }
       ],
       "licenses": [
@@ -48,17 +48,17 @@
         }
       ],
       "name": "componentized:sockets-latch-deny-ip-name-lookup-config",
-      "purl": "pkg:oci/latch-deny-ip-name-lookup-config@sha256%3Ab98d01ac2a45f76af90794768c2f33d8329bd3a3fd58eeb144d0e26cd27d4cb3?repository_url=ghcr.io/componentized/sockets/latch-deny-ip-name-lookup-config&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-deny-ip-name-lookup-config@sha256%3A8e0321f7136446f504e522fb7bd4326d498dd6dbbd73694b4b2f2c1e9306ecad?repository_url=ghcr.io/componentized/sockets/latch-deny-ip-name-lookup-config&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-14T20:14:08Z",
+    "timestamp": "2026-12-15T00:44:59Z",
     "tools": {
       "components": [
         {
           "name": "componentized-static-config-cli",
           "type": "application",
-          "version": "0.3.0"
+          "version": "0.3.1"
         }
       ]
     }

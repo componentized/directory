@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-delegate-tcp",
     "tag": "0.1.2-dev",
-    "digest": "sha256:69e3c4e40c89b9f1960cfb9528fac861d5b1795a22e674c6e21c23a242605f0d",
-    "layer_digest": "sha256:10b877381d0170cbd2f2701383662df3e02fa3e1f8114254991b1cb65e711dee",
-    "size": 37875,
+    "digest": "sha256:cf78be7697696b6c5688ba896d9c9a86724585d94550d8f598b5d2f8e96d436d",
+    "layer_digest": "sha256:c70587a005b52d288a2939a0e2751256fef07f0fbcb0338091ea564046151f6c",
+    "size": 37867,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4406404537
+      "log_index": 4410037028
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-delegate-tcp",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:34adbba1a75780f7bc9fa706accb02f07fcc060b8cdd023e5c6528d5371e824c",
-    "layer_digest": "sha256:df32c5855e8f908855f2c82676f5ce875f58a074106c812a0bb37bef04c6d684",
-    "size": 355738,
+    "digest": "sha256:a114b4d10a71f706c769a3f56272458c46a0984bae7b701ca71b8419362c3f82",
+    "layer_digest": "sha256:191e187165b10d63c68cd8e3e8704e4102787f03d55ecbb447e9bca047d55127",
+    "size": 355238,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4406405492
+      "log_index": 4410039599
     }
   },
-  "created": "2026-12-14T20:24:12.307859415Z",
+  "created": "2026-12-15T00:56:00.125422156Z",
   "annotations": {
     "org.opencontainers.image.description": "Sockets latch that wraps another latch, delegating only tcp socket operations to it. Udp socket and ip-name-lookup operations are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "fd8f57083815b848db07c162e43079b5d0a1e971",
+    "org.opencontainers.image.revision": "2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-delegate-tcp",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/fd8f57083815b848db07c162e43079b5d0a1e971/components/latch-delegate-tcp",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24/components/latch-delegate-tcp",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -80,7 +80,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4406404750
+    "log_index": 4410037853
   },
-  "indexed_at": "2026-12-14T20:38:32Z"
+  "indexed_at": "2026-12-15T01:12:49Z"
 }

@@ -7,26 +7,26 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-ip-name-lookup-config",
     "tag": "0.1.2-dev",
-    "digest": "sha256:b98d01ac2a45f76af90794768c2f33d8329bd3a3fd58eeb144d0e26cd27d4cb3",
-    "layer_digest": "sha256:cf314ee84acf8a29df9860849680e39b0a644e762904a20334b7bf4adebdad99",
-    "size": 6188,
+    "digest": "sha256:8e0321f7136446f504e522fb7bd4326d498dd6dbbd73694b4b2f2c1e9306ecad",
+    "layer_digest": "sha256:2108439baba0ab76f9635593937080af923bed423938687100826948ae2cb970",
+    "size": 6629,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4406436445
+      "log_index": 4410064308
     }
   },
-  "created": "2026-12-14T20:27:44.881443509Z",
+  "created": "2026-12-15T00:59:27.812520989Z",
   "annotations": {
     "org.opencontainers.image.description": "Internal config for latch-deny-ip-name-lookup.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "fd8f57083815b848db07c162e43079b5d0a1e971",
+    "org.opencontainers.image.revision": "2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-deny-ip-name-lookup-config",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/fd8f57083815b848db07c162e43079b5d0a1e971/components/latch-deny-ip-name-lookup-config",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/2bef662a9e1b8df0a5e9cffc0bbb6e82e1dc4c24/components/latch-deny-ip-name-lookup-config",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "exports": [
@@ -40,13 +40,13 @@
   ],
   "parts": [
     {
-      "digest": "sha256:c6d3b1c533144a1c2a52f3b322efc3ade536d301ff2de854338921b3e2cfcac7",
+      "digest": "sha256:61bfc88b3ace6856783713ce37c8daa0b2b39134ed8e1f7b9df5ee2012c9dd7a",
       "size": 938,
       "code": true
     },
     {
-      "digest": "sha256:ebe174edb9d33d8f9eb5811f34f3e0235ce9955ca3e6521575fc51e404835dc9",
-      "size": 4996,
+      "digest": "sha256:c86041685d94ff1ce25e3e9134a8260e8bb5522bcba5ac963d53cb0de4d3a24c",
+      "size": 5437,
       "code": true
     }
   ],
@@ -59,9 +59,9 @@
         "part": 1,
         "args": [
           {
-            "name": "componentized:constants/config-values@0.1.1",
+            "name": "componentized:constants/config-values@0.2.1",
             "instance": 0,
-            "export": "componentized:constants/config-values@0.1.1"
+            "export": "componentized:constants/config-values@0.2.1"
           }
         ]
       }
@@ -84,7 +84,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4406437251
+    "log_index": 4410064708
   },
-  "indexed_at": "2026-12-14T20:39:26Z"
+  "indexed_at": "2026-12-15T01:13:35Z"
 }
