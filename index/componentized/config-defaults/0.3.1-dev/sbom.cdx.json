@@ -1477,19 +1477,19 @@
       "description": "Combines value from two wasi:config/stores into a single store. The 'store' import is the base set of values, while the 'defaults' import, a mirror of the store interface, contributes default values when the config does not contain a value.",
       "externalReferences": [
         {
-          "comment": "revision 3818d4b0552434e0b98589916eec14ef5e43f790",
+          "comment": "revision 4719ce9ac26a680a55aada4cca76d467c333296e",
           "type": "vcs",
           "url": "https://github.com/componentized/config.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/config/tree/3818d4b0552434e0b98589916eec14ef5e43f790/components/defaults"
+          "url": "https://github.com/componentized/config/tree/4719ce9ac26a680a55aada4cca76d467c333296e/components/defaults"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8ea0eacca809af905b68e8a72cfa4e97b9e1c607823c2ab6a48a45b901ceb83c"
+          "content": "a95909146de192f0ac43beac9be2138732391001adbf9eb6395e78221262a0fe"
         }
       ],
       "licenses": [
@@ -1498,11 +1498,11 @@
         }
       ],
       "name": "componentized:config-defaults",
-      "purl": "pkg:oci/defaults@sha256%3A014129a5c4fe0945655798873f9f22ab451856a13099919544d0aadbc32e5c3b?repository_url=ghcr.io/componentized/config/defaults&tag=0.3.1-dev",
+      "purl": "pkg:oci/defaults@sha256%3Aa6881bad7b383c152af43d6ecda037536a6f8359449cf4655b333bc31649d363?repository_url=ghcr.io/componentized/config/defaults&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-08T03:41:25Z",
+    "timestamp": "2026-12-15T00:40:11Z",
     "tools": {
       "components": [
         {

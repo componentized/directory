@@ -1477,19 +1477,19 @@
       "description": "Selects keys in a wasi:config/store matching a scope prefix based on the content of a 'scope' import which mimics wasi:config/store. The scope value is removed from the resulting keys, and keys not matching the scope prefix are ignored.",
       "externalReferences": [
         {
-          "comment": "revision 3818d4b0552434e0b98589916eec14ef5e43f790",
+          "comment": "revision 4719ce9ac26a680a55aada4cca76d467c333296e",
           "type": "vcs",
           "url": "https://github.com/componentized/config.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/config/tree/3818d4b0552434e0b98589916eec14ef5e43f790/components/scope"
+          "url": "https://github.com/componentized/config/tree/4719ce9ac26a680a55aada4cca76d467c333296e/components/scope"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5ab26648aa9971e90bf4b1996944628b92a3ac125987ea4d8946b0dbd8134e3a"
+          "content": "2fcce0d6c16dff582fe1166a4b81f05f0798e5a4b1d561b5646b58818670599d"
         }
       ],
       "licenses": [
@@ -1498,11 +1498,11 @@
         }
       ],
       "name": "componentized:config-scope",
-      "purl": "pkg:oci/scope@sha256%3Ae8db32fef0decf2ad713522a878a7d7beea6ee5e2e9a03c8556136f3dadad792?repository_url=ghcr.io/componentized/config/scope&tag=0.3.1-dev",
+      "purl": "pkg:oci/scope@sha256%3A58a8cdf99151dff2860b2485f04674252c6bab210c9c10e56ee33a4fdc25841f?repository_url=ghcr.io/componentized/config/scope&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-08T03:41:25Z",
+    "timestamp": "2026-12-15T00:40:11Z",
     "tools": {
       "components": [
         {

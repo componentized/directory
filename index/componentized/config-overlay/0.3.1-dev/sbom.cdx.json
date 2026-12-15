@@ -1477,19 +1477,19 @@
       "description": "Combines value from two wasi:config/stores into a single store. The 'store' import is the base set of values, while the 'overlay' import, a mirror of the store interface, contributes additional values overriding in the case of a conflict.",
       "externalReferences": [
         {
-          "comment": "revision 3818d4b0552434e0b98589916eec14ef5e43f790",
+          "comment": "revision 4719ce9ac26a680a55aada4cca76d467c333296e",
           "type": "vcs",
           "url": "https://github.com/componentized/config.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/config/tree/3818d4b0552434e0b98589916eec14ef5e43f790/components/overlay"
+          "url": "https://github.com/componentized/config/tree/4719ce9ac26a680a55aada4cca76d467c333296e/components/overlay"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8e85b954424942aa05f2e2842976d6135fcdc161276c9faea62e612024041ea4"
+          "content": "2090b2a80ef5bc3a72f95e6a28cf1c1bd4d6c01f105fc5d9fd05b63bc95c6dc0"
         }
       ],
       "licenses": [
@@ -1498,11 +1498,11 @@
         }
       ],
       "name": "componentized:config-overlay",
-      "purl": "pkg:oci/overlay@sha256%3A1000dc61badfd88d1ef92d7297853a027db004e67780cc3bf58264dd23e2b6ee?repository_url=ghcr.io/componentized/config/overlay&tag=0.3.1-dev",
+      "purl": "pkg:oci/overlay@sha256%3Aaf22bf4b9bdcbc09de2382ea1fef436fe6c037fdf0d17203d8f3dfa920d546e2?repository_url=ghcr.io/componentized/config/overlay&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-08T03:41:25Z",
+    "timestamp": "2026-12-15T00:40:11Z",
     "tools": {
       "components": [
         {
