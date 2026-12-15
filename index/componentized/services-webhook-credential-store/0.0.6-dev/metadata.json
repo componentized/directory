@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/webhook-credential-store",
     "tag": "0.0.6-dev",
-    "digest": "sha256:2d7e30f23d06d6be647657853e5b22f575f4fba24373f11cb93542cf9e20c10e",
+    "digest": "sha256:371438c7ba37e048261c3db8f247b6046d2c3d8be1791212af8e1456fa830fab",
     "layer_digest": "sha256:fee38ec293799112276ba405d849db90ed6e90e4f36d8739f3a07227f641f82c",
     "size": 234708,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4410025494
+      "log_index": 4426018422
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/webhook-credential-store",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:0fd5961e0bc17761d340207315116c1daa5263fe0c09026d70f4e4ac9c52507d",
+    "digest": "sha256:47fd023aea56a334ccf23813cc0019500a3acddcd776ced7821611dd4c94c10a",
     "layer_digest": "sha256:69abf0b5663f05d9bd65f13ff37addd22bf8e127e8488ce59674b5e349febc98",
     "size": 686224,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4410028799
+      "log_index": 4426021913
     }
   },
-  "created": "2026-12-15T00:54:45.418837710Z",
+  "created": "2026-12-15T22:04:55.927116895Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/credential-store`, fetching the credentials of service bindings from a webhook over `wasi:http`, at the `scheme` and `host` keys in `wasi:config`.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "3dc1319f18b992842875b54eb1f414c0f1f36de3",
+    "org.opencontainers.image.revision": "1b4dbd8a68f95dc63d52a6da2d6f3a2cb6195414",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-webhook-credential-store",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/3dc1319f18b992842875b54eb1f414c0f1f36de3/components/webhook-credential-store",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/1b4dbd8a68f95dc63d52a6da2d6f3a2cb6195414/components/webhook-credential-store",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -88,7 +88,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4410026657
+    "log_index": 4426019592
   },
-  "indexed_at": "2026-12-15T00:58:48Z"
+  "indexed_at": "2026-12-15T22:08:53Z"
 }
