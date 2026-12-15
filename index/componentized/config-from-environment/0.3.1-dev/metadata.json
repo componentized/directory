@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/config/from-environment",
     "tag": "0.3.1-dev",
-    "digest": "sha256:415a9504160d4fbd216339896744d91a0363ab00ad024a1f794aa956afe81a43",
-    "layer_digest": "sha256:b93f32f9956806ec04eb4d91c97a17b1c279887dffaddd49063c4e11113a55f7",
+    "digest": "sha256:d19b31218fe4a80cf58ab1767eba95d54138caf70b800feee07847098cbb42ca",
+    "layer_digest": "sha256:a2c70c8f483da79702917e995f6b0f50dc5b84d488096b727df7e73e9a421909",
     "size": 26140,
     "signature": {
       "status": "verified",
@@ -16,33 +16,33 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/config",
       "git_ref": "refs/heads/main",
-      "log_index": 4409904398
+      "log_index": 4410524340
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/config/from-environment",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:2606fa2b2963b0e635cdcfa14b233fc7dd63055fc1e25090560160ad08905b03",
-    "layer_digest": "sha256:548a7b337b3ce9b15135cc3a5b2ad94c106a0af31fbc977b6c25c91d12330386",
-    "size": 70867,
+    "digest": "sha256:019c62a6f130631c2bdf3fc04bded7a4d9b0278e3bd6fcde393aafb2dba49c22",
+    "layer_digest": "sha256:22315a5dfdfc02846d0d9aa35fdd497845b1fdfe1fc1fdff0969cebd785e13b2",
+    "size": 70944,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/config/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/config",
       "git_ref": "refs/heads/main",
-      "log_index": 4409906646
+      "log_index": 4410524960
     }
   },
-  "created": "2026-12-15T00:42:53.615343026Z",
+  "created": "2026-12-15T01:36:38.117201607Z",
   "annotations": {
     "org.opencontainers.image.description": "Exposes the content of wasi:cli/environment variables as wasi:config/store.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "4719ce9ac26a680a55aada4cca76d467c333296e",
+    "org.opencontainers.image.revision": "34dbb5017ab7994fdc0bc56e63596162189b5460",
     "org.opencontainers.image.source": "https://github.com/componentized/config.git",
     "org.opencontainers.image.title": "componentized:config-from-environment",
-    "org.opencontainers.image.url": "https://github.com/componentized/config/tree/4719ce9ac26a680a55aada4cca76d467c333296e/components/from-environment",
+    "org.opencontainers.image.url": "https://github.com/componentized/config/tree/34dbb5017ab7994fdc0bc56e63596162189b5460/components/from-environment",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -79,7 +79,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/config",
     "git_ref": "refs/heads/main",
-    "log_index": 4409905221
+    "log_index": 4410524450
   },
-  "indexed_at": "2026-12-15T00:49:51Z"
+  "indexed_at": "2026-12-15T01:39:41Z"
 }
