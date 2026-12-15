@@ -1482,19 +1482,19 @@
       "description": "Adapts a `componentized:secrets` store to `wasmcloud:secrets`, for components that use the secrets of a wasmCloud host. Plug a store into it, e.g. [`from-config`](../from-config/).",
       "externalReferences": [
         {
-          "comment": "revision cafae15fb9003e43d7166496627cf72c7b81f841",
+          "comment": "revision 37a799d99a423e7c86066e19480a5bd6e5b9bd27",
           "type": "vcs",
           "url": "https://github.com/componentized/secrets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/secrets/tree/cafae15fb9003e43d7166496627cf72c7b81f841/components/to-wasmcloud"
+          "url": "https://github.com/componentized/secrets/tree/37a799d99a423e7c86066e19480a5bd6e5b9bd27/components/to-wasmcloud"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0871e32df3b55b96ca7aa9936007c532929581adf722788600d4d14d9c76c9ec"
+          "content": "4059c61e904640617d3a38218d49bf5ea850a2e39de867fcdb5bad6b5822d0b1"
         }
       ],
       "licenses": [
@@ -1503,11 +1503,11 @@
         }
       ],
       "name": "componentized:secrets-to-wasmcloud",
-      "purl": "pkg:oci/to-wasmcloud@sha256%3Abe215da2f33d27175611e7a5c032085b06f7a475dab1176d983f3134718393ac?repository_url=ghcr.io/componentized/secrets/to-wasmcloud&tag=0.1.2-dev",
+      "purl": "pkg:oci/to-wasmcloud@sha256%3A4f646983d1ded6dae1580f2675b4f504ec0a7c5a438c28b7cbc3a39dd3aeb660?repository_url=ghcr.io/componentized/secrets/to-wasmcloud&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-09T00:24:50Z",
+    "timestamp": "2026-12-15T00:40:45Z",
     "tools": {
       "components": [
         {
