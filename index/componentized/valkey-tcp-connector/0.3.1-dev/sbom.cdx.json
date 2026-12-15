@@ -1811,13 +1811,13 @@
       "description": "A connector for connections over TCP, to the server configured with `componentized:secrets@0.1.1`, every key is a secret, a secret that is not found is unset.",
       "externalReferences": [
         {
-          "comment": "revision bd46476353fd59d7c6fa3df5aba0fa629f604a8c",
+          "comment": "revision 141d93a85ae00a8e87e22bc8442cf993bfba3156",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/bd46476353fd59d7c6fa3df5aba0fa629f604a8c/components/tcp-connector"
+          "url": "https://github.com/componentized/valkey/tree/141d93a85ae00a8e87e22bc8442cf993bfba3156/components/tcp-connector"
         }
       ],
       "hashes": [
@@ -1832,11 +1832,11 @@
         }
       ],
       "name": "componentized:valkey-tcp-connector",
-      "purl": "pkg:oci/tcp-connector@sha256%3A8dcf83d75c5e0a1570a2ac2a0337b956b8546732ace90ff401cce6dedeff7dd6?repository_url=ghcr.io/componentized/valkey/tcp-connector&tag=0.3.1-dev",
+      "purl": "pkg:oci/tcp-connector@sha256%3Aa30e60a88cb3dae450f437742e330d051a68ef5083f121e6d407dd75beb32e9e?repository_url=ghcr.io/componentized/valkey/tcp-connector&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-15T01:53:37Z",
+    "timestamp": "2026-12-15T02:47:17Z",
     "tools": {
       "components": [
         {

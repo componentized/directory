@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/valkey/connection",
     "tag": "0.3.1-dev",
-    "digest": "sha256:f4166574b5bc495f8d2c332c5b88937ad601a77f1a472a84eb852d340a6f5ed7",
+    "digest": "sha256:1e2bec6f54b1c52d163a9dec10d7edd18ce1cde973dea66f7e94c97896d2f9fc",
     "layer_digest": "sha256:ea6b10e8e69e36dd92c9fb721b1bdd7c34ee0849d4a4c2d9d3f096ca1b22bcac",
     "size": 410631,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4410813682
+      "log_index": 4411415140
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/valkey/connection",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:7a033ecd31cbce253fce2b77adac9bc2f756564d14f9938f23ea5f87df80039a",
+    "digest": "sha256:7de66d6cee46e1e7800156f9ccd1cc3a3ef423959b4be0da1eeb459ea2370443",
     "layer_digest": "sha256:a86a16910cbfc252bd82099fdd4522396f8b99ec8f60e46bf859b2c3db31245d",
     "size": 5420199,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4410814704
+      "log_index": 4411418396
     }
   },
-  "created": "2026-12-15T02:04:48.237175319Z",
+  "created": "2026-12-15T02:57:57.194661555Z",
   "annotations": {
     "org.opencontainers.image.description": "The mechanics of a connection to a Valkey server, independent of the transport carrying it.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "bd46476353fd59d7c6fa3df5aba0fa629f604a8c",
+    "org.opencontainers.image.revision": "141d93a85ae00a8e87e22bc8442cf993bfba3156",
     "org.opencontainers.image.source": "https://github.com/componentized/valkey.git",
     "org.opencontainers.image.title": "componentized:valkey-connection",
-    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/bd46476353fd59d7c6fa3df5aba0fa629f604a8c/components/connection",
+    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/141d93a85ae00a8e87e22bc8442cf993bfba3156/components/connection",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -83,7 +83,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/valkey",
     "git_ref": "refs/heads/main",
-    "log_index": 4410814023
+    "log_index": 4411416270
   },
-  "indexed_at": "2026-12-15T02:10:54Z"
+  "indexed_at": "2026-12-15T03:02:30Z"
 }
