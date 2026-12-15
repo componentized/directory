@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "35a913ab4d21ac24347781aeb5d19cb814b8fdb510709c3f797236e7ec774deb"
+          "content": "f5c6dde4c298e8853628d975d5ebf88d7ba410e33f633eb533a6ad81e1258ab4"
         }
       ],
       "name": "componentized:http-gate-client",
@@ -17,7 +17,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "48e6a35f53099e03768d02d32ecec10e45dd3b8817091bd92b1da0cd3c3014a0"
+          "content": "2d988f1c443eb191286d3739c129261d4907eca10c369f0ccb83e687c4163e4f"
         }
       ],
       "name": "componentized:http-gate-handler",
@@ -1024,7 +1024,7 @@
       "version": "1.0.229"
     },
     {
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "description": "A JSON serialization file format",
       "externalReferences": [
         {
@@ -1039,7 +1039,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+          "content": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
         }
       ],
       "licenses": [
@@ -1048,10 +1048,10 @@
         }
       ],
       "name": "serde_json",
-      "purl": "pkg:cargo/serde_json@1.0.154",
+      "purl": "pkg:cargo/serde_json@1.0.157",
       "scope": "excluded",
       "type": "library",
-      "version": "1.0.154"
+      "version": "1.0.157"
     },
     {
       "authors": [
@@ -1258,7 +1258,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
       "description": "Low-level support for bindings generation based on WIT files for use with `wit-bindgen-cli` and other languages. ",
       "externalReferences": [
         {
@@ -1269,7 +1269,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3c6867b6847414aa0a615dde361dacb9b575ea1feff3934e90a9c55b363a36d1"
+          "content": "f47b523ab185873fcbfdad6782663bbf88288a54629c54b98e469d47e8b5e72a"
         }
       ],
       "licenses": [
@@ -1278,10 +1278,10 @@
         }
       ],
       "name": "wit-bindgen-core",
-      "purl": "pkg:cargo/wit-bindgen-core@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-core@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -1290,7 +1290,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1",
       "description": "Procedural macro paired with the `wit-bindgen` crate. ",
       "externalReferences": [
         {
@@ -1301,7 +1301,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0abcc527a511256e40d3f998e3cebd0bf545f155851eb8a8e0ba63d8659573eb"
+          "content": "cc90abd5838a3af8dadb5555ab4cf5cc779668f7933663f8a0426e60825e839e"
         }
       ],
       "licenses": [
@@ -1310,10 +1310,10 @@
         }
       ],
       "name": "wit-bindgen-rust-macro",
-      "purl": "pkg:cargo/wit-bindgen-rust-macro@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-rust-macro@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -1322,7 +1322,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1",
       "description": "Rust bindings generator for WIT and the component model, typically used through the `wit-bindgen` crate's `generate!` macro. ",
       "externalReferences": [
         {
@@ -1333,7 +1333,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "94333f13cee499930e21d577ba3c7b8b223358481c33f287ff28733c30ce8037"
+          "content": "060be78dcf606c34c6bdd867382a5684d9b5a1b1d458ec4e2f6681b7fafd0eb9"
         }
       ],
       "licenses": [
@@ -1342,10 +1342,10 @@
         }
       ],
       "name": "wit-bindgen-rust",
-      "purl": "pkg:cargo/wit-bindgen-rust@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen-rust@0.64.1",
       "scope": "excluded",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -1354,7 +1354,7 @@
           "name": "Alex Crichton"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1",
       "description": "Rust bindings generator and runtime support for WIT and the component model. Used when compiling Rust programs to the component model. ",
       "externalReferences": [
         {
@@ -1365,7 +1365,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d21697886cf446ab875ae73f86177a988995a70b3b64f630564bcfb5a332f8e1"
+          "content": "6e39ee55f27363e394170791f507cfad3e6168c0ac7bd14a243c08f410855b46"
         }
       ],
       "licenses": [
@@ -1374,10 +1374,10 @@
         }
       ],
       "name": "wit-bindgen",
-      "purl": "pkg:cargo/wit-bindgen@0.64.0",
+      "purl": "pkg:cargo/wit-bindgen@0.64.1",
       "scope": "required",
       "type": "library",
-      "version": "0.64.0"
+      "version": "0.64.1"
     },
     {
       "authors": [
@@ -1521,14 +1521,14 @@
     {
       "dependsOn": [
         "path+file://./crates/http-utils#0.1.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
       ],
       "ref": "path+file://./components/gate-client#0.1.0"
     },
     {
       "dependsOn": [
         "path+file://./crates/http-utils#0.1.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
       ],
       "ref": "path+file://./components/gate-handler#0.1.0"
     },
@@ -1684,7 +1684,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.23"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157"
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#slab@0.4.12"
@@ -1731,7 +1731,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0",
         "registry+https://github.com/rust-lang/crates.io-index#wit-parser@0.264.0"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1"
     },
     {
       "dependsOn": [
@@ -1741,10 +1741,10 @@
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.107",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.47",
         "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.6",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1"
     },
     {
       "dependsOn": [
@@ -1754,18 +1754,18 @@
         "registry+https://github.com/rust-lang/crates.io-index#prettyplease@0.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.6",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.0",
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-core@0.64.1",
         "registry+https://github.com/rust-lang/crates.io-index#wit-component@0.264.0"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust@0.64.1"
     },
     {
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.34",
-        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.0"
+        "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen-rust-macro@0.64.1"
       ],
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.0"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#wit-bindgen@0.64.1"
     },
     {
       "dependsOn": [
@@ -1775,7 +1775,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.34",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.229",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-encoder@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasm-metadata@0.264.0",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0",
@@ -1793,7 +1793,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229",
         "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.229",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.154",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.26",
         "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
       ],
@@ -1813,19 +1813,19 @@
       "description": "HTTP gate access control for both requests sent and handled.",
       "externalReferences": [
         {
-          "comment": "revision 4642610fec88cba2b3d0058b11cba9150904ca22",
+          "comment": "revision f152574b7746f09e7e1f2e73ba09dbbea882d592",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/4642610fec88cba2b3d0058b11cba9150904ca22/components/gate"
+          "url": "https://github.com/componentized/http/tree/f152574b7746f09e7e1f2e73ba09dbbea882d592/components/gate"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d32a55e04e21e246208ce81df5dd7bb8a9a0bcdd0e21168d67fc0d90f7c1b85f"
+          "content": "76b1ed87c28d7109366bcc4a1f3ccef721d1f9796783346d22f67d8bd5e537c4"
         }
       ],
       "licenses": [
@@ -1834,11 +1834,11 @@
         }
       ],
       "name": "componentized:http-gate",
-      "purl": "pkg:oci/gate@sha256%3Aa189cff34b1a3ecafba9e9645ed195563a4f6461b25871eb341886fb2a7698f7?repository_url=ghcr.io/componentized/http/gate&tag=0.1.2-dev",
+      "purl": "pkg:oci/gate@sha256%3A740757bead02f752ae733eba8cf1b95e62fcc920840ffd9ab28a93583acc08ac?repository_url=ghcr.io/componentized/http/gate&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-15T00:35:56Z",
+    "timestamp": "2026-12-15T01:48:49Z",
     "tools": {
       "components": [
         {

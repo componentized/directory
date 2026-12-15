@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-defer-all",
     "tag": "0.1.2-dev",
-    "digest": "sha256:9827650144c63e59e4cb6ec4ae588cd2d05642073444216780791027d04c7a4c",
-    "layer_digest": "sha256:06906433c8cd0c79baf0dd972f179073b44774f001021195f6bbce1840ff3ebe",
+    "digest": "sha256:2e2ec1c4bf997a2aeaf04e126a9ae119dad3ca26a7b453ae18d90b13474e721f",
+    "layer_digest": "sha256:a88393d968145069d348ab0d725ba0f9b44314412c92d3f2c44a2897aa7adad1",
     "size": 27193,
     "signature": {
       "status": "verified",
@@ -16,33 +16,33 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4409924984
+      "log_index": 4410771258
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-defer-all",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:7c7e384af117c3644488f3d7cd5ea0d8eefdee5a1f10b4218f275d623ce3f92b",
-    "layer_digest": "sha256:043e0a59eae892ee4fc5d3134bcec4a57a37c02aaef01a806c2417e3fafa5ef7",
-    "size": 88715,
+    "digest": "sha256:fdc41e4e2e0a2b0b2feebadae3e7959a8b88890c8c9a8c30b6917e0e54540919",
+    "layer_digest": "sha256:00f076bfd14c8916906bb3f240cf09d71131b3eaa8e2e9f5d8c656522a9d47a0",
+    "size": 88706,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/http/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4409929174
+      "log_index": 4410772511
     }
   },
-  "created": "2026-12-15T00:44:33.278931571Z",
+  "created": "2026-12-15T01:58:18.833105900Z",
   "annotations": {
     "org.opencontainers.image.description": "HTTP latch that defers every request, allowing all requests.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "4642610fec88cba2b3d0058b11cba9150904ca22",
+    "org.opencontainers.image.revision": "f152574b7746f09e7e1f2e73ba09dbbea882d592",
     "org.opencontainers.image.source": "https://github.com/componentized/http.git",
     "org.opencontainers.image.title": "componentized:http-latch-defer-all",
-    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/4642610fec88cba2b3d0058b11cba9150904ca22/components/latch-defer-all",
+    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/f152574b7746f09e7e1f2e73ba09dbbea882d592/components/latch-defer-all",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -79,7 +79,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/http",
     "git_ref": "refs/heads/main",
-    "log_index": 4409926439
+    "log_index": 4410771732
   },
-  "indexed_at": "2026-12-15T01:01:03Z"
+  "indexed_at": "2026-12-15T02:04:57Z"
 }

@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/http/gate",
     "tag": "0.1.2-dev",
-    "digest": "sha256:a189cff34b1a3ecafba9e9645ed195563a4f6461b25871eb341886fb2a7698f7",
-    "layer_digest": "sha256:d32a55e04e21e246208ce81df5dd7bb8a9a0bcdd0e21168d67fc0d90f7c1b85f",
-    "size": 159481,
+    "digest": "sha256:740757bead02f752ae733eba8cf1b95e62fcc920840ffd9ab28a93583acc08ac",
+    "layer_digest": "sha256:76b1ed87c28d7109366bcc4a1f3ccef721d1f9796783346d22f67d8bd5e537c4",
+    "size": 163705,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/http/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4409904884
+      "log_index": 4410764232
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/http/gate",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:d995cf353c0ff018abd66ae8b41f4e937f53af8a28b1f20a5ffa6bbc679b2158",
-    "layer_digest": "sha256:e3a3a7ed657a9f63dc387fcf29bb9040d2b77eb772ee227af4fad3a9053bf998",
-    "size": 570133,
+    "digest": "sha256:4c049034ab02590ecde5259aaa7f013c52fe996c9ebf2ef2e71fac33378e4020",
+    "layer_digest": "sha256:d825bddf2b352df5fc244430d69c4a47f4c437e42c9f4ba340f6f2bd86178320",
+    "size": 591774,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/http/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4409908054
+      "log_index": 4410765599
     }
   },
-  "created": "2026-12-15T00:42:56.433832592Z",
+  "created": "2026-12-15T01:57:04.658963107Z",
   "annotations": {
     "org.opencontainers.image.description": "HTTP gate access control for both requests sent and handled.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "4642610fec88cba2b3d0058b11cba9150904ca22",
+    "org.opencontainers.image.revision": "f152574b7746f09e7e1f2e73ba09dbbea882d592",
     "org.opencontainers.image.source": "https://github.com/componentized/http.git",
     "org.opencontainers.image.title": "componentized:http-gate",
-    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/4642610fec88cba2b3d0058b11cba9150904ca22/components/gate",
+    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/f152574b7746f09e7e1f2e73ba09dbbea882d592/components/gate",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -72,13 +72,13 @@
   ],
   "parts": [
     {
-      "digest": "sha256:35a913ab4d21ac24347781aeb5d19cb814b8fdb510709c3f797236e7ec774deb",
-      "size": 78262,
+      "digest": "sha256:f5c6dde4c298e8853628d975d5ebf88d7ba410e33f633eb533a6ad81e1258ab4",
+      "size": 80374,
       "code": true
     },
     {
-      "digest": "sha256:48e6a35f53099e03768d02d32ecec10e45dd3b8817091bd92b1da0cd3c3014a0",
-      "size": 78415,
+      "digest": "sha256:2d988f1c443eb191286d3739c129261d4907eca10c369f0ccb83e687c4163e4f",
+      "size": 80527,
       "code": true
     }
   ],
@@ -154,7 +154,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/http",
     "git_ref": "refs/heads/main",
-    "log_index": 4409905911
+    "log_index": 4410764765
   },
-  "indexed_at": "2026-12-15T01:00:32Z"
+  "indexed_at": "2026-12-15T02:04:28Z"
 }

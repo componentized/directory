@@ -7,8 +7,8 @@
     "registry": "ghcr.io",
     "repository": "componentized/http/trace",
     "tag": "0.1.2-dev",
-    "digest": "sha256:e2e84419c51818c112b094686ef86cf6580bbdf74de580a4dd70f4bebc1ae1e7",
-    "layer_digest": "sha256:5915853830f95a936bd06e88ef6a44ee5afcc8b1ee56d913150061c873aef5aa",
+    "digest": "sha256:887939686f5a3dab23797e31d7c3e97539087f3ba3bdca3ef8509ac164bf529b",
+    "layer_digest": "sha256:fcb0f211a4b8b3c89606e758168f3ef1a729c0efbfd467d103d2076d17578756",
     "size": 199738,
     "signature": {
       "status": "verified",
@@ -16,33 +16,33 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4410022557
+      "log_index": 4410817441
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/http/trace",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:8096d37cbf18011e1b44e7160887a8f61f384f84b8f693ff134e13e2ff68c921",
-    "layer_digest": "sha256:b361704446e04d8c3437191710c9e5bee6b86688827cea7db8bf4705e4466d42",
-    "size": 759520,
+    "digest": "sha256:4e470fe7c0e00f7f04f2984a743aa313be139880e78e3a92fef2c231a392dc77",
+    "layer_digest": "sha256:7f3afc8de67338d0200e01782313b20e3dab23fc96b1074fbd2abe212a48a79c",
+    "size": 759524,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/http/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4410025336
+      "log_index": 4410819049
     }
   },
-  "created": "2026-12-15T00:54:27.068733655Z",
+  "created": "2026-12-15T02:05:38.277937406Z",
   "annotations": {
     "org.opencontainers.image.description": "Virtualizes the wasi:http/types, wasi:http/client and wasi:http/handler interfaces logging all method calls at the TRACE level and 'componentized-trace' component.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "4642610fec88cba2b3d0058b11cba9150904ca22",
+    "org.opencontainers.image.revision": "f152574b7746f09e7e1f2e73ba09dbbea882d592",
     "org.opencontainers.image.source": "https://github.com/componentized/http.git",
     "org.opencontainers.image.title": "componentized:http-trace",
-    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/4642610fec88cba2b3d0058b11cba9150904ca22/components/trace",
+    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/f152574b7746f09e7e1f2e73ba09dbbea882d592/components/trace",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -103,7 +103,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/http",
     "git_ref": "refs/heads/main",
-    "log_index": 4410023036
+    "log_index": 4410818039
   },
-  "indexed_at": "2026-12-15T01:04:15Z"
+  "indexed_at": "2026-12-15T02:07:41Z"
 }
