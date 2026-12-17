@@ -9,8 +9,8 @@ description = "Indexes the components and WIT packages published by componentize
 [dependencies]
 anyhow = "1"
 base64 = "0.23"
-chrono = { version = "0.4", default-features = false, features = ["clock", "serde", "std"] }
 clap = { version = "4", features = ["derive", "env"] }
+jiff = { version = "1", default-features = false, features = ["std"] }
 minijinja = { version = "3", features = ["serde", "json"] }
 pulldown-cmark = { version = "0.13", default-features = false, features = ["html"] }
 reqwest = { version = "0.13", features = ["blocking", "json", "query"] }

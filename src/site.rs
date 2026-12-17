@@ -483,8 +483,8 @@ pub fn build(
         env.add_global(
             "updated",
             ctx! {
-                datetime => updated.to_rfc3339_opts(chrono::SecondsFormat::Secs, true),
-                text => updated.format("%Y-%m-%d %H:%M UTC").to_string(),
+                datetime => updated.strftime("%Y-%m-%dT%H:%M:%SZ").to_string(),
+                text => updated.strftime("%Y-%m-%d %H:%M UTC").to_string(),
                 commit => head_commit(root),
             },
         );
@@ -778,13 +778,10 @@ fn prepare(out: &Path) -> Result<()> {
 }
 
 /// When the index last changed: the latest time a version in it was indexed.
-fn last_indexed<'a>(
-    indexed_at: impl IntoIterator<Item = &'a str>,
-) -> Option<chrono::DateTime<chrono::Utc>> {
+fn last_indexed<'a>(indexed_at: impl IntoIterator<Item = &'a str>) -> Option<jiff::Timestamp> {
     indexed_at
         .into_iter()
-        .filter_map(|at| chrono::DateTime::parse_from_rfc3339(at).ok())
-        .map(|at| at.to_utc())
+        .filter_map(|at| at.parse::<jiff::Timestamp>().ok())
         .max()
 }
 
@@ -2937,10 +2934,10 @@ impl Site {
                     .map(|(named, count)| ctx! { title => named.title(), named, count })
                     .collect::<Vec<_>>()
             },
-            created => document["metadata"]["timestamp"].as_str().map(|t| match chrono::DateTime::parse_from_rfc3339(t) {
+            created => document["metadata"]["timestamp"].as_str().map(|t| match t.parse::<jiff::Timestamp>() {
                 Ok(t) => ctx! {
-                    datetime => t.to_rfc3339_opts(chrono::SecondsFormat::Secs, true),
-                    text => t.with_timezone(&chrono::Utc).format("%Y-%m-%d %H:%M UTC").to_string(),
+                    datetime => t.strftime("%Y-%m-%dT%H:%M:%SZ").to_string(),
+                    text => t.strftime("%Y-%m-%d %H:%M UTC").to_string(),
                 },
                 Err(_) => ctx! { datetime => t, text => t },
             }),
@@ -5547,7 +5544,7 @@ mod tests {
             "2026-11-12T00:15:14Z",
         ])
         .unwrap();
-        assert_eq!(updated.to_rfc3339(), "2026-11-12T07:30:00+00:00");
+        assert_eq!(updated.to_string(), "2026-11-12T07:30:00Z");
         assert_eq!(last_indexed([]), None);
     }
 
