@@ -361,8 +361,8 @@ fn rate_limited(response: &Response, token: bool) -> Result<()> {
         .headers()
         .get("x-ratelimit-reset")
         .and_then(|reset| reset.to_str().ok()?.parse::<i64>().ok())
-        .and_then(|reset| chrono::DateTime::from_timestamp(reset, 0))
-        .map(|reset| format!(" until {}", reset.format("%H:%M UTC")))
+        .and_then(|reset| jiff::Timestamp::from_second(reset).ok())
+        .map(|reset| format!(" until {}", reset.strftime("%H:%M UTC")))
         .unwrap_or_default();
     let hint = if token {
         ""
