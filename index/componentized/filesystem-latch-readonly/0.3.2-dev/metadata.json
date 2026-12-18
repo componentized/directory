@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/latch-readonly",
     "tag": "0.3.2-dev",
-    "digest": "sha256:ad7e8f12b038a7f8f58cf37b9bcb8f89dc62477018979ba268f88fe20e1f2417",
+    "digest": "sha256:bef514e234a5fec4574037a44b6f25dcc7f250403e6562772cfbaaea3eee7cb1",
     "layer_digest": "sha256:7ca9aaa652cfab2e50a3ddf0ae2206a6e354bd96f2e89abc071923f87f973726",
     "size": 90486,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4412707078
+      "log_index": 4466053687
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/filesystem/latch-readonly",
     "tag": "0.3.2-dev_debug",
-    "digest": "sha256:bcfaf4a91fd3f17e1caecc225aab867f02e2ee62ce676365c087a2224406b700",
+    "digest": "sha256:edb15303a2ed671fa077336788e55b6080f8f0da7adebb8f2cbcde4dbb4ecf20",
     "layer_digest": "sha256:3a88a3d4839b7b3ea2065d68eb5e3a7a2748596764fb8b97e90ba8677e9fbc8a",
     "size": 988135,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/filesystem",
       "git_ref": "refs/heads/main",
-      "log_index": 4412708034
+      "log_index": 4466059252
     }
   },
-  "created": "2026-12-15T04:33:36.936558603Z",
+  "created": "2026-12-18T13:54:13.932661071Z",
   "annotations": {
     "org.opencontainers.image.description": "Filesystem latch that denies operations which would mutate the filesystem.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "35e9e09f8e1dc73f0653fa7b91504df6eebe9aca",
+    "org.opencontainers.image.revision": "246e3309ead2d9ca664aa222373f7c507cc09189",
     "org.opencontainers.image.source": "https://github.com/componentized/filesystem.git",
     "org.opencontainers.image.title": "componentized:filesystem-latch-readonly",
-    "org.opencontainers.image.url": "https://github.com/componentized/filesystem/tree/35e9e09f8e1dc73f0653fa7b91504df6eebe9aca/components/latch-readonly",
+    "org.opencontainers.image.url": "https://github.com/componentized/filesystem/tree/246e3309ead2d9ca664aa222373f7c507cc09189/components/latch-readonly",
     "org.opencontainers.image.version": "v0.3.2-dev"
   },
   "imports": [
@@ -131,7 +131,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/filesystem",
     "git_ref": "refs/heads/main",
-    "log_index": 4412707356
+    "log_index": 4466055687
   },
-  "indexed_at": "2026-12-15T04:37:43Z"
+  "indexed_at": "2026-12-18T13:58:13Z"
 }
