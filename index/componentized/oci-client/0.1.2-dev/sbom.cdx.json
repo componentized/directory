@@ -6,7 +6,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "eada798da21755dc88e7944f62dcd95008ab3abe266971477e8a4e64626fbeb1"
+          "content": "50f1847ab52393a81099b3456c821f68b6776fad9c5a57c0520fbdfc2619ed7d"
         }
       ],
       "name": "componentized:oci-internal-client",
@@ -724,7 +724,7 @@
           "name": "Pyfisch"
         }
       ],
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#httpdate@1.0.3",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#httpdate@1.0.4",
       "description": "HTTP date parsing and formatting",
       "externalReferences": [
         {
@@ -735,7 +735,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "df3b46402a9d5adb4c86a0cf463f42e19994e3ee891101b1841f30a545cb49a9"
+          "content": "62d75c6c4b2ce8385bdbe2bd2355b3df6a50f75d42b18d460d05c6e094c025b3"
         }
       ],
       "licenses": [
@@ -744,10 +744,10 @@
         }
       ],
       "name": "httpdate",
-      "purl": "pkg:cargo/httpdate@1.0.3",
+      "purl": "pkg:cargo/httpdate@1.0.4",
       "scope": "required",
       "type": "library",
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     {
       "authors": [
@@ -2969,7 +2969,7 @@
     },
     {
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#httpdate@1.0.3",
+        "registry+https://github.com/rust-lang/crates.io-index#httpdate@1.0.4",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#sha2@0.11.3",
@@ -3092,7 +3092,7 @@
       "ref": "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0"
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#httpdate@1.0.3"
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#httpdate@1.0.4"
     },
     {
       "dependsOn": [
@@ -3533,19 +3533,19 @@
       "description": "OCI image client component.",
       "externalReferences": [
         {
-          "comment": "revision 6eda9389300acf3b6af63122ed6f75342428f385",
+          "comment": "revision c02c05fe593ef0df66edecddd417e1e152a61f5b",
           "type": "vcs",
           "url": "https://github.com/componentized/oci.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/oci/tree/6eda9389300acf3b6af63122ed6f75342428f385/components/client"
+          "url": "https://github.com/componentized/oci/tree/c02c05fe593ef0df66edecddd417e1e152a61f5b/components/client"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2412fe3ef2f2ea9265e2d2eb18fdde0919dc45b16a7a22bd177b35f3743f49f1"
+          "content": "e9391c0c5cc27d6168e63459cecb915e50da0f30f7f82563230c7cdb060b1406"
         }
       ],
       "licenses": [
@@ -3554,11 +3554,11 @@
         }
       ],
       "name": "componentized:oci-client",
-      "purl": "pkg:oci/client@sha256%3A8a32d6d14c4b3de685ee4dfacbb61afa3e7aed8c38d2fc28820a4aecbb199d6c?repository_url=ghcr.io/componentized/oci/client&tag=0.1.2-dev",
+      "purl": "pkg:oci/client@sha256%3A381dd721817626c4c5557c5107a99e5437fc16e5b852a9d1daa383e98b034acd?repository_url=ghcr.io/componentized/oci/client&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-15T13:54:36Z",
+    "timestamp": "2026-12-18T13:40:14Z",
     "tools": {
       "components": [
         {
