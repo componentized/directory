@@ -7,18 +7,23 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-ip-name-lookup-glob",
     "tag": "0.1.2-dev",
-    "digest": "sha256:a7fcea6d701606c0c2e520cf5d050bf4d3b16bb1ff0bb0f32ea1bbb433f7945c",
+    "digest": "sha256:e48ba92227bf6bad69f33f36b4f70b542e1faee41aaf022c9664ba6323e6ff37",
     "layer_digest": "sha256:6712e9e3f5ef747bb0bac6be234522479afac4bb08b737d27328b12d74124ed6",
     "size": 67657,
     "signature": {
-      "status": "unsigned"
+      "status": "verified",
+      "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
+      "issuer": "https://token.actions.githubusercontent.com",
+      "repository": "componentized/sockets",
+      "git_ref": "refs/heads/main",
+      "log_index": 4466402854
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-ip-name-lookup-glob",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:d806086226a23d4cc4e898c1b0546c5766a2ddb726fa8bdd96e1e52cae88abb1",
+    "digest": "sha256:953862ed0502db392a2138b31c1dbeb0d17d0773bb02aa2fd580927d5e263e52",
     "layer_digest": "sha256:a70abca80521951310057a57006508a2609e062d3033733d5f1b3899598eaba7",
     "size": 828890,
     "signature": {
@@ -27,10 +32,10 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4417432734
+      "log_index": 4466404557
     }
   },
-  "created": "2026-12-18T14:02:38.639236461Z",
+  "created": "2026-12-18T14:14:52.432584168Z",
   "annotations": {
     "org.opencontainers.image.description": "Socket latch that uses glob patterns to grant or deny ip-name lookups.",
     "org.opencontainers.image.licenses": "Apache-2.0",
@@ -79,7 +84,12 @@
     "reference-types"
   ],
   "sbom": {
-    "status": "missing"
+    "status": "verified",
+    "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
+    "issuer": "https://token.actions.githubusercontent.com",
+    "repository": "componentized/sockets",
+    "git_ref": "refs/heads/main",
+    "log_index": 4466403668
   },
-  "indexed_at": "2026-12-18T14:09:43Z"
+  "indexed_at": "2026-12-18T14:22:43Z"
 }

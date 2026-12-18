@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-delegate-tcp",
     "tag": "0.1.2-dev",
-    "digest": "sha256:ca202b12fc923e0322bc5d1e1e93e72e81f3acebfa3c84986c753a71f2cae94c",
+    "digest": "sha256:2fe64214ba4dd3f7c993b29879558bc3e3171368bced2bda02859033c1b1520a",
     "layer_digest": "sha256:ec811553678ebb6adfca6a1989604df2588efdbe8bccaad82eb61ce1f0e0924c",
     "size": 37874,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4466061111
+      "log_index": 4466315171
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-delegate-tcp",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:9b63e9a8a43b96c24f33a06aefa624439878b21ef84de5cea4ff9c3b011a2c5e",
+    "digest": "sha256:c4a43bf34352cc93e63e652daaf82bf0e036c37320ce684f653ff630980a8eae",
     "layer_digest": "sha256:9f89301369b0bb0f7366e41ac5f234314687cf106e4962923304f49a47d747da",
     "size": 355238,
     "signature": {
@@ -32,10 +32,10 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4466066900
+      "log_index": 4466320033
     }
   },
-  "created": "2026-12-18T13:54:37.565493009Z",
+  "created": "2026-12-18T14:08:24.135303738Z",
   "annotations": {
     "org.opencontainers.image.description": "Sockets latch that wraps another latch, delegating only tcp socket operations to it. Udp socket and ip-name-lookup operations are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
     "org.opencontainers.image.licenses": "Apache-2.0",
@@ -80,7 +80,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4466062383
+    "log_index": 4466316685
   },
-  "indexed_at": "2026-12-18T14:08:05Z"
+  "indexed_at": "2026-12-18T14:20:55Z"
 }

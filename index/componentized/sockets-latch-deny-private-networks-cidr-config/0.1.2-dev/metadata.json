@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-private-networks-cidr-config",
     "tag": "0.1.2-dev",
-    "digest": "sha256:73c9bb3b2771c600bfe50f0d79a7dd42924ba6710f45b8cbb35e9400d021d6f4",
+    "digest": "sha256:4dac1a5c35b55053506bb204988863d93767ae955c1a31423c709dd458bbdb0d",
     "layer_digest": "sha256:03d27b627e39b8fc04fa1a6c741f2e503d56ae8c805fad476b51a305277712b1",
     "size": 7878,
     "signature": {
@@ -16,10 +16,10 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4466186308
+      "log_index": 4466375828
     }
   },
-  "created": "2026-12-18T13:59:56.512969385Z",
+  "created": "2026-12-18T14:12:47.882270426Z",
   "annotations": {
     "org.opencontainers.image.description": "Static config for `latch-cidr-egress` that denies originating outbound traffic to addresses that are not globally reachable, like private networks, loopback, link local and cloud metadata endpoints.",
     "org.opencontainers.image.licenses": "Apache-2.0",
@@ -84,7 +84,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4466190641
+    "log_index": 4466376777
   },
-  "indexed_at": "2026-12-18T14:09:10Z"
+  "indexed_at": "2026-12-18T14:22:11Z"
 }
