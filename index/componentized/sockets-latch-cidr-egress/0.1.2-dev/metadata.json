@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-cidr-egress",
     "tag": "0.1.2-dev",
-    "digest": "sha256:76d8545a980ff2f35840fd69620047fb9dba2c50ed7cd84a7817286571963030",
+    "digest": "sha256:3b5a8b66da9b0f7ccb7a814f303350a81f3a53c851c2fde6e5461ca3d7f85d79",
     "layer_digest": "sha256:eedd0923687176b4ac308a9dbb6a59b15aadea74382ce129eb0b1ad214ea7a41",
     "size": 122225,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4417308858
+      "log_index": 4466293731
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-cidr-egress",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:a7a76a035919c039b6d536ead2b7c62b203ff30696eb4d0fcdf0e9451e76b6ff",
+    "digest": "sha256:822ea6adcacc9c9f1886fa9e2f3d9878a8f2dea6f3a38fa9df6e1b1db4087bbb",
     "layer_digest": "sha256:05c6bf67dac78245d8a091345d8f20679cebf45cfcc3b72141e3a6c23c29531c",
     "size": 1472065,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4417310613
+      "log_index": 4466299610
     }
   },
-  "created": "2026-12-15T12:06:48.512848622Z",
+  "created": "2026-12-18T14:07:01.533507370Z",
   "annotations": {
     "org.opencontainers.image.description": "Socket latch that uses CIDR ranges to grant or deny originating outbound tcp/udp traffic based on the remote address. Return traffic to peers that reached the guest first is not restricted.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "ea6183b3b6e0b3594a64b59fb8bb939253208538",
+    "org.opencontainers.image.revision": "8dc4f481442dee1890eeed19eb214b8e68a059c4",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-cidr-egress",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/ea6183b3b6e0b3594a64b59fb8bb939253208538/components/latch-cidr-egress",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/8dc4f481442dee1890eeed19eb214b8e68a059c4/components/latch-cidr-egress",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -89,7 +89,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4417309543
+    "log_index": 4466295242
   },
-  "indexed_at": "2026-12-15T12:21:25Z"
+  "indexed_at": "2026-12-18T14:07:46Z"
 }

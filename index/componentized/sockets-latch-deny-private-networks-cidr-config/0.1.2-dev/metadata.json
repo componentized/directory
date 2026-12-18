@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-private-networks-cidr-config",
     "tag": "0.1.2-dev",
-    "digest": "sha256:3526bc7df9c16886eeb30b55800c09ab6b9b6bab4f4da5183173002e6829e558",
+    "digest": "sha256:73c9bb3b2771c600bfe50f0d79a7dd42924ba6710f45b8cbb35e9400d021d6f4",
     "layer_digest": "sha256:03d27b627e39b8fc04fa1a6c741f2e503d56ae8c805fad476b51a305277712b1",
     "size": 7878,
     "signature": {
@@ -16,17 +16,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4417411879
+      "log_index": 4466186308
     }
   },
-  "created": "2026-12-15T12:13:38.747190159Z",
+  "created": "2026-12-18T13:59:56.512969385Z",
   "annotations": {
     "org.opencontainers.image.description": "Static config for `latch-cidr-egress` that denies originating outbound traffic to addresses that are not globally reachable, like private networks, loopback, link local and cloud metadata endpoints.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "ea6183b3b6e0b3594a64b59fb8bb939253208538",
+    "org.opencontainers.image.revision": "8dc4f481442dee1890eeed19eb214b8e68a059c4",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-deny-private-networks-cidr-config",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/ea6183b3b6e0b3594a64b59fb8bb939253208538/components/latch-deny-private-networks-cidr-config",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/8dc4f481442dee1890eeed19eb214b8e68a059c4/components/latch-deny-private-networks-cidr-config",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "exports": [
@@ -84,7 +84,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4417412321
+    "log_index": 4466190641
   },
-  "indexed_at": "2026-12-15T12:22:45Z"
+  "indexed_at": "2026-12-18T14:09:10Z"
 }

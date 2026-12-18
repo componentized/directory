@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-delegate-handler",
     "tag": "0.1.2-dev",
-    "digest": "sha256:f341ba1efc92915dc36e0ab6f0c1cd542877f4324809cee278effdba56f5fb44",
+    "digest": "sha256:f9b9621946e7b5198b72cae6517f3a5a1e8dc7e71622314d4cf8553c65ecbc4f",
     "layer_digest": "sha256:50589c34ed25ab40313571496dd3033efe26bfc2e8e0588d5bb034caf7e42fa7",
     "size": 34139,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4410776022
+      "log_index": 4465999563
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-delegate-handler",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:275f198008e4be636e60d110e18baa91e38022c0856e61278455bbd11426fb05",
+    "digest": "sha256:29a365967f2011e93a03b3f28ad443ee2aa7373bbbea720e3d9e39b9cf684e04",
     "layer_digest": "sha256:0932e85a6d36a53296239baaf700e328b80569f18354f9b20ae564a5a9066a5a",
     "size": 114379,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4410777617
+      "log_index": 4466003139
     }
   },
-  "created": "2026-12-15T01:59:07.724091755Z",
+  "created": "2026-12-18T13:50:49.780533744Z",
   "annotations": {
     "org.opencontainers.image.description": "HTTP latch that wraps another latch, delegating only `wasi:http/handler` requests to it. `wasi:http/client` requests are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "f152574b7746f09e7e1f2e73ba09dbbea882d592",
+    "org.opencontainers.image.revision": "9205ca7c5c1106104e564f535f13473eb3ad9dde",
     "org.opencontainers.image.source": "https://github.com/componentized/http.git",
     "org.opencontainers.image.title": "componentized:http-latch-delegate-handler",
-    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/f152574b7746f09e7e1f2e73ba09dbbea882d592/components/latch-delegate-handler",
+    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/9205ca7c5c1106104e564f535f13473eb3ad9dde/components/latch-delegate-handler",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -80,7 +80,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/http",
     "git_ref": "refs/heads/main",
-    "log_index": 4410776564
+    "log_index": 4466000701
   },
-  "indexed_at": "2026-12-15T02:05:18Z"
+  "indexed_at": "2026-12-18T14:04:21Z"
 }
