@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/valkey-lifecycle",
     "tag": "0.0.6-dev",
-    "digest": "sha256:4f62aa70cf53b721c889442cb1da4c7ab14fbba714c3e1e3640062f1f68985f0",
+    "digest": "sha256:71f14852a079db5b12f6bff9b79f2790d71eeff0b95c4fcdda79fb1a478e64fa",
     "layer_digest": "sha256:0883d07251645b9203b4a4b9afbd15dedaaeb6a84da9b5b3e776252cebcd40fc",
     "size": 2946258,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4426011498
+      "log_index": 4532060718
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/valkey-lifecycle",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:af2349e7a84928b5da5209d3a34bb961b1aca39e3b5f70524125a97be2de76b5",
+    "digest": "sha256:ab170fe24bb90d352b06a60df7d88f4119486929248026f8c5fda14888edd825",
     "layer_digest": "sha256:d640e9d376936e3c5342c450a6332e90e6d707f3afa8a3c5aad001263746bde5",
     "size": 31721912,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4426013322
+      "log_index": 4532066902
     }
   },
-  "created": "2026-12-15T22:03:41.397327342Z",
+  "created": "2026-12-21T21:38:29.005812792Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/service-lifecycle` for `valkey` services on a Valkey server, at the `hostname` and `port` keys in `wasi:config`, `127.0.0.1:6379` by default.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "1b4dbd8a68f95dc63d52a6da2d6f3a2cb6195414",
+    "org.opencontainers.image.revision": "c0175e60722be435b1f712dbfa1532dd8b8e98fb",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-valkey-lifecycle",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/1b4dbd8a68f95dc63d52a6da2d6f3a2cb6195414/components/valkey-lifecycle",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/c0175e60722be435b1f712dbfa1532dd8b8e98fb/components/valkey-lifecycle",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -219,7 +219,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4426011911
+    "log_index": 4532062446
   },
-  "indexed_at": "2026-12-15T22:08:37Z"
+  "indexed_at": "2026-12-21T21:42:49Z"
 }
