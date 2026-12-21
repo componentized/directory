@@ -1791,13 +1791,13 @@
       "description": "Implements `componentized:services/credential-store`, fetching the credentials of service bindings from a `wasi:keyvalue` bucket, named by the `bucket` key in `wasi:config`, `bindings` by default.",
       "externalReferences": [
         {
-          "comment": "revision c0175e60722be435b1f712dbfa1532dd8b8e98fb",
+          "comment": "revision d6d990e602aac00d055453576232b9e2b201d174",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/c0175e60722be435b1f712dbfa1532dd8b8e98fb/components/keyvalue-credential-store"
+          "url": "https://github.com/componentized/services/tree/d6d990e602aac00d055453576232b9e2b201d174/components/keyvalue-credential-store"
         }
       ],
       "hashes": [
@@ -1812,11 +1812,11 @@
         }
       ],
       "name": "componentized:services-keyvalue-credential-store",
-      "purl": "pkg:oci/keyvalue-credential-store@sha256%3A762acb6ce21401b294aac276d48d9f0194c4594fe97f4d695d6a30f98ab17703?repository_url=ghcr.io/componentized/services/keyvalue-credential-store&tag=0.0.6-dev",
+      "purl": "pkg:oci/keyvalue-credential-store@sha256%3A73583fe012254cdf84c82d0c49da6dc3a1dbfc89b787178bbb9a7901a2c8a53b?repository_url=ghcr.io/componentized/services/keyvalue-credential-store&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-21T21:27:45Z",
+    "timestamp": "2026-12-21T22:02:51Z",
     "tools": {
       "components": [
         {
