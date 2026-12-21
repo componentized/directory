@@ -1580,13 +1580,13 @@
       "description": "Implements wasi:logging/logging@0.1.0-draft writing log statements to stderr via wasi:cli/stderr@0.3.0. A composition of [`to-stdout`](../to-stdout/) with its wasi:cli/stdout@0.3.0 import satisfied by wasi:cli/stderr@0.3.0.",
       "externalReferences": [
         {
-          "comment": "revision 2208b179b551faa4ddafe129d9b4ef2721444a11",
+          "comment": "revision 17eed9be5b3bd02152211ae34f427193ddbbd45f",
           "type": "vcs",
           "url": "https://github.com/componentized/logging.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/logging/tree/2208b179b551faa4ddafe129d9b4ef2721444a11/components/to-stderr"
+          "url": "https://github.com/componentized/logging/tree/17eed9be5b3bd02152211ae34f427193ddbbd45f/components/to-stderr"
         }
       ],
       "hashes": [
@@ -1601,11 +1601,11 @@
         }
       ],
       "name": "componentized:logging-to-stderr",
-      "purl": "pkg:oci/to-stderr@sha256%3Abfbb11df09460dcf7199f03f15b734b36e37571765e7e4c71c048957acf915f2?repository_url=ghcr.io/componentized/logging/to-stderr&tag=0.3.3-dev",
+      "purl": "pkg:oci/to-stderr@sha256%3Afb76b4b0b27901388678150b3402f44d02ea31b29a8250e578a1459d7cd2090f?repository_url=ghcr.io/componentized/logging/to-stderr&tag=0.3.3-dev",
       "type": "library",
       "version": "0.3.3-dev"
     },
-    "timestamp": "2026-12-18T13:39:51Z",
+    "timestamp": "2026-12-21T13:23:51Z",
     "tools": {
       "components": [
         {
