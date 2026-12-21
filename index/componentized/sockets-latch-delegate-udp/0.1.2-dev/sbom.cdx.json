@@ -1810,13 +1810,13 @@
       "description": "Sockets latch that wraps another latch, delegating only udp socket operations to it. Tcp socket and ip-name-lookup operations are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
       "externalReferences": [
         {
-          "comment": "revision 8dc4f481442dee1890eeed19eb214b8e68a059c4",
+          "comment": "revision dab7f86befbdb1a7411173126b3ac4b5f10220f0",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/8dc4f481442dee1890eeed19eb214b8e68a059c4/components/latch-delegate-udp"
+          "url": "https://github.com/componentized/sockets/tree/dab7f86befbdb1a7411173126b3ac4b5f10220f0/components/latch-delegate-udp"
         }
       ],
       "hashes": [
@@ -1831,11 +1831,11 @@
         }
       ],
       "name": "componentized:sockets-latch-delegate-udp",
-      "purl": "pkg:oci/latch-delegate-udp@sha256%3A99279347eba8e1a6347c576a9797f0c6e5898e28e4e2324cf98257246540a16d?repository_url=ghcr.io/componentized/sockets/latch-delegate-udp&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-delegate-udp@sha256%3A8f50f53e7d71887d70c39f16189e7b8b38624bb39cea1d87c0f88844e5ff87ef?repository_url=ghcr.io/componentized/sockets/latch-delegate-udp&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-18T13:40:36Z",
+    "timestamp": "2026-12-21T13:26:25Z",
     "tools": {
       "components": [
         {

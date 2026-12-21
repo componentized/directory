@@ -1810,13 +1810,13 @@
       "description": "Sockets latch that implicitly denies connecting to addresses, unless they were granted for wasi:sockets/ip-name-lookup.",
       "externalReferences": [
         {
-          "comment": "revision 8dc4f481442dee1890eeed19eb214b8e68a059c4",
+          "comment": "revision dab7f86befbdb1a7411173126b3ac4b5f10220f0",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/8dc4f481442dee1890eeed19eb214b8e68a059c4/components/latch-deny-connect-unless-lookup-address"
+          "url": "https://github.com/componentized/sockets/tree/dab7f86befbdb1a7411173126b3ac4b5f10220f0/components/latch-deny-connect-unless-lookup-address"
         }
       ],
       "hashes": [
@@ -1831,11 +1831,11 @@
         }
       ],
       "name": "componentized:sockets-latch-deny-connect-unless-lookup-address",
-      "purl": "pkg:oci/latch-deny-connect-unless-lookup-address@sha256%3A87a6910a668bce5f39b4e5899cf47c340b69bc756680e115c3e3a0dd60996e41?repository_url=ghcr.io/componentized/sockets/latch-deny-connect-unless-lookup-address&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-deny-connect-unless-lookup-address@sha256%3A5afb371e9d38e43a052af0e5745aa002d86f24079672a44807ca5d22cf5d4452?repository_url=ghcr.io/componentized/sockets/latch-deny-connect-unless-lookup-address&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-18T13:40:36Z",
+    "timestamp": "2026-12-21T13:26:25Z",
     "tools": {
       "components": [
         {
