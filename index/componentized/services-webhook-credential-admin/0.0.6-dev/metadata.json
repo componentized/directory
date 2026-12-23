@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/webhook-credential-admin",
     "tag": "0.0.6-dev",
-    "digest": "sha256:1e16e3996e1cd7a9fc96c2138224c0ee8f863a076811c02fd5ec7b088bba50f0",
+    "digest": "sha256:b2b0c7fdd258fa22a2194d9bb1e8e30833d3f6098331da702c1df4b7ee08f9af",
     "layer_digest": "sha256:bc5b5f882a4b0f517f1dd89c679e7bd6c0ee6935b0e8c49feb53536825be8316",
     "size": 144836,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4532631490
+      "log_index": 4571577134
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/webhook-credential-admin",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:17e5494dcd2dc275ed79dac15ab0e8034960bd2a1081a510d8b4a67393f87453",
+    "digest": "sha256:e4fdaa2b237ab5314abb9bd07262db54de892d17b4d9a3e73f9c1d7de89c8b08",
     "layer_digest": "sha256:cd827f1509706c965eedf1ef4e292e286900c3513edba33289f3cb79a8daa418",
     "size": 460318,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4532637313
+      "log_index": 4571580976
     }
   },
-  "created": "2026-12-21T22:13:18.328010932Z",
+  "created": "2026-12-23T21:44:41.369686815Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings with a webhook over `wasi:http`, at the `scheme` and `host` keys in `wasi:config`.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "d6d990e602aac00d055453576232b9e2b201d174",
+    "org.opencontainers.image.revision": "e61425cf1c5b331fb95cd03386be6a9176d0aa29",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-webhook-credential-admin",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/d6d990e602aac00d055453576232b9e2b201d174/components/webhook-credential-admin",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/e61425cf1c5b331fb95cd03386be6a9176d0aa29/components/webhook-credential-admin",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -88,7 +88,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4532634419
+    "log_index": 4571578196
   },
-  "indexed_at": "2026-12-21T22:17:35Z"
+  "indexed_at": "2026-12-23T21:48:24Z"
 }
