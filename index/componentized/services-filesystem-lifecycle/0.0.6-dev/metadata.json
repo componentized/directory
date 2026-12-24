@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/filesystem-lifecycle",
     "tag": "0.0.6-dev",
-    "digest": "sha256:ce3534143399d36666e6b8a1fd25a66a2410a3bf197c3b6c0748f4abe4e5a6e8",
-    "layer_digest": "sha256:c36e040b1fd01ef08eef1ed47f99fce239f1b9b99481731ecdeb2fe146b25652",
-    "size": 204548,
+    "digest": "sha256:ad1f2d28de59f22f21dfacb20568e55e926f42d29d0aab38464a56f6c90fa12b",
+    "layer_digest": "sha256:68afe85d6312f41a1a786fc7b06a46513179809d79d2b5259191ca16f024ba9f",
+    "size": 204737,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4571495857
+      "log_index": 4579971048
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/filesystem-lifecycle",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:8ca8f8507d7c91cf90fdd25bd080458e1c7463a2ff338f0e26d876c652b25ec2",
-    "layer_digest": "sha256:ee18b059228a77d1302b6ba0efc03feb6c8add8bee3aa4fce0543671f218b044",
-    "size": 731145,
+    "digest": "sha256:129cb1a8316fa50515e3e1aa6a1458997b0b385019eadeeeeb9b682d280fdcd3",
+    "layer_digest": "sha256:45795b84b04f56fa058bed6989449e65e4cb57533957cc0964dc3dd903e4eccf",
+    "size": 732895,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4571500141
+      "log_index": 4579971603
     }
   },
-  "created": "2026-12-23T21:40:32.964928794Z",
+  "created": "2026-12-24T22:27:36.272737224Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/service-lifecycle` for `filesystem` services, each service instance a directory in `wasi:filesystem`, under the directory of the `path` key in `wasi:config`, `services` by default.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "e61425cf1c5b331fb95cd03386be6a9176d0aa29",
+    "org.opencontainers.image.revision": "44df538d72803ab9a086204da70baee7c2a62c6b",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-filesystem-lifecycle",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/e61425cf1c5b331fb95cd03386be6a9176d0aa29/components/filesystem-lifecycle",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/44df538d72803ab9a086204da70baee7c2a62c6b/components/filesystem-lifecycle",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -94,7 +94,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4571497472
+    "log_index": 4579971208
   },
-  "indexed_at": "2026-12-23T21:47:20Z"
+  "indexed_at": "2026-12-24T22:33:22Z"
 }

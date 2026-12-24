@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/lifecycle-host-http",
     "tag": "0.0.6-dev",
-    "digest": "sha256:68d2c389e50e6afa8a0f1ab742eda4164c86d981251d01e50c14f56f49dcbad2",
-    "layer_digest": "sha256:032f003ead90a7a58f2d3105058e76849636d3ddea2d1552e2912186fd9d6f03",
-    "size": 191867,
+    "digest": "sha256:ccbae742a2a92857eda76ffef9ae1a34e62c65ef5a9f290491144ddcc9a453ae",
+    "layer_digest": "sha256:63b6434fabcc59aaed1ad98f43a40b3815a8bf0ce0dc85ceae6c90f170810123",
+    "size": 192580,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4571531730
+      "log_index": 4579978995
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/lifecycle-host-http",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:01b13db52cd494694ee78497e1bf666320b21d60c9340d99fe261910e629b646",
-    "layer_digest": "sha256:cac583c2c8d27e442995f6bb2815f2936811acefbcd08bacbfc1784ad9966920",
-    "size": 668779,
+    "digest": "sha256:621c5f8b3a142b262f23a10bdac6a9fce9ad0fd0b2f19324f121dc81c023e2f9",
+    "layer_digest": "sha256:0e6965f92b8cb547ea74fb1ffa7cbe8c31c487159a7bc99c7ca7d48c1fe1e170",
+    "size": 670353,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4571536728
+      "log_index": 4579979566
     }
   },
-  "created": "2026-12-23T21:42:26.581875760Z",
+  "created": "2026-12-24T22:30:30.900805054Z",
   "annotations": {
     "org.opencontainers.image.description": "Exposes a `componentized:services/lifecycle` over http, exporting `wasi:http/incoming-handler`.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "e61425cf1c5b331fb95cd03386be6a9176d0aa29",
+    "org.opencontainers.image.revision": "44df538d72803ab9a086204da70baee7c2a62c6b",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-lifecycle-host-http",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/e61425cf1c5b331fb95cd03386be6a9176d0aa29/components/lifecycle-host-http",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/44df538d72803ab9a086204da70baee7c2a62c6b/components/lifecycle-host-http",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -88,7 +88,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4571533346
+    "log_index": 4579979206
   },
-  "indexed_at": "2026-12-23T21:47:50Z"
+  "indexed_at": "2026-12-24T22:33:42Z"
 }
