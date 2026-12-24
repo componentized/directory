@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/valkey/sample-http-incrementor",
     "tag": "0.3.1-dev",
-    "digest": "sha256:0097ee6e9ca0303f94681487db82f2fac7e396e1fce70dc1bef1bc0478527603",
+    "digest": "sha256:aee770b0b65a70385fb812643c26ddfe77b5b9f80d42b6fb06aae6782ebf63af",
     "layer_digest": "sha256:ae5eb42326604590826d9a14c8d63971461af8deaed1ac8f1f83ce321688f1f2",
     "size": 121319,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4528086366
+      "log_index": 4573780954
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/valkey/sample-http-incrementor",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:590264f439f0d8afb366ec140432bb325ae101a193e66b5034560d4ff5508a0b",
+    "digest": "sha256:c8fe1c67f3802a989d9bc97ed9fbabba81f2f01df90c095ec12a80c8ca4cdb1e",
     "layer_digest": "sha256:beb00c930b3843df0f90f2ba55afe94d2b45bec69ff7596850b158eff730889c",
     "size": 1325583,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4528087426
+      "log_index": 4573784953
     }
   },
-  "created": "2026-12-21T13:41:52.032809175Z",
+  "created": "2026-12-24T03:24:41.907649209Z",
   "annotations": {
     "org.opencontainers.image.description": "Sample component that exposes `wasi:http` incrementing a counter based on the http path.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "cd39a242041bcc584f9ce7943ec460441d3b0114",
+    "org.opencontainers.image.revision": "24589e9d61508e39f0a956959c9aac95f245374c",
     "org.opencontainers.image.source": "https://github.com/componentized/valkey.git",
     "org.opencontainers.image.title": "componentized:valkey-sample-http-incrementor",
-    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/cd39a242041bcc584f9ce7943ec460441d3b0114/components/sample-http-incrementor",
+    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/24589e9d61508e39f0a956959c9aac95f245374c/components/sample-http-incrementor",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -84,7 +84,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/valkey",
     "git_ref": "refs/heads/main",
-    "log_index": 4528086610
+    "log_index": 4573782273
   },
-  "indexed_at": "2026-12-21T13:48:08Z"
+  "indexed_at": "2026-12-24T03:28:00Z"
 }
