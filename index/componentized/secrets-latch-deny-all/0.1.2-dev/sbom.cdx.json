@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+      "purl": "pkg:github/rust-lang/rust@4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
       "type": "library",
-      "version": "1.100.1"
+      "version": "1.101.0"
     },
     {
       "authors": [
@@ -1226,7 +1226,7 @@
     {
       "dependsOn": [
         "path+file://./components/latch-deny-all#0.1.0",
-        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+        "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:secrets-latch-deny-all"
     },
@@ -1381,7 +1381,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1463,7 +1464,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+      "ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1472,19 +1473,19 @@
       "description": "`componentized:secrets` latch that denies every operation with `not-found`, allowing no secrets.",
       "externalReferences": [
         {
-          "comment": "revision b7f3a32048d34604181706c9c287f6f3df2a4052",
+          "comment": "revision 32b9d64fad5f7fdf977c3e9215f44ca992ccc96e",
           "type": "vcs",
           "url": "https://github.com/componentized/secrets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/secrets/tree/b7f3a32048d34604181706c9c287f6f3df2a4052/components/latch-deny-all"
+          "url": "https://github.com/componentized/secrets/tree/32b9d64fad5f7fdf977c3e9215f44ca992ccc96e/components/latch-deny-all"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "35c889f5cc232e91056b5a0ca8c7f431754e1a497218ab774dc7cf2d391d0a39"
+          "content": "2776c97d1e82f2190113b997c31c102ce1c2053fe991afee0abe01a60992065e"
         }
       ],
       "licenses": [
@@ -1493,11 +1494,11 @@
         }
       ],
       "name": "componentized:secrets-latch-deny-all",
-      "purl": "pkg:oci/latch-deny-all@sha256%3A8522b8b056d020f00a0903331dd918bd92ee46ae13ace062015f0d81cbd1e26f?repository_url=ghcr.io/componentized/secrets/latch-deny-all&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-deny-all@sha256%3A2f59df67c21f593be76395b0b4cdaa5cb55a9a5ffad43c268ed0d08b3dc9eeb0?repository_url=ghcr.io/componentized/secrets/latch-deny-all&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-21T15:40:12Z",
+    "timestamp": "2026-12-24T16:21:19Z",
     "tools": {
       "components": [
         {

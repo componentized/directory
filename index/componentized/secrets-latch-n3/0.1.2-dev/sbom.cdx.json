@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+      "purl": "pkg:github/rust-lang/rust@4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
       "type": "library",
-      "version": "1.100.1"
+      "version": "1.101.0"
     },
     {
       "bom-ref": "path+file://./crates/secrets-latch-n#0.1.0",
@@ -1239,7 +1239,7 @@
     {
       "dependsOn": [
         "path+file://./components/latch-n3#0.1.0",
-        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+        "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:secrets-latch-n3"
     },
@@ -1400,7 +1400,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1482,7 +1483,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+      "ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1491,19 +1492,19 @@
       "description": "`componentized:secrets` latch that aggregates 3 latches, any latch can deny an operation.",
       "externalReferences": [
         {
-          "comment": "revision b7f3a32048d34604181706c9c287f6f3df2a4052",
+          "comment": "revision 32b9d64fad5f7fdf977c3e9215f44ca992ccc96e",
           "type": "vcs",
           "url": "https://github.com/componentized/secrets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/secrets/tree/b7f3a32048d34604181706c9c287f6f3df2a4052/components/latch-n3"
+          "url": "https://github.com/componentized/secrets/tree/32b9d64fad5f7fdf977c3e9215f44ca992ccc96e/components/latch-n3"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "84ee11a68cc5cd6429ff7c666142fb752469aadde1646689e63dfa79d1759401"
+          "content": "90c70daa08dc1fbd349eea4429c8b1f4ba0e0c52a9bc1aa34306258a383f7c9d"
         }
       ],
       "licenses": [
@@ -1512,11 +1513,11 @@
         }
       ],
       "name": "componentized:secrets-latch-n3",
-      "purl": "pkg:oci/latch-n3@sha256%3A3a2e992834f8966ed726a3952e1951ede71cc1e14b4ed29d2b2af85c00eeee5d?repository_url=ghcr.io/componentized/secrets/latch-n3&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-n3@sha256%3A58b070a9a7871ec27211c5b03bbd4e6f903f24971795fe24741ef2e867f52285?repository_url=ghcr.io/componentized/secrets/latch-n3&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-21T15:40:12Z",
+    "timestamp": "2026-12-24T16:21:19Z",
     "tools": {
       "components": [
         {

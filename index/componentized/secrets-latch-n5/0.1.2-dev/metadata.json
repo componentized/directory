@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/secrets/latch-n5",
     "tag": "0.1.2-dev",
-    "digest": "sha256:a87508782f90378ebf872a033ae92442e399bcaffd57b5f5a3d1ec895ad95181",
-    "layer_digest": "sha256:287d0b4e339295309b43053c81e237c8397e4181a0adfaf5f590a5b50036dfe8",
-    "size": 36161,
+    "digest": "sha256:f7f193750ec4f87d88be53a14ee98b1a63cc420bce545cb29b44ea8cc010b3b0",
+    "layer_digest": "sha256:c3c9e589426c26c1139298e2264fba740b0712da486dd544b2b79bc2d21992ab",
+    "size": 36179,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/secrets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4528629721
+      "log_index": 4578805722
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/secrets/latch-n5",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:534a259b4d8ae865d04d5ecb3c48d0e418b38b7f9eb420f0c91877c81f6f879f",
-    "layer_digest": "sha256:b4164e745122d85962669ef45da58da753063b2f530f561c0294618eefaa9221",
-    "size": 97735,
+    "digest": "sha256:acc5a8e41521b5f000dd56ea7bed48e1627797499e2feddaf354b6219ca6ed09",
+    "layer_digest": "sha256:7e1a84294d3bea0d9c46886d0422063550ecaf945d8b505de12ffd5889b708f1",
+    "size": 99404,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/secrets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4528631028
+      "log_index": 4578806204
     }
   },
-  "created": "2026-12-21T15:47:03.907030048Z",
+  "created": "2026-12-24T16:28:48.350344276Z",
   "annotations": {
     "org.opencontainers.image.description": "`componentized:secrets` latch that aggregates 5 latches, any latch can deny an operation.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "b7f3a32048d34604181706c9c287f6f3df2a4052",
+    "org.opencontainers.image.revision": "5af9326311aefb8a81a926fe096d4cc3cbf71d4e",
     "org.opencontainers.image.source": "https://github.com/componentized/secrets.git",
     "org.opencontainers.image.title": "componentized:secrets-latch-n5",
-    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/b7f3a32048d34604181706c9c287f6f3df2a4052/components/latch-n5",
+    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/5af9326311aefb8a81a926fe096d4cc3cbf71d4e/components/latch-n5",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -82,7 +82,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/secrets",
     "git_ref": "refs/heads/main",
-    "log_index": 4528630208
+    "log_index": 4578805876
   },
-  "indexed_at": "2026-12-21T15:50:29Z"
+  "indexed_at": "2026-12-24T16:31:26Z"
 }
