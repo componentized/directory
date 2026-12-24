@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-cidr",
     "tag": "0.1.2-dev",
-    "digest": "sha256:561343cea3655468c418798d587ffed6760b73ccedbe8b7ba7acc1ff5a9c52a5",
+    "digest": "sha256:5ce8e5da681701b654259917e56b4b3006318d54a772877786dc8c211fbea5f4",
     "layer_digest": "sha256:c00d7872a98e7948aa04f7316a79b5d7861acd1f209d95e2befbb3663f5f7e39",
     "size": 293035,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4528067759
+      "log_index": 4577702469
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-cidr",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:2760e861e1c93a2e69aa3d445e19501fac7b325194aaf30b0d04c08cc3d11bc7",
+    "digest": "sha256:0d37644809f1e626a1d32bbcd19865545b41c9d0496383410c49aee5fff8ba63",
     "layer_digest": "sha256:c638b8f12822b6513035d7cc4ccdc87bbd9a5e19dfc3071260c03beeb6da5101",
     "size": 3395595,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4528068306
+      "log_index": 4577702826
     }
   },
-  "created": "2026-12-21T13:37:40.652416451Z",
+  "created": "2026-12-24T12:38:00.252139174Z",
   "annotations": {
     "org.opencontainers.image.description": "Socket latch that uses CIDR ranges to grant or deny traffic originating in either direction based on the remote address. Return traffic is not restricted.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "dab7f86befbdb1a7411173126b3ac4b5f10220f0",
+    "org.opencontainers.image.revision": "f4c146176528a3385d837971ede0e47b93509a2e",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-cidr",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/dab7f86befbdb1a7411173126b3ac4b5f10220f0/components/latch-cidr",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/f4c146176528a3385d837971ede0e47b93509a2e/components/latch-cidr",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -168,7 +168,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4528067959
+    "log_index": 4577702580
   },
-  "indexed_at": "2026-12-21T14:01:00Z"
+  "indexed_at": "2026-12-24T12:52:56Z"
 }
