@@ -275,7 +275,7 @@ pub const COMPONENT: &[Feature] = &[
         "🗺️",
         "the map type",
         true,
-        flag("component-model-map", 44),
+        default("component-model-map", 44, 52),
     ),
     component(
         "values",
@@ -407,12 +407,13 @@ pub const CORE: &[Feature] = &[
         Status::Standard("3.0"),
         default("exceptions", 33, 47),
     ),
-    // its flag, `legacy-exceptions`, was in 33 to 36
+    // its flag, `legacy-exceptions`, was in 33 to 36, and is again from 52, for Wasmtime's own
+    // spec tests, which says it may remove it at any time
     core(
         "legacy-exceptions",
         "the legacy exception-handling instructions, which exceptions replaced",
         Status::Proposal,
-        None,
+        flag("legacy-exceptions", 52),
     ),
     // on by default, the released CLI built with it
     core(
@@ -425,7 +426,9 @@ pub const CORE: &[Feature] = &[
         "shared-everything-threads",
         "shared-everything threads",
         Status::Proposal,
-        flag("shared-everything-threads", 33),
+        // its flag, `shared-everything-threads`, was in 33 to 51, and Wasmtime no longer knows
+        // of it from 52
+        None,
     ),
     core(
         "wide-arithmetic",
@@ -538,7 +541,11 @@ mod tests {
             wasmtime_releases(&features(&["async"], &["bulk-memory"])),
             Some((39, Some(46)))
         );
-        // map and implements are never on by default
+        // map is on by default from 52, implements never is
+        assert_eq!(
+            wasmtime_releases(&features(&["async", "map"], &[])),
+            Some((44, Some(52)))
+        );
         assert_eq!(
             wasmtime_releases(&features(&["async", "map", "implements"], &[])),
             Some((46, None))

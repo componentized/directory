@@ -103,7 +103,7 @@ To update the table for a release, e.g. 52:
    - **A renamed option**: set `flag` to the new name, and `earlier` to the old one with 51, the last release that has
      it.
    - **A removed option**, or a feature Wasmtime no longer knows of: set its `wasmtime` to `None`, and say since when
-     in a comment, as `legacy-exceptions` does.
+     in a comment, as `shared-everything-threads` does.
 
 2. Run `cargo test`, then build the site and look at a component's Features section and a compare page.
 
