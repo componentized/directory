@@ -234,7 +234,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "32201734732f2f0b4875140ff4f8e417abe0b3e77ef62587c314b3f4b07fc267"
+          "content": "f853fbb72adcf448bd046fdedd7d4a3594efc9b205eeb8e7e823fab302adcfba"
         }
       ],
       "name": "componentized:valkey-internal-tcp-connector-egress-config",
@@ -245,7 +245,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "58ca09c9308835ed24e856e71f8b317881e7fe5478024a9fb256d08adfd54f54"
+          "content": "7642b6fc9d711afadecf348d09b6e032a24bb320b3568604143f05925139b844"
         }
       ],
       "name": "componentized:valkey-internal-tcp-connector-lookup-config",
@@ -1763,12 +1763,12 @@
       "version": "1.0.23"
     },
     {
-      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+      "purl": "pkg:github/rust-lang/rust@4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
       "type": "library",
-      "version": "1.100.1"
+      "version": "1.101.0"
     }
   ],
   "dependencies": [
@@ -1813,14 +1813,14 @@
     {
       "dependsOn": [
         "path+file://./components/internal-tcp-connector-egress-config#0.1.0",
-        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+        "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:valkey-internal-tcp-connector-egress-config"
     },
     {
       "dependsOn": [
         "path+file://./components/internal-tcp-connector-lookup-config#0.1.0",
-        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+        "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:valkey-internal-tcp-connector-lookup-config"
     },
@@ -2123,7 +2123,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+      "ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -2132,19 +2132,19 @@
       "description": "A `componentized:sockets` latch limiting network access to the Valkey server in the `tcp-connector` secrets, denying every other socket.",
       "externalReferences": [
         {
-          "comment": "revision 24589e9d61508e39f0a956959c9aac95f245374c",
+          "comment": "revision 3bedab1929a0ed17a0387ce0bafba0c46e363f04",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/24589e9d61508e39f0a956959c9aac95f245374c/components/tcp-connector-latch"
+          "url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/tcp-connector-latch"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d1e7303c9c907b6dd0fe58180f504b57554e4c364a53d8807242f3ca906f5a13"
+          "content": "2b1d474a8c99ac79a8cb9f0073e16054a588fc889ac4d90fe20219b139f02bee"
         }
       ],
       "licenses": [
@@ -2153,11 +2153,11 @@
         }
       ],
       "name": "componentized:valkey-tcp-connector-latch",
-      "purl": "pkg:oci/tcp-connector-latch@sha256%3A69d5213a21f7dbf5e03b1d6390912b9a89131997ccef6b7dd298211830b6758d?repository_url=ghcr.io/componentized/valkey/tcp-connector-latch&tag=0.3.1-dev",
+      "purl": "pkg:oci/tcp-connector-latch@sha256%3Ab60c8f6c27380d6ab23423a45433d5f187d686848e0c72eb0a9aeb2343476266?repository_url=ghcr.io/componentized/valkey/tcp-connector-latch&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-24T03:10:36Z",
+    "timestamp": "2026-12-25T12:55:23Z",
     "tools": {
       "components": [
         {
