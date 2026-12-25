@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-wasip3",
+      "bom-ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-wasip3",
       "description": "the Rust standard library for wasm32-wasip3",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+      "purl": "pkg:github/rust-lang/rust@4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
       "type": "library",
-      "version": "1.100.1"
+      "version": "1.101.0"
     },
     {
       "bom-ref": "pkg:github/webassembly/wasi-libc@1b72a152edb3",
@@ -1489,7 +1489,7 @@
     {
       "dependsOn": [
         "path+file://./components/trace-client#0.1.0",
-        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-wasip3",
+        "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-wasip3",
         "pkg:github/webassembly/wasi-libc@1b72a152edb3"
       ],
       "ref": "component:componentized:http-trace-client"
@@ -1779,7 +1779,7 @@
       "dependsOn": [
         "pkg:github/webassembly/wasi-libc@1b72a152edb3"
       ],
-      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-wasip3"
+      "ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-wasip3"
     },
     {
       "dependsOn": [],
@@ -1792,19 +1792,19 @@
       "description": "Virtualizes the wasi:http/types and wasi:http/client interfaces logging all method calls at the TRACE level and 'componentized-trace' component.",
       "externalReferences": [
         {
-          "comment": "revision f826ef7392da28515b3ad3fb5a948088891d2298",
+          "comment": "revision af67af0a6df439641e6114e5351e4e7833bd7697",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/f826ef7392da28515b3ad3fb5a948088891d2298/components/trace-client"
+          "url": "https://github.com/componentized/http/tree/af67af0a6df439641e6114e5351e4e7833bd7697/components/trace-client"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f1a612db23050f09e8bdc1f6d04e9cab45fdc7dc89ade3eea2ef72b5bfb8116a"
+          "content": "1a305513c04589265fcc217062e81cf68399f483da0aae7ebbbfe14488c31584"
         }
       ],
       "licenses": [
@@ -1813,11 +1813,11 @@
         }
       ],
       "name": "componentized:http-trace-client",
-      "purl": "pkg:oci/trace-client@sha256%3A2c44a057f266e828a9903c1f41bbdb96897609435a8d328ac1f90b524ada6ea6?repository_url=ghcr.io/componentized/http/trace-client&tag=0.1.2-dev",
+      "purl": "pkg:oci/trace-client@sha256%3A9a37638f09d0d43d2821b3b27061b52ddabdf0e1e38b0d9da0db9ba26e332601?repository_url=ghcr.io/componentized/http/trace-client&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-24T03:10:00Z",
+    "timestamp": "2026-12-25T01:37:07Z",
     "tools": {
       "components": [
         {

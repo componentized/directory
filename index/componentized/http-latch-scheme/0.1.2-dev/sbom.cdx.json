@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+      "purl": "pkg:github/rust-lang/rust@4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
       "type": "library",
-      "version": "1.100.1"
+      "version": "1.101.0"
     },
     {
       "bom-ref": "path+file://./crates/http-latch#0.1.0",
@@ -1478,7 +1478,7 @@
     {
       "dependsOn": [
         "path+file://./components/latch-scheme#0.1.0",
-        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+        "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:http-latch-scheme"
     },
@@ -1767,7 +1767,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+      "ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1776,19 +1776,19 @@
       "description": "HTTP latch that decides each request by its scheme.",
       "externalReferences": [
         {
-          "comment": "revision f826ef7392da28515b3ad3fb5a948088891d2298",
+          "comment": "revision af67af0a6df439641e6114e5351e4e7833bd7697",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/f826ef7392da28515b3ad3fb5a948088891d2298/components/latch-scheme"
+          "url": "https://github.com/componentized/http/tree/af67af0a6df439641e6114e5351e4e7833bd7697/components/latch-scheme"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "64086c929d2b1259cd16720b81c0cc705d9bede724994b421e09a7c443df3caa"
+          "content": "1e1684c70ed960e013c32bc375c1d4a4a75d349cc8f9b0101d6207e7b4b81d97"
         }
       ],
       "licenses": [
@@ -1797,11 +1797,11 @@
         }
       ],
       "name": "componentized:http-latch-scheme",
-      "purl": "pkg:oci/latch-scheme@sha256%3Af713abe71570c28377c04c54833a08df4d8d77b2cf3323617e23f22ee8f4a125?repository_url=ghcr.io/componentized/http/latch-scheme&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-scheme@sha256%3A87ddadac2c2d10d95b3b9e0810ba8a3509585f0b45cadb839459c08ff444c974?repository_url=ghcr.io/componentized/http/latch-scheme&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-24T03:10:00Z",
+    "timestamp": "2026-12-25T01:37:07Z",
     "tools": {
       "components": [
         {
