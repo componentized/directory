@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+      "purl": "pkg:github/rust-lang/rust@4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
       "type": "library",
-      "version": "1.100.1"
+      "version": "1.101.0"
     },
     {
       "authors": [
@@ -1302,7 +1302,7 @@
     {
       "dependsOn": [
         "path+file://./components/to-stdout#0.1.0",
-        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+        "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:logging-to-stdout"
     },
@@ -1554,7 +1554,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+      "ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1563,19 +1563,19 @@
       "description": "Implements wasi:logging/logging@0.1.0-draft writing log statements to stdout via wasi:cli/stdout@0.2.3. Timestamps for each log statement are generated from wasi:clocks/wall-clock@0.2.3.",
       "externalReferences": [
         {
-          "comment": "revision 28a124920cc6b515b38815e5b7857f0ea58fae72",
+          "comment": "revision cbd0f02b65320e05d1ba5c85d998fe0130c6c3db",
           "type": "vcs",
           "url": "https://github.com/componentized/logging.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/logging/tree/28a124920cc6b515b38815e5b7857f0ea58fae72/components/to-stdout"
+          "url": "https://github.com/componentized/logging/tree/cbd0f02b65320e05d1ba5c85d998fe0130c6c3db/components/to-stdout"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "1ca20a7979c21a09c2bb3131fa8e64ae1d777da7e04f825ec9a4cf17a718442c"
+          "content": "34816e167e061156356aeb9dfd3164388d259f45c0aa31d88362082557117e9e"
         }
       ],
       "licenses": [
@@ -1584,11 +1584,11 @@
         }
       ],
       "name": "componentized:logging-to-stdout",
-      "purl": "pkg:oci/to-stdout@sha256%3A3785bacd0c6a73bbb0a7f60e336e3c1f3f059ac96107798be4a9b3b32636ac13?repository_url=ghcr.io/componentized/logging/to-stdout&tag=0.3.3-dev",
+      "purl": "pkg:oci/to-stdout@sha256%3Aecfd30f13831cb702cd02af112f4b785dbc943c052d030b33bac7d8f2cbb8d79?repository_url=ghcr.io/componentized/logging/to-stdout&tag=0.3.3-dev",
       "type": "library",
       "version": "0.3.3-dev"
     },
-    "timestamp": "2026-12-24T12:29:20Z",
+    "timestamp": "2026-12-25T12:53:53Z",
     "tools": {
       "components": [
         {
