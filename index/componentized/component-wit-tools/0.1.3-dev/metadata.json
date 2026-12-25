@@ -7,37 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/component/wit-tools",
     "tag": "0.1.3-dev",
-    "digest": "sha256:46faf9a88a15c77ac6aed77092f74e2cf0be80fd94f9800c14840abafaaf888e",
-    "layer_digest": "sha256:a1f19a70a33591091155aa0b00feb6fca7ae810e9738213ddbd16e380a42b6f3",
-    "size": 1792277,
-    "signature": {
-      "status": "unsigned"
-    }
-  },
-  "debug": {
-    "registry": "ghcr.io",
-    "repository": "componentized/component/wit-tools",
-    "tag": "0.1.3-dev_debug",
-    "digest": "sha256:052c78236371e5fca85ea203aff8ab8d582ff519deb905c7a48dad760c64309b",
-    "layer_digest": "sha256:fec1fbcca3e1f0c4f16d552beeb399e0127a021e18853e9e9776ac1495ea9c68",
-    "size": 29127515,
+    "digest": "sha256:7cd897c2779365ac56889b3263aad3f3d84efbdcd74f5a81ecf27b004be82b4c",
+    "layer_digest": "sha256:edaeddb2f659d844ed5a7e517e42b96620afb73f1f403ecd21f92e4764cb8d74",
+    "size": 1788115,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/component/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/component",
       "git_ref": "refs/heads/main",
-      "log_index": 4577995771
+      "log_index": 4584379813
     }
   },
-  "created": "2026-12-24T14:15:51.493476518Z",
+  "debug": {
+    "registry": "ghcr.io",
+    "repository": "componentized/component/wit-tools",
+    "tag": "0.1.3-dev_debug",
+    "digest": "sha256:5329d8e1749fc3de1dab99de6fdd0408c71808f90a7fbc722a6f1bfa7d1ca301",
+    "layer_digest": "sha256:ff344348217f74838caf3d8154fa6cea86866553250ce70ef3a76dc55339aa1b",
+    "size": 29207622,
+    "signature": {
+      "status": "verified",
+      "identity": "https://github.com/componentized/component/.github/workflows/ci.yaml@refs/heads/main",
+      "issuer": "https://token.actions.githubusercontent.com",
+      "repository": "componentized/component",
+      "git_ref": "refs/heads/main",
+      "log_index": 4584380183
+    }
+  },
+  "created": "2026-12-25T15:38:47.191851374Z",
   "annotations": {
     "org.opencontainers.image.description": "Extracts the WIT (Wasm Interface Type) from a component.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "a43bd2f77fba3a634f94f0d5c8d75e3cb99b327e",
+    "org.opencontainers.image.revision": "adf83db93fb4a1a1829e1ae530ef77962f9dbbb2",
     "org.opencontainers.image.source": "https://github.com/componentized/component.git",
     "org.opencontainers.image.title": "componentized:component-wit-tools",
-    "org.opencontainers.image.url": "https://github.com/componentized/component/tree/a43bd2f77fba3a634f94f0d5c8d75e3cb99b327e/components/wit-tools",
+    "org.opencontainers.image.url": "https://github.com/componentized/component/tree/adf83db93fb4a1a1829e1ae530ef77962f9dbbb2/components/wit-tools",
     "org.opencontainers.image.version": "v0.1.3-dev"
   },
   "imports": [
@@ -67,7 +72,12 @@
     "reference-types"
   ],
   "sbom": {
-    "status": "missing"
+    "status": "verified",
+    "identity": "https://github.com/componentized/component/.github/workflows/ci.yaml@refs/heads/main",
+    "issuer": "https://token.actions.githubusercontent.com",
+    "repository": "componentized/component",
+    "git_ref": "refs/heads/main",
+    "log_index": 4584379925
   },
-  "indexed_at": "2026-12-24T14:15:59Z"
+  "indexed_at": "2026-12-25T15:41:19Z"
 }
