@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/config/scope",
     "tag": "0.3.1-dev",
-    "digest": "sha256:fbfcc3d224fc4cd54da86dfd93f5a4e3eeb28dcb12538f1a39d791758b12a6d0",
-    "layer_digest": "sha256:fe65df74ab887bef8fb7c723352bc1f549810af61fd43340a22840069018ed51",
-    "size": 41189,
+    "digest": "sha256:e6b6ef5a75128a07238998756d60a3c6da0db911c4ee0d02de5df70ba82e88c3",
+    "layer_digest": "sha256:fcd104019175f78570b0884e0fb70cad8a965bf54f211d3ca6ae0135ad6135b9",
+    "size": 41389,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/config/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/config",
       "git_ref": "refs/heads/main",
-      "log_index": 4418744129
+      "log_index": 4584372348
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/config/scope",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:16be6154d231499f38653d4f5f4aaf9b6459ac62cc7e52cf4ea41b1b7a3d16b5",
-    "layer_digest": "sha256:4fec0fc6e6973e34e5a371909d0677e8182c6a60417a3a785720b5655dc65bb1",
-    "size": 98145,
+    "digest": "sha256:3c67c928697a17ee1ed6b99df9315806718d063a64ac1b91a3d861d616e67deb",
+    "layer_digest": "sha256:6f925a14f185c1ef17e94e35b460d026b3799b14b47d8e9873283a7894c2a29c",
+    "size": 100086,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/config/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/config",
       "git_ref": "refs/heads/main",
-      "log_index": 4418747340
+      "log_index": 4584372618
     }
   },
-  "created": "2026-12-15T14:00:25.228027848Z",
+  "created": "2026-12-25T15:33:29.620663192Z",
   "annotations": {
     "org.opencontainers.image.description": "Selects keys in a wasi:config/store matching a scope prefix based on the content of a 'scope' import which mimics wasi:config/store. The scope value is removed from the resulting keys, and keys not matching the scope prefix are ignored.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "c1836e7ae668e0aac7bd7530f84ab0b3423d3f58",
+    "org.opencontainers.image.revision": "8b459812b4da9b9534206c24e96417d3b3e947ae",
     "org.opencontainers.image.source": "https://github.com/componentized/config.git",
     "org.opencontainers.image.title": "componentized:config-scope",
-    "org.opencontainers.image.url": "https://github.com/componentized/config/tree/c1836e7ae668e0aac7bd7530f84ab0b3423d3f58/components/scope",
+    "org.opencontainers.image.url": "https://github.com/componentized/config/tree/8b459812b4da9b9534206c24e96417d3b3e947ae/components/scope",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -78,7 +78,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/config",
     "git_ref": "refs/heads/main",
-    "log_index": 4418744927
+    "log_index": 4584372428
   },
-  "indexed_at": "2026-12-15T14:05:24Z"
+  "indexed_at": "2026-12-25T15:35:36Z"
 }
