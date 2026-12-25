@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/trace",
     "tag": "0.1.2-dev",
-    "digest": "sha256:674a2ca762bccd4e2fe75fb17b85277d78c3f684783db2fb226382500ace8301",
-    "layer_digest": "sha256:b6ef5c539b69081c765a63ffd754ea166c022c2d03197df63a80902d13057854",
-    "size": 283294,
+    "digest": "sha256:29ea7c88d13fcbafd9fdb515a16b57dd938ea241ba7050cab170be334bc7fb18",
+    "layer_digest": "sha256:2c9eb0c10ba080ae2da099c9dfe2cfdbec1a46d25daad2ecb2cb79124ed70111",
+    "size": 283835,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4578024512
+      "log_index": 4584015762
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/trace",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:0914dc539a328b3b4faa90f24e14c3c3078d85428d89c60a8bc8909cb7b0a6ed",
-    "layer_digest": "sha256:c711b3b37e9c4ba451ba235227961dad6bd0ab56d184c99d1a764ecbb83157a2",
-    "size": 2749078,
+    "digest": "sha256:767ce8fd3d30ec2ac07f5ea2a0331cc369a74d44c76456d3d26ce77af2f3b961",
+    "layer_digest": "sha256:2a2d6f237483b49cc2e11681f34a80062d983327fa130f74375a4f271af89b3d",
+    "size": 2744446,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4578024883
+      "log_index": 4584016061
     }
   },
-  "created": "2026-12-24T14:27:13.721115311Z",
+  "created": "2026-12-25T13:16:25.448944352Z",
   "annotations": {
     "org.opencontainers.image.description": "Trace wasi:sockets calls using a logger.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "22eb9cc5af0723b3ccd3c11322e90dd0c94ba5de",
+    "org.opencontainers.image.revision": "1e227fc57a8753af403a4ac7ad6169dcf0eabe18",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-trace",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/22eb9cc5af0723b3ccd3c11322e90dd0c94ba5de/components/trace",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/1e227fc57a8753af403a4ac7ad6169dcf0eabe18/components/trace",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -71,13 +71,13 @@
   ],
   "parts": [
     {
-      "digest": "sha256:623552abe42e05775e5b8c9c27bdabf5c46d402fe8bfc24da9961ce3924dad3d",
-      "size": 70417,
+      "digest": "sha256:db21d263709c114e7ac2b73bab752e2d76f5442eeaf21061e818ef1359046141",
+      "size": 70687,
       "code": true
     },
     {
-      "digest": "sha256:ba7a75c231bfdc5482f2f9cf343d04267193dacd9df99d0892ac742d621ef224",
-      "size": 209159,
+      "digest": "sha256:38e66b42eef2dc173fe2cdb767988e87585a3a42377358d10e68c3c97dc14b06",
+      "size": 209430,
       "code": true
     }
   ],
@@ -146,7 +146,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4578024637
+    "log_index": 4584015865
   },
-  "indexed_at": "2026-12-24T14:33:22Z"
+  "indexed_at": "2026-12-25T13:22:09Z"
 }

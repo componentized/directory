@@ -15,12 +15,12 @@
       "version": "0.1.0"
     },
     {
-      "bom-ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown",
+      "bom-ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown",
       "description": "the Rust standard library for wasm32-unknown-unknown",
       "name": "rust-std",
-      "purl": "pkg:github/rust-lang/rust@20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+      "purl": "pkg:github/rust-lang/rust@4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
       "type": "library",
-      "version": "1.100.1"
+      "version": "1.101.0"
     },
     {
       "bom-ref": "path+file://./crates/sockets-latch#0.1.0",
@@ -1507,7 +1507,7 @@
     {
       "dependsOn": [
         "path+file://./components/latch-dry-run#0.1.0",
-        "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+        "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
       ],
       "ref": "component:componentized:sockets-latch-dry-run"
     },
@@ -1801,7 +1801,7 @@
     },
     {
       "dependsOn": [],
-      "ref": "rust-std:20ddd01716a87c0fcf06ae4752d85a4abc15bcdf:wasm32-unknown-unknown"
+      "ref": "rust-std:4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25:wasm32-unknown-unknown"
     }
   ],
   "metadata": {
@@ -1810,19 +1810,19 @@
       "description": "Sockets latch that wraps another latch, logging the operations it would deny without denying them.",
       "externalReferences": [
         {
-          "comment": "revision 22eb9cc5af0723b3ccd3c11322e90dd0c94ba5de",
+          "comment": "revision 1e227fc57a8753af403a4ac7ad6169dcf0eabe18",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/22eb9cc5af0723b3ccd3c11322e90dd0c94ba5de/components/latch-dry-run"
+          "url": "https://github.com/componentized/sockets/tree/1e227fc57a8753af403a4ac7ad6169dcf0eabe18/components/latch-dry-run"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "7397f3a25f41764dc90420a3e12d7c654c7bfa9951be04f0490576c5a55e92ee"
+          "content": "9f6809ea59457c7b2cde009f59227e3192fda8910a43ba7937840ced8b00e0a7"
         }
       ],
       "licenses": [
@@ -1831,11 +1831,11 @@
         }
       ],
       "name": "componentized:sockets-latch-dry-run",
-      "purl": "pkg:oci/latch-dry-run@sha256%3A7c389c5057a651f519f674a6726f48adf7f4185e7beb98e067c721829c0cb6ea?repository_url=ghcr.io/componentized/sockets/latch-dry-run&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-dry-run@sha256%3Aa0bcdee23fc2a30a4311ee32753764e01fa85778072a5564a1639a7bc2203370?repository_url=ghcr.io/componentized/sockets/latch-dry-run&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-24T14:07:00Z",
+    "timestamp": "2026-12-25T12:54:54Z",
     "tools": {
       "components": [
         {

@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-connect-unless-lookup-address",
     "tag": "0.1.2-dev",
-    "digest": "sha256:e0c4e41d3146a15275faf3b0121dbb752a0ac687fbe24d30416221fc75f93abc",
-    "layer_digest": "sha256:64de9e99ae46aa384c8d6c99a69bca49cce4b3744e46a40e8b4cd2f6e135e56a",
-    "size": 41776,
+    "digest": "sha256:10cd89d26f0dfa5cd6bd72faadd715d49059d24db9fa430244e050b998e5e092",
+    "layer_digest": "sha256:7db1fccce064281a3bc330ce84f02531c402b721b743bb3679ca007f7a782913",
+    "size": 41802,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4578010787
+      "log_index": 4584007162
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-connect-unless-lookup-address",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:8c182ea34a3005445e2d0fea2c53851207b18fe85281030c9a6e9c74e9145707",
-    "layer_digest": "sha256:7c755f9384030e71cac2ae6c4a38847052dbf22a81a09c6cad448ca6e768924c",
-    "size": 496845,
+    "digest": "sha256:71e35a59c8044a612d9139b711dc6aa8df10f4052537d6b7e711023e45ab7531",
+    "layer_digest": "sha256:e90b71fd016c728ee54363a529dacfb37181b1d9411a338c2ee3f234fce1e2cb",
+    "size": 504831,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/sockets/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4578011261
+      "log_index": 4584007385
     }
   },
-  "created": "2026-12-24T14:20:11.097265490Z",
+  "created": "2026-12-25T13:09:57.181809460Z",
   "annotations": {
     "org.opencontainers.image.description": "Sockets latch that implicitly denies connecting to addresses, unless they were granted for wasi:sockets/ip-name-lookup.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "22eb9cc5af0723b3ccd3c11322e90dd0c94ba5de",
+    "org.opencontainers.image.revision": "1e227fc57a8753af403a4ac7ad6169dcf0eabe18",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-deny-connect-unless-lookup-address",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/22eb9cc5af0723b3ccd3c11322e90dd0c94ba5de/components/latch-deny-connect-unless-lookup-address",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/1e227fc57a8753af403a4ac7ad6169dcf0eabe18/components/latch-deny-connect-unless-lookup-address",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -79,7 +79,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4578010999
+    "log_index": 4584007219
   },
-  "indexed_at": "2026-12-24T14:31:23Z"
+  "indexed_at": "2026-12-25T13:20:17Z"
 }
