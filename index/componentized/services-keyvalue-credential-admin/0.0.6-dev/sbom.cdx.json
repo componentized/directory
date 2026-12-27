@@ -1699,7 +1699,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1791,13 +1792,13 @@
       "description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings in a `wasi:keyvalue` bucket, named by the `bucket` key in `wasi:config`, `bindings` by default.",
       "externalReferences": [
         {
-          "comment": "revision 44df538d72803ab9a086204da70baee7c2a62c6b",
+          "comment": "revision d10a6150b7662d55b844eabf7b5f4db6fcfab575",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/44df538d72803ab9a086204da70baee7c2a62c6b/components/keyvalue-credential-admin"
+          "url": "https://github.com/componentized/services/tree/d10a6150b7662d55b844eabf7b5f4db6fcfab575/components/keyvalue-credential-admin"
         }
       ],
       "hashes": [
@@ -1812,11 +1813,11 @@
         }
       ],
       "name": "componentized:services-keyvalue-credential-admin",
-      "purl": "pkg:oci/keyvalue-credential-admin@sha256%3Ad053ec6a2f25a534c2fcebfa42bc2585507ab289331cc304145c8fbe86cd12e5?repository_url=ghcr.io/componentized/services/keyvalue-credential-admin&tag=0.0.6-dev",
+      "purl": "pkg:oci/keyvalue-credential-admin@sha256%3Aa08edc521211a8d15dbefbfb64e5cdcc7db42817e257258041daa6af4b16e3aa?repository_url=ghcr.io/componentized/services/keyvalue-credential-admin&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-24T22:20:26Z",
+    "timestamp": "2026-12-27T17:37:51Z",
     "tools": {
       "components": [
         {

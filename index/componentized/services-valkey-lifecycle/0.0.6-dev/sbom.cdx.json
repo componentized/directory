@@ -3125,7 +3125,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -3295,13 +3296,13 @@
       "description": "Implements `componentized:services/service-lifecycle` for `valkey` services on a Valkey server, at the `hostname` and `port` keys in `wasi:config`, `127.0.0.1:6379` by default.",
       "externalReferences": [
         {
-          "comment": "revision 44df538d72803ab9a086204da70baee7c2a62c6b",
+          "comment": "revision d10a6150b7662d55b844eabf7b5f4db6fcfab575",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/44df538d72803ab9a086204da70baee7c2a62c6b/components/valkey-lifecycle"
+          "url": "https://github.com/componentized/services/tree/d10a6150b7662d55b844eabf7b5f4db6fcfab575/components/valkey-lifecycle"
         }
       ],
       "hashes": [
@@ -3316,11 +3317,11 @@
         }
       ],
       "name": "componentized:services-valkey-lifecycle",
-      "purl": "pkg:oci/valkey-lifecycle@sha256%3A1b574674bd6b7ff50ef19c1e4c4980fc6f7f90a217a41d0482a5a6d362f058c7?repository_url=ghcr.io/componentized/services/valkey-lifecycle&tag=0.0.6-dev",
+      "purl": "pkg:oci/valkey-lifecycle@sha256%3Aa1b9f6064d7635df67ffc4c08f8616fdef2923cbe606e8800e4eac139a47033d?repository_url=ghcr.io/componentized/services/valkey-lifecycle&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-24T22:20:26Z",
+    "timestamp": "2026-12-27T17:37:51Z",
     "tools": {
       "components": [
         {

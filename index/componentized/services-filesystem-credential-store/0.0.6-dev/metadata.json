@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/filesystem-credential-store",
     "tag": "0.0.6-dev",
-    "digest": "sha256:d1f6355bd61fe88b62f7f9da27ad715d7a712248b5ecffb14c4b80800b2f637e",
+    "digest": "sha256:4ebad679491633684df743987ec295865f1d0902c421ce0a9a19857d54866591",
     "layer_digest": "sha256:5c2ec89417f932f244d6af9f3045944259b863ae010276425fe8ddc32722b747",
     "size": 204141,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4579970191
+      "log_index": 4600488129
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/filesystem-credential-store",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:0426a7c3db155f6a594bc31f09ae708ab24431666fa8117d77a679ea7ae80b00",
+    "digest": "sha256:96fa1fb85e68f889b1c7d56fdde4e6dc275ded38a27d7dceab399a45e9275525",
     "layer_digest": "sha256:0a6a9ba848d5e06901b01e51a294495c3d98cdb3755b65916f31308ee3876322",
     "size": 566305,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4579970633
+      "log_index": 4600493571
     }
   },
-  "created": "2026-12-24T22:27:08.488129605Z",
+  "created": "2026-12-27T17:43:06.135231520Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/credential-store`, fetching the credentials of service bindings from files in `wasi:filesystem`, under the directory of the `path` key in `wasi:config`, `services` by default.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "9507fdb79d316a45941c82cf4c6615da2bca9d40",
+    "org.opencontainers.image.revision": "d10a6150b7662d55b844eabf7b5f4db6fcfab575",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-filesystem-credential-store",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/9507fdb79d316a45941c82cf4c6615da2bca9d40/components/filesystem-credential-store",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/d10a6150b7662d55b844eabf7b5f4db6fcfab575/components/filesystem-credential-store",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -88,7 +88,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4579970389
+    "log_index": 4600490064
   },
-  "indexed_at": "2026-12-24T22:33:17Z"
+  "indexed_at": "2026-12-27T17:50:27Z"
 }

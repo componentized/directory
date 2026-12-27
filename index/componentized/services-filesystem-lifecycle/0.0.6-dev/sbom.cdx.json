@@ -1789,7 +1789,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1881,13 +1882,13 @@
       "description": "Implements `componentized:services/service-lifecycle` for `filesystem` services, each service instance a directory in `wasi:filesystem`, under the directory of the `path` key in `wasi:config`, `services` by default.",
       "externalReferences": [
         {
-          "comment": "revision 44df538d72803ab9a086204da70baee7c2a62c6b",
+          "comment": "revision d10a6150b7662d55b844eabf7b5f4db6fcfab575",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/44df538d72803ab9a086204da70baee7c2a62c6b/components/filesystem-lifecycle"
+          "url": "https://github.com/componentized/services/tree/d10a6150b7662d55b844eabf7b5f4db6fcfab575/components/filesystem-lifecycle"
         }
       ],
       "hashes": [
@@ -1902,11 +1903,11 @@
         }
       ],
       "name": "componentized:services-filesystem-lifecycle",
-      "purl": "pkg:oci/filesystem-lifecycle@sha256%3Aad1f2d28de59f22f21dfacb20568e55e926f42d29d0aab38464a56f6c90fa12b?repository_url=ghcr.io/componentized/services/filesystem-lifecycle&tag=0.0.6-dev",
+      "purl": "pkg:oci/filesystem-lifecycle@sha256%3A1b8e9c1863c87710caaafad8b31a1b5abd3f2ce619aa91e199c05fd56012f822?repository_url=ghcr.io/componentized/services/filesystem-lifecycle&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-24T22:20:26Z",
+    "timestamp": "2026-12-27T17:37:51Z",
     "tools": {
       "components": [
         {
