@@ -1472,7 +1472,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1563,13 +1564,13 @@
       "description": "Implements wasi:logging/logging@0.1.0-draft writing log statements to stdout via wasi:cli/stdout@0.2.3. Timestamps for each log statement are generated from wasi:clocks/wall-clock@0.2.3.",
       "externalReferences": [
         {
-          "comment": "revision cbd0f02b65320e05d1ba5c85d998fe0130c6c3db",
+          "comment": "revision 287504ed7b576569f67d75a6920eb991d09d27b6",
           "type": "vcs",
           "url": "https://github.com/componentized/logging.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/logging/tree/cbd0f02b65320e05d1ba5c85d998fe0130c6c3db/components/to-stdout"
+          "url": "https://github.com/componentized/logging/tree/287504ed7b576569f67d75a6920eb991d09d27b6/components/to-stdout"
         }
       ],
       "hashes": [
@@ -1584,11 +1585,11 @@
         }
       ],
       "name": "componentized:logging-to-stdout",
-      "purl": "pkg:oci/to-stdout@sha256%3Aecfd30f13831cb702cd02af112f4b785dbc943c052d030b33bac7d8f2cbb8d79?repository_url=ghcr.io/componentized/logging/to-stdout&tag=0.3.3-dev",
+      "purl": "pkg:oci/to-stdout@sha256%3A20e94da57eb15af4866214a361cbdad68730fd51d3b29b62fa5fa8d976b1684e?repository_url=ghcr.io/componentized/logging/to-stdout&tag=0.3.3-dev",
       "type": "library",
       "version": "0.3.3-dev"
     },
-    "timestamp": "2026-12-25T12:53:53Z",
+    "timestamp": "2026-12-28T23:45:02Z",
     "tools": {
       "components": [
         {
