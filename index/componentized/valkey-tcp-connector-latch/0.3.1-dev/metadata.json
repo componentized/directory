@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/valkey/tcp-connector-latch",
     "tag": "0.3.1-dev",
-    "digest": "sha256:b60c8f6c27380d6ab23423a45433d5f187d686848e0c72eb0a9aeb2343476266",
+    "digest": "sha256:ca13c25573b5a579b4247f864adb15922b064a073f199cee8606ae9663f68fcd",
     "layer_digest": "sha256:2b1d474a8c99ac79a8cb9f0073e16054a588fc889ac4d90fe20219b139f02bee",
     "size": 423566,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4584008219
+      "log_index": 4610659719
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/valkey/tcp-connector-latch",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:53e43d50cf434e1c4f9b1459c62fd00843c45f1962b1e1610f75695a3d3320c1",
+    "digest": "sha256:22f5cad534fb63cc8703182f510993b091a3b957b4c628c0527ca670d814a580",
     "layer_digest": "sha256:1ae334b3df6f43dbc552f8bbb44b3b2c88006e28337d1f2485ab55d944d47ca5",
     "size": 4619973,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4584008574
+      "log_index": 4610662447
     }
   },
-  "created": "2026-12-25T13:10:52.981779726Z",
+  "created": "2026-12-28T06:38:26.650199501Z",
   "annotations": {
     "org.opencontainers.image.description": "A `componentized:sockets` latch limiting network access to the Valkey server in the `tcp-connector` secrets, denying every other socket.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "3bedab1929a0ed17a0387ce0bafba0c46e363f04",
+    "org.opencontainers.image.revision": "268dc17325bbbf9aecf54715298608d4c69c42b2",
     "org.opencontainers.image.source": "https://github.com/componentized/valkey.git",
     "org.opencontainers.image.title": "componentized:valkey-tcp-connector-latch",
-    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/tcp-connector-latch",
+    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/tcp-connector-latch",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -289,7 +289,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/valkey",
     "git_ref": "refs/heads/main",
-    "log_index": 4584008335
+    "log_index": 4610660708
   },
-  "indexed_at": "2026-12-25T13:13:23Z"
+  "indexed_at": "2026-12-28T06:40:27Z"
 }

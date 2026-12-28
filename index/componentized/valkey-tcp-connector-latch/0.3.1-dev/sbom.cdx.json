@@ -2040,7 +2040,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -2132,13 +2133,13 @@
       "description": "A `componentized:sockets` latch limiting network access to the Valkey server in the `tcp-connector` secrets, denying every other socket.",
       "externalReferences": [
         {
-          "comment": "revision 3bedab1929a0ed17a0387ce0bafba0c46e363f04",
+          "comment": "revision 268dc17325bbbf9aecf54715298608d4c69c42b2",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/tcp-connector-latch"
+          "url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/tcp-connector-latch"
         }
       ],
       "hashes": [
@@ -2153,11 +2154,11 @@
         }
       ],
       "name": "componentized:valkey-tcp-connector-latch",
-      "purl": "pkg:oci/tcp-connector-latch@sha256%3Ab60c8f6c27380d6ab23423a45433d5f187d686848e0c72eb0a9aeb2343476266?repository_url=ghcr.io/componentized/valkey/tcp-connector-latch&tag=0.3.1-dev",
+      "purl": "pkg:oci/tcp-connector-latch@sha256%3Aca13c25573b5a579b4247f864adb15922b064a073f199cee8606ae9663f68fcd?repository_url=ghcr.io/componentized/valkey/tcp-connector-latch&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-25T12:55:23Z",
+    "timestamp": "2026-12-28T06:24:11Z",
     "tools": {
       "components": [
         {

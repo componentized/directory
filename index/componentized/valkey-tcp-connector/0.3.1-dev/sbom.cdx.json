@@ -1719,7 +1719,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1811,13 +1812,13 @@
       "description": "A connector for connections over TCP, to the server configured with `componentized:secrets@0.1.1`, every key is a secret, a secret that is not found is unset.",
       "externalReferences": [
         {
-          "comment": "revision 3bedab1929a0ed17a0387ce0bafba0c46e363f04",
+          "comment": "revision 268dc17325bbbf9aecf54715298608d4c69c42b2",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/tcp-connector"
+          "url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/tcp-connector"
         }
       ],
       "hashes": [
@@ -1832,11 +1833,11 @@
         }
       ],
       "name": "componentized:valkey-tcp-connector",
-      "purl": "pkg:oci/tcp-connector@sha256%3A8f7c6cba92e480cc0fa7895c39444830ac4b4377d6e34ed7d36036434dca7d6e?repository_url=ghcr.io/componentized/valkey/tcp-connector&tag=0.3.1-dev",
+      "purl": "pkg:oci/tcp-connector@sha256%3A2fed19a0321bb1f312ea64c756dcc99abe8a611befeb3f6f65631043b884d91b?repository_url=ghcr.io/componentized/valkey/tcp-connector&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-25T12:55:23Z",
+    "timestamp": "2026-12-28T06:24:11Z",
     "tools": {
       "components": [
         {

@@ -2799,7 +2799,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -2968,13 +2969,13 @@
       "description": "Client for interacting with a Valkey server, as `componentized:valkey` and `wasmcloud:keyvalue`.",
       "externalReferences": [
         {
-          "comment": "revision 3bedab1929a0ed17a0387ce0bafba0c46e363f04",
+          "comment": "revision 268dc17325bbbf9aecf54715298608d4c69c42b2",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/client"
+          "url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/client"
         }
       ],
       "hashes": [
@@ -2989,11 +2990,11 @@
         }
       ],
       "name": "componentized:valkey-client",
-      "purl": "pkg:oci/client@sha256%3Afa5e07551e1e6d3aa58d366288bd663a9e9eab2fcc0cbdd69addc06962668586?repository_url=ghcr.io/componentized/valkey/client&tag=0.3.1-dev",
+      "purl": "pkg:oci/client@sha256%3A9ace0df2443480866831772b4617ce478889b954349eb1f328a5d76f19735c06?repository_url=ghcr.io/componentized/valkey/client&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-25T12:55:23Z",
+    "timestamp": "2026-12-28T06:24:11Z",
     "tools": {
       "components": [
         {

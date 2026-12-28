@@ -1721,7 +1721,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1813,13 +1814,13 @@
       "description": "A connection component built without pub/sub, for a smaller component when subscriptions are not needed.",
       "externalReferences": [
         {
-          "comment": "revision 3bedab1929a0ed17a0387ce0bafba0c46e363f04",
+          "comment": "revision 268dc17325bbbf9aecf54715298608d4c69c42b2",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/connection-minimal"
+          "url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/connection-minimal"
         }
       ],
       "hashes": [
@@ -1834,11 +1835,11 @@
         }
       ],
       "name": "componentized:valkey-connection-minimal",
-      "purl": "pkg:oci/connection-minimal@sha256%3A9f24bcc81d3e67eb7f3a35bbe99477c412d101ed3540e6bbae6cb94855af1405?repository_url=ghcr.io/componentized/valkey/connection-minimal&tag=0.3.1-dev",
+      "purl": "pkg:oci/connection-minimal@sha256%3A8634a12624618b1b4610742bdb7b911cbdc4c8944a06834dedd16cedf67825c2?repository_url=ghcr.io/componentized/valkey/connection-minimal&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-25T12:55:23Z",
+    "timestamp": "2026-12-28T06:24:11Z",
     "tools": {
       "components": [
         {

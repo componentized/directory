@@ -1698,7 +1698,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1790,13 +1791,13 @@
       "description": "Sample component that exposes `wasi:http` incrementing a counter based on the http path.",
       "externalReferences": [
         {
-          "comment": "revision 3bedab1929a0ed17a0387ce0bafba0c46e363f04",
+          "comment": "revision 268dc17325bbbf9aecf54715298608d4c69c42b2",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/sample-http-incrementor"
+          "url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/sample-http-incrementor"
         }
       ],
       "hashes": [
@@ -1811,11 +1812,11 @@
         }
       ],
       "name": "componentized:valkey-sample-http-incrementor",
-      "purl": "pkg:oci/sample-http-incrementor@sha256%3A3a958d9cef47bff1db8594e97b494f593f407e229242bc6e5c086424d01d70a4?repository_url=ghcr.io/componentized/valkey/sample-http-incrementor&tag=0.3.1-dev",
+      "purl": "pkg:oci/sample-http-incrementor@sha256%3Ac4a07c996280669f7a06685be6ca7f7ff0918c04d10c14653ef08e2d156b9640?repository_url=ghcr.io/componentized/valkey/sample-http-incrementor&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-25T12:55:23Z",
+    "timestamp": "2026-12-28T06:24:11Z",
     "tools": {
       "components": [
         {

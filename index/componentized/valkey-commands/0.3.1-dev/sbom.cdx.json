@@ -1719,7 +1719,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1811,13 +1812,13 @@
       "description": "Every implemented command interface, in one component.",
       "externalReferences": [
         {
-          "comment": "revision 3bedab1929a0ed17a0387ce0bafba0c46e363f04",
+          "comment": "revision 268dc17325bbbf9aecf54715298608d4c69c42b2",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/commands"
+          "url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/commands"
         }
       ],
       "hashes": [
@@ -1832,11 +1833,11 @@
         }
       ],
       "name": "componentized:valkey-commands",
-      "purl": "pkg:oci/commands@sha256%3Adf0633323309d360694232827c6296e6c61419563fb899a58a58167df6af7e97?repository_url=ghcr.io/componentized/valkey/commands&tag=0.3.1-dev",
+      "purl": "pkg:oci/commands@sha256%3Af3c816126a24204c452a07a09324a7ded7771c7c51917e31b0148459f1945348?repository_url=ghcr.io/componentized/valkey/commands&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-25T12:55:23Z",
+    "timestamp": "2026-12-28T06:24:11Z",
     "tools": {
       "components": [
         {

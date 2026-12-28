@@ -3069,7 +3069,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -3238,13 +3239,13 @@
       "description": "A command line client for Valkey, sending its arguments as a command and printing the reply.",
       "externalReferences": [
         {
-          "comment": "revision 3bedab1929a0ed17a0387ce0bafba0c46e363f04",
+          "comment": "revision 268dc17325bbbf9aecf54715298608d4c69c42b2",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/3bedab1929a0ed17a0387ce0bafba0c46e363f04/components/cli"
+          "url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/cli"
         }
       ],
       "hashes": [
@@ -3259,11 +3260,11 @@
         }
       ],
       "name": "componentized:valkey-cli",
-      "purl": "pkg:oci/cli@sha256%3A2397f5612a8096ddda6de09f3583f95351048d96ce6da61ef8dbfe25a8fae22a?repository_url=ghcr.io/componentized/valkey/cli&tag=0.3.1-dev",
+      "purl": "pkg:oci/cli@sha256%3A7e18bb81a18cadc3b69260a4cf23e5a59d2497b234a71575fe891011cf08b167?repository_url=ghcr.io/componentized/valkey/cli&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-25T12:55:23Z",
+    "timestamp": "2026-12-28T06:24:11Z",
     "tools": {
       "components": [
         {
