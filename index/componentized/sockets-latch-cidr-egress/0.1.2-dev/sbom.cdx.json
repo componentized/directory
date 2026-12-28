@@ -1870,13 +1870,13 @@
       "description": "Socket latch that uses CIDR ranges to grant or deny originating outbound tcp/udp traffic based on the remote address. Return traffic to peers that reached the guest first is not restricted.",
       "externalReferences": [
         {
-          "comment": "revision 1e227fc57a8753af403a4ac7ad6169dcf0eabe18",
+          "comment": "revision 6e79da599b241b1292791338bcf0a6637a5d7223",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/1e227fc57a8753af403a4ac7ad6169dcf0eabe18/components/latch-cidr-egress"
+          "url": "https://github.com/componentized/sockets/tree/6e79da599b241b1292791338bcf0a6637a5d7223/components/latch-cidr-egress"
         }
       ],
       "hashes": [
@@ -1891,11 +1891,11 @@
         }
       ],
       "name": "componentized:sockets-latch-cidr-egress",
-      "purl": "pkg:oci/latch-cidr-egress@sha256%3A88698a2ea5518b1b159be920bbaa9001db64e06f585a8dc64762eb8f09e7b7dc?repository_url=ghcr.io/componentized/sockets/latch-cidr-egress&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-cidr-egress@sha256%3Abcb6fb20d76c05c97484a531d897d6467fd4cd6d777626275be415a29b08cd28?repository_url=ghcr.io/componentized/sockets/latch-cidr-egress&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-25T12:54:54Z",
+    "timestamp": "2026-12-28T12:38:21Z",
     "tools": {
       "components": [
         {
