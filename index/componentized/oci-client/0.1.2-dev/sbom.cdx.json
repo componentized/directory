@@ -3382,7 +3382,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -3533,13 +3534,13 @@
       "description": "OCI image client component.",
       "externalReferences": [
         {
-          "comment": "revision 107cbbebbd4200f16e5d4fb014ce0676b04d9524",
+          "comment": "revision 3065c674f84ee4394dbc0d4918e51067330e6ebb",
           "type": "vcs",
           "url": "https://github.com/componentized/oci.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/oci/tree/107cbbebbd4200f16e5d4fb014ce0676b04d9524/components/client"
+          "url": "https://github.com/componentized/oci/tree/3065c674f84ee4394dbc0d4918e51067330e6ebb/components/client"
         }
       ],
       "hashes": [
@@ -3554,11 +3555,11 @@
         }
       ],
       "name": "componentized:oci-client",
-      "purl": "pkg:oci/client@sha256%3A3b2023b111103874106ec1d0279ae7e55dd81d7b0a6cec95feeb19364e4d7cab?repository_url=ghcr.io/componentized/oci/client&tag=0.1.2-dev",
+      "purl": "pkg:oci/client@sha256%3Ae0a9145e0192ccfea3677fe410d084d7faf83023a4f4b76f6fb051cea9a2a792?repository_url=ghcr.io/componentized/oci/client&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-28T12:21:07Z",
+    "timestamp": "2026-12-28T23:44:44Z",
     "tools": {
       "components": [
         {
