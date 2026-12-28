@@ -1667,7 +1667,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1759,13 +1760,13 @@
       "description": "Filesystem latch that aggregates two other filesystem latches.",
       "externalReferences": [
         {
-          "comment": "revision d52ca83a13c3b6baea778e92f977838600b2f424",
+          "comment": "revision 0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/d52ca83a13c3b6baea778e92f977838600b2f424/components/latch-n2"
+          "url": "https://github.com/componentized/filesystem/tree/0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21/components/latch-n2"
         }
       ],
       "hashes": [
@@ -1780,11 +1781,11 @@
         }
       ],
       "name": "componentized:filesystem-latch-n2",
-      "purl": "pkg:oci/latch-n2@sha256%3A422b78d54ac8cdf14819901b5f60a1ae26aa23f29eae9018524d05f7bc5e47e1?repository_url=ghcr.io/componentized/filesystem/latch-n2&tag=0.3.2-dev",
+      "purl": "pkg:oci/latch-n2@sha256%3Ac0c0526c6032f70d2e1889752c67137bc0f279d9121e856525e2f0e126a70bdb?repository_url=ghcr.io/componentized/filesystem/latch-n2&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-25T12:55:03Z",
+    "timestamp": "2026-12-28T06:22:31Z",
     "tools": {
       "components": [
         {

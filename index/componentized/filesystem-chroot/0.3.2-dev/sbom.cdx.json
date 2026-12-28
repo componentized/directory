@@ -1668,7 +1668,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1760,13 +1761,13 @@
       "description": "Virtualizes the `wasi:filesystem` interfaces limiting all access to a specific directory defined by the 'path' key in a `wasi:config/store`, mimicking the GNU chroot command.",
       "externalReferences": [
         {
-          "comment": "revision d52ca83a13c3b6baea778e92f977838600b2f424",
+          "comment": "revision 0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/d52ca83a13c3b6baea778e92f977838600b2f424/components/chroot"
+          "url": "https://github.com/componentized/filesystem/tree/0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21/components/chroot"
         }
       ],
       "hashes": [
@@ -1781,11 +1782,11 @@
         }
       ],
       "name": "componentized:filesystem-chroot",
-      "purl": "pkg:oci/chroot@sha256%3Ae4f9fe8b40ea347285ae231a0f5fe1795f13f1112581f2753275b526c8bbca86?repository_url=ghcr.io/componentized/filesystem/chroot&tag=0.3.2-dev",
+      "purl": "pkg:oci/chroot@sha256%3Ac57b9be0de3d06b530524e84c8cac15195fcd0f840a5107d19ece4e6ceacfd91?repository_url=ghcr.io/componentized/filesystem/chroot&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-25T12:55:03Z",
+    "timestamp": "2026-12-28T06:22:31Z",
     "tools": {
       "components": [
         {

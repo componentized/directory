@@ -1648,7 +1648,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1740,13 +1741,13 @@
       "description": "Filesystem latch that implicitly denies all operations.",
       "externalReferences": [
         {
-          "comment": "revision d52ca83a13c3b6baea778e92f977838600b2f424",
+          "comment": "revision 0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/d52ca83a13c3b6baea778e92f977838600b2f424/components/latch-deny-all"
+          "url": "https://github.com/componentized/filesystem/tree/0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21/components/latch-deny-all"
         }
       ],
       "hashes": [
@@ -1761,11 +1762,11 @@
         }
       ],
       "name": "componentized:filesystem-latch-deny-all",
-      "purl": "pkg:oci/latch-deny-all@sha256%3Ac18831c1994242376e38727727ff60898e891d8db1de66216295875f630ab9bf?repository_url=ghcr.io/componentized/filesystem/latch-deny-all&tag=0.3.2-dev",
+      "purl": "pkg:oci/latch-deny-all@sha256%3A6f99f2d9bb6fe99912aeca0e8da54f814dace96b47bdc206f9611a43b8179096?repository_url=ghcr.io/componentized/filesystem/latch-deny-all&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-25T12:55:03Z",
+    "timestamp": "2026-12-28T06:22:31Z",
     "tools": {
       "components": [
         {

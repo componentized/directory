@@ -1757,7 +1757,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1849,13 +1850,13 @@
       "description": "Filesystem latch that denies operations which would mutate the filesystem.",
       "externalReferences": [
         {
-          "comment": "revision d52ca83a13c3b6baea778e92f977838600b2f424",
+          "comment": "revision 0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/d52ca83a13c3b6baea778e92f977838600b2f424/components/latch-readonly"
+          "url": "https://github.com/componentized/filesystem/tree/0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21/components/latch-readonly"
         }
       ],
       "hashes": [
@@ -1870,11 +1871,11 @@
         }
       ],
       "name": "componentized:filesystem-latch-readonly",
-      "purl": "pkg:oci/latch-readonly@sha256%3A412f48a0b6dba3b398e683aa113155183f1f9d11d33aa52a77417482e78b6d17?repository_url=ghcr.io/componentized/filesystem/latch-readonly&tag=0.3.2-dev",
+      "purl": "pkg:oci/latch-readonly@sha256%3Aafea073f7e89e2cc1288f19942cd07dd17bef45e4cdb7574b8414e3d1b9d1593?repository_url=ghcr.io/componentized/filesystem/latch-readonly&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-25T12:55:03Z",
+    "timestamp": "2026-12-28T06:22:31Z",
     "tools": {
       "components": [
         {
