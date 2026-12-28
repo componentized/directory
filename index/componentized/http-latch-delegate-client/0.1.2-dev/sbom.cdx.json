@@ -1684,7 +1684,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1776,13 +1777,13 @@
       "description": "HTTP latch that wraps another latch, delegating only `wasi:http/client` requests to it. `wasi:http/handler` requests are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
       "externalReferences": [
         {
-          "comment": "revision af67af0a6df439641e6114e5351e4e7833bd7697",
+          "comment": "revision 3288b4dc4f2746e2c3806a40c7cefc8353eee6d9",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/af67af0a6df439641e6114e5351e4e7833bd7697/components/latch-delegate-client"
+          "url": "https://github.com/componentized/http/tree/3288b4dc4f2746e2c3806a40c7cefc8353eee6d9/components/latch-delegate-client"
         }
       ],
       "hashes": [
@@ -1797,11 +1798,11 @@
         }
       ],
       "name": "componentized:http-latch-delegate-client",
-      "purl": "pkg:oci/latch-delegate-client@sha256%3A8ef04e0f58eae46d56ba896edca2b999ba75ade22293a1740549a46131915da2?repository_url=ghcr.io/componentized/http/latch-delegate-client&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-delegate-client@sha256%3Ab35f7236084e4520877520a88e3a6b3f917c536ff0cdb9765ce4ee924a89b255?repository_url=ghcr.io/componentized/http/latch-delegate-client&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-25T01:37:07Z",
+    "timestamp": "2026-12-28T06:24:22Z",
     "tools": {
       "components": [
         {

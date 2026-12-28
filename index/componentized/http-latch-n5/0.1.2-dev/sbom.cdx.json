@@ -1667,7 +1667,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1759,13 +1760,13 @@
       "description": "HTTP latch that aggregates 5 latches, any latch can deny a request.",
       "externalReferences": [
         {
-          "comment": "revision af67af0a6df439641e6114e5351e4e7833bd7697",
+          "comment": "revision 3288b4dc4f2746e2c3806a40c7cefc8353eee6d9",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/af67af0a6df439641e6114e5351e4e7833bd7697/components/latch-n5"
+          "url": "https://github.com/componentized/http/tree/3288b4dc4f2746e2c3806a40c7cefc8353eee6d9/components/latch-n5"
         }
       ],
       "hashes": [
@@ -1780,11 +1781,11 @@
         }
       ],
       "name": "componentized:http-latch-n5",
-      "purl": "pkg:oci/latch-n5@sha256%3A2993b4482b4e82c9d9505a86fa7fbd509a8a1047f13ee87ca6d87f180668bfb2?repository_url=ghcr.io/componentized/http/latch-n5&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-n5@sha256%3A434b4243a433d616a61b5b79ed8ee907ffad0d354884026fda6e7fe0c0bbb9fb?repository_url=ghcr.io/componentized/http/latch-n5&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-25T01:37:07Z",
+    "timestamp": "2026-12-28T06:24:22Z",
     "tools": {
       "components": [
         {

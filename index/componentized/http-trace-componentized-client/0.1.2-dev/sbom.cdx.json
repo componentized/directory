@@ -1648,7 +1648,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1740,13 +1741,13 @@
       "description": "Virtualizes the componentized:http/client interface logging all method calls at the TRACE level and 'componentized-trace' component.",
       "externalReferences": [
         {
-          "comment": "revision af67af0a6df439641e6114e5351e4e7833bd7697",
+          "comment": "revision 3288b4dc4f2746e2c3806a40c7cefc8353eee6d9",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/af67af0a6df439641e6114e5351e4e7833bd7697/components/trace-componentized-client"
+          "url": "https://github.com/componentized/http/tree/3288b4dc4f2746e2c3806a40c7cefc8353eee6d9/components/trace-componentized-client"
         }
       ],
       "hashes": [
@@ -1761,11 +1762,11 @@
         }
       ],
       "name": "componentized:http-trace-componentized-client",
-      "purl": "pkg:oci/trace-componentized-client@sha256%3A583568e5406b6fbefe1ba2e03ea37b35ea0c49e8ce940d3a7e094ebebdf50900?repository_url=ghcr.io/componentized/http/trace-componentized-client&tag=0.1.2-dev",
+      "purl": "pkg:oci/trace-componentized-client@sha256%3A35c23616254f32cd6e721fad103b244918ad1117c81e69f6415ccf139e675019?repository_url=ghcr.io/componentized/http/trace-componentized-client&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-25T01:37:07Z",
+    "timestamp": "2026-12-28T06:24:22Z",
     "tools": {
       "components": [
         {

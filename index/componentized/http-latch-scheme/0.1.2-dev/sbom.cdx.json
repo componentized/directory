@@ -1684,7 +1684,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.1",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.2",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.229"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1776,13 +1777,13 @@
       "description": "HTTP latch that decides each request by its scheme.",
       "externalReferences": [
         {
-          "comment": "revision af67af0a6df439641e6114e5351e4e7833bd7697",
+          "comment": "revision 3288b4dc4f2746e2c3806a40c7cefc8353eee6d9",
           "type": "vcs",
           "url": "https://github.com/componentized/http.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/http/tree/af67af0a6df439641e6114e5351e4e7833bd7697/components/latch-scheme"
+          "url": "https://github.com/componentized/http/tree/3288b4dc4f2746e2c3806a40c7cefc8353eee6d9/components/latch-scheme"
         }
       ],
       "hashes": [
@@ -1797,11 +1798,11 @@
         }
       ],
       "name": "componentized:http-latch-scheme",
-      "purl": "pkg:oci/latch-scheme@sha256%3A87ddadac2c2d10d95b3b9e0810ba8a3509585f0b45cadb839459c08ff444c974?repository_url=ghcr.io/componentized/http/latch-scheme&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-scheme@sha256%3A746214e08a457956432c671a41834a1ee595236a654613678c4dfe7cb5858875?repository_url=ghcr.io/componentized/http/latch-scheme&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-25T01:37:07Z",
+    "timestamp": "2026-12-28T06:24:22Z",
     "tools": {
       "components": [
         {
