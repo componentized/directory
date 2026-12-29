@@ -1778,7 +1778,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1870,13 +1871,13 @@
       "description": "Socket latch that uses CIDR ranges to grant or deny inbound tcp/udp traffic originating from remote peers based on the remote address. Return traffic from peers the guest reached first is not restricted. This is the complement of `latch-cidr-egress`.",
       "externalReferences": [
         {
-          "comment": "revision 6e79da599b241b1292791338bcf0a6637a5d7223",
+          "comment": "revision 2ac691d9b46a68c93e29515ae02922296258e43a",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/6e79da599b241b1292791338bcf0a6637a5d7223/components/latch-cidr-ingress"
+          "url": "https://github.com/componentized/sockets/tree/2ac691d9b46a68c93e29515ae02922296258e43a/components/latch-cidr-ingress"
         }
       ],
       "hashes": [
@@ -1891,11 +1892,11 @@
         }
       ],
       "name": "componentized:sockets-latch-cidr-ingress",
-      "purl": "pkg:oci/latch-cidr-ingress@sha256%3Afe32423d92200604c8a2e5b770112c3dda08a895a9e46467164e2ce3b36f557b?repository_url=ghcr.io/componentized/sockets/latch-cidr-ingress&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-cidr-ingress@sha256%3A6f0017017abb85a6ce555ff73940bc62aa602d0ad59641dde29cacd8dc1cb085?repository_url=ghcr.io/componentized/sockets/latch-cidr-ingress&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-28T12:38:21Z",
+    "timestamp": "2026-12-28T23:44:02Z",
     "tools": {
       "components": [
         {

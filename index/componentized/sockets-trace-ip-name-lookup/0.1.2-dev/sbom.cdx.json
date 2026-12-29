@@ -1698,7 +1698,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1790,13 +1791,13 @@
       "description": "Trace wasi:sockets/ip-name-lookup calls using a logger.",
       "externalReferences": [
         {
-          "comment": "revision 6e79da599b241b1292791338bcf0a6637a5d7223",
+          "comment": "revision 2ac691d9b46a68c93e29515ae02922296258e43a",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/6e79da599b241b1292791338bcf0a6637a5d7223/components/trace-ip-name-lookup"
+          "url": "https://github.com/componentized/sockets/tree/2ac691d9b46a68c93e29515ae02922296258e43a/components/trace-ip-name-lookup"
         }
       ],
       "hashes": [
@@ -1811,11 +1812,11 @@
         }
       ],
       "name": "componentized:sockets-trace-ip-name-lookup",
-      "purl": "pkg:oci/trace-ip-name-lookup@sha256%3A0970e221178d4281469218b04bb65f556608de8ab23040b1cb431e4607c0782e?repository_url=ghcr.io/componentized/sockets/trace-ip-name-lookup&tag=0.1.2-dev",
+      "purl": "pkg:oci/trace-ip-name-lookup@sha256%3A6f607d4dff09e1e748004dfa1a6e389797b738dfb2f3646be702c41fca909fd4?repository_url=ghcr.io/componentized/sockets/trace-ip-name-lookup&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-28T12:38:21Z",
+    "timestamp": "2026-12-28T23:44:02Z",
     "tools": {
       "components": [
         {

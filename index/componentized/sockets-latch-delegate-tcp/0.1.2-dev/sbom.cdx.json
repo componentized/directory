@@ -1718,7 +1718,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1810,13 +1811,13 @@
       "description": "Sockets latch that wraps another latch, delegating only tcp socket operations to it. Udp socket and ip-name-lookup operations are deferred without consulting the wrapped latch, it neither authorizes nor observes them.",
       "externalReferences": [
         {
-          "comment": "revision 6e79da599b241b1292791338bcf0a6637a5d7223",
+          "comment": "revision 2ac691d9b46a68c93e29515ae02922296258e43a",
           "type": "vcs",
           "url": "https://github.com/componentized/sockets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/sockets/tree/6e79da599b241b1292791338bcf0a6637a5d7223/components/latch-delegate-tcp"
+          "url": "https://github.com/componentized/sockets/tree/2ac691d9b46a68c93e29515ae02922296258e43a/components/latch-delegate-tcp"
         }
       ],
       "hashes": [
@@ -1831,11 +1832,11 @@
         }
       ],
       "name": "componentized:sockets-latch-delegate-tcp",
-      "purl": "pkg:oci/latch-delegate-tcp@sha256%3A72f483255e0025da5437d136b2f0a5bf87d63e74c32b5cf6dbe1f1d8d218328f?repository_url=ghcr.io/componentized/sockets/latch-delegate-tcp&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-delegate-tcp@sha256%3A2d698cfeba9981c51c25d9ef702b53e3d2f0ef8bc0f28f147a4eed804e6c24d8?repository_url=ghcr.io/componentized/sockets/latch-delegate-tcp&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-28T12:38:21Z",
+    "timestamp": "2026-12-28T23:44:02Z",
     "tools": {
       "components": [
         {
