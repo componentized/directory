@@ -1792,19 +1792,19 @@
       "description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings as files in `wasi:filesystem`, under the directory of the `path` key in `wasi:config`, `services` by default.",
       "externalReferences": [
         {
-          "comment": "revision 5100a79869370e530e869df17640d0ffe0b77814",
+          "comment": "revision 23c766b0fa9fbd94459fd6dd401f488e98fafa08",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/5100a79869370e530e869df17640d0ffe0b77814/components/filesystem-credential-admin"
+          "url": "https://github.com/componentized/services/tree/23c766b0fa9fbd94459fd6dd401f488e98fafa08/components/filesystem-credential-admin"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "11a1f2756c62fdc573b96b0b715a51d4e8766042c9b323d9472648bdaa5f0491"
+          "content": "0796364dbdc728091ce406987e00f7082c01373704e5bed8ffdcc456f37237cb"
         }
       ],
       "licenses": [
@@ -1813,11 +1813,11 @@
         }
       ],
       "name": "componentized:services-filesystem-credential-admin",
-      "purl": "pkg:oci/filesystem-credential-admin@sha256%3A61f3d292eeb3048cd64b2beebe6cb8a176dfa330303068ee020474f44cec66ed?repository_url=ghcr.io/componentized/services/filesystem-credential-admin&tag=0.0.6-dev",
+      "purl": "pkg:oci/filesystem-credential-admin@sha256%3A70fd8c6c1472d6a8e5ac9b1d29301553d0123ec5bbc363d0ea36b448e8d2a055?repository_url=ghcr.io/componentized/services/filesystem-credential-admin&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-28T23:08:47Z",
+    "timestamp": "2026-12-29T14:37:42Z",
     "tools": {
       "components": [
         {
