@@ -1882,19 +1882,19 @@
       "description": "Implements `componentized:services/service-lifecycle` for `filesystem` services, each service instance a directory in `wasi:filesystem`, under the directory of the `path` key in `wasi:config`, `services` by default.",
       "externalReferences": [
         {
-          "comment": "revision 23c766b0fa9fbd94459fd6dd401f488e98fafa08",
+          "comment": "revision 218c9ada71c8f70d75ed3e22e5e509b831bf9273",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/23c766b0fa9fbd94459fd6dd401f488e98fafa08/components/filesystem-lifecycle"
+          "url": "https://github.com/componentized/services/tree/218c9ada71c8f70d75ed3e22e5e509b831bf9273/components/filesystem-lifecycle"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "be115e3bd45adc0d66c47df73198bb144e30739c5c3f1ca58aea792373a8fa4a"
+          "content": "e5640596b981e9c37d797931d4e27cf4c9333d3137fbd2e0562a4e36c3ec0279"
         }
       ],
       "licenses": [
@@ -1903,11 +1903,11 @@
         }
       ],
       "name": "componentized:services-filesystem-lifecycle",
-      "purl": "pkg:oci/filesystem-lifecycle@sha256%3Ab34c785295f138ff668cb76ab5fff0720df21ab3eda5098d260b8766faa60bcb?repository_url=ghcr.io/componentized/services/filesystem-lifecycle&tag=0.0.6-dev",
+      "purl": "pkg:oci/filesystem-lifecycle@sha256%3A53ff4ecd4b61d061bb2406be27229517e1ee4a5b97bbbcd0829bdc9285293880?repository_url=ghcr.io/componentized/services/filesystem-lifecycle&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-29T14:37:42Z",
+    "timestamp": "2026-12-29T17:31:43Z",
     "tools": {
       "components": [
         {

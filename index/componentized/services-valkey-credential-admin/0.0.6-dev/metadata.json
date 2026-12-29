@@ -7,42 +7,42 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/valkey-credential-admin",
     "tag": "0.0.6-dev",
-    "digest": "sha256:c8e7fa852daf47f3684f76676f19cf9fa2afd4526ff894e48521aa1bec42ad7d",
-    "layer_digest": "sha256:e63a6dd20bacea6a3de2eba3a6aa828425e93e9bf4449ef0fccf94e66d8c7dce",
-    "size": 2842219,
+    "digest": "sha256:4ab93d639c96f6a4bddee63d361bebc258e522064965019eb0e47a5d8b59a9ae",
+    "layer_digest": "sha256:790aa0c432f92b2a7fd6c8acf2a1e04581c19943c54a09cdc1db55c2defdfd94",
+    "size": 2842024,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4629559624
+      "log_index": 4632466101
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/valkey-credential-admin",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:1ec4545d455466946cef4b947171c680b8cbbee3951dd115afc0a7783c9d0926",
-    "layer_digest": "sha256:4f9070891a8875c7420a87c2de2f886992906d3484b191378971a5ae38ce882e",
-    "size": 31250712,
+    "digest": "sha256:618566f4d8ab4de9bf408e11beafb4c0262a1530b052272fdfd982b4053419a1",
+    "layer_digest": "sha256:100f4352a60d2478bd811600116174b8778b41bd600de215a5e073fa71ea5c25",
+    "size": 31249577,
     "signature": {
       "status": "verified",
       "identity": "https://github.com/componentized/services/.github/workflows/ci.yaml@refs/heads/main",
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4629565984
+      "log_index": 4632471292
     }
   },
-  "created": "2026-12-29T14:45:45.946441151Z",
+  "created": "2026-12-29T17:40:18.323755127Z",
   "annotations": {
     "org.opencontainers.image.description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings in a Valkey server.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "23c766b0fa9fbd94459fd6dd401f488e98fafa08",
+    "org.opencontainers.image.revision": "218c9ada71c8f70d75ed3e22e5e509b831bf9273",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-valkey-credential-admin",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/23c766b0fa9fbd94459fd6dd401f488e98fafa08/components/valkey-credential-admin",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/218c9ada71c8f70d75ed3e22e5e509b831bf9273/components/valkey-credential-admin",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -97,8 +97,8 @@
       "code": true
     },
     {
-      "digest": "sha256:18a5b12445ff131b163c42cb9f9a958408d4318915f58d1697addb3433d7afc2",
-      "size": 98817,
+      "digest": "sha256:3a8d342a8093c945360020cb089e724c1a5d487aeafcc7248e239fe4d7d7ed8e",
+      "size": 98632,
       "code": true
     }
   ],
@@ -188,7 +188,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4629561237
+    "log_index": 4632467307
   },
-  "indexed_at": "2026-12-29T14:50:21Z"
+  "indexed_at": "2026-12-29T17:45:32Z"
 }

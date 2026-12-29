@@ -122,7 +122,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f26f410f23e20fb133a3bbbb72aeb8e6016e3f5ab1652f6e9956ecaf61242f99"
+          "content": "165404ac124a25c9cb2c3a46cdb5b01810e80f19d1d6b74e6362dc5256293781"
         }
       ],
       "name": "componentized:services-keyvalue-credential-store",
@@ -3205,19 +3205,19 @@
       "description": "Implements `componentized:services/credential-store`, fetching the credentials of service bindings from a Valkey server.",
       "externalReferences": [
         {
-          "comment": "revision 23c766b0fa9fbd94459fd6dd401f488e98fafa08",
+          "comment": "revision 218c9ada71c8f70d75ed3e22e5e509b831bf9273",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/23c766b0fa9fbd94459fd6dd401f488e98fafa08/components/valkey-credential-store"
+          "url": "https://github.com/componentized/services/tree/218c9ada71c8f70d75ed3e22e5e509b831bf9273/components/valkey-credential-store"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "5b24d52d30f44888e7d5b3e6db8f2c5d6e30d90f6088a69badedfa505dc2cda6"
+          "content": "5423f7627f9a3ea4e2d42301194c010d6d1ecb591f67c3cf08d246bb6874f18a"
         }
       ],
       "licenses": [
@@ -3226,11 +3226,11 @@
         }
       ],
       "name": "componentized:services-valkey-credential-store",
-      "purl": "pkg:oci/valkey-credential-store@sha256%3Aa5d24013740b91c4cd75b330083ab1ee581fe49c0815efe1b8c90c71208a9199?repository_url=ghcr.io/componentized/services/valkey-credential-store&tag=0.0.6-dev",
+      "purl": "pkg:oci/valkey-credential-store@sha256%3A4e21c4c542b2df54b8235fb1343958a96f9ed3062296ba76cd4311d794baa422?repository_url=ghcr.io/componentized/services/valkey-credential-store&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-29T14:37:42Z",
+    "timestamp": "2026-12-29T17:31:43Z",
     "tools": {
       "components": [
         {

@@ -7,15 +7,9 @@ interface types {
 
   type service-binding-id = service-id;
 
-  record credential {
-    key: string,
-    value: string,
-  }
+  type credentials = map<string, string>;
 
-  record request {
-    key: string,
-    value: string,
-  }
+  type requests = map<string, string>;
 
   type scope = string;
 
@@ -28,10 +22,10 @@ interface types {
 /// platform typically implements this interface keeping the implementation details of credential
 /// storage hidden from the service lifecycle and users.
 interface credential-store {
-  use types.{service-id, credential, error};
+  use types.{service-id, credentials, error};
 
   /// Fetch credentials from the store for a specific instance or binding.
-  fetch: async func(id: service-id) -> result<list<credential>, error>;
+  fetch: async func(id: service-id) -> result<credentials, error>;
 }
 
 /// Credential Admins manage the credentials for an instance or binding. The platform typically
@@ -42,12 +36,12 @@ interface credential-store {
 /// binding is recommended. Once the previous credentials are no longer in use, the old binding can
 /// be unbound.
 interface credential-admin {
-  use types.{service-id, credential, error};
+  use types.{service-id, credentials, error};
 
   /// Publish new or refreshed credentials to the store for use by the service instance/binding.
   /// When rotating credentials, the previously valid credentials should be revoked after calling
   /// publish with the new credentials.
-  publish: async func(id: service-id, credentials: list<credential>) -> result<_, error>;
+  publish: async func(id: service-id, credentials: credentials) -> result<_, error>;
 
   /// Destroy credentials previously published for a service instance or binding. Valid
   /// credentials should be revoked before calling destroy.
@@ -57,7 +51,7 @@ interface credential-admin {
 /// Service lifecycle manage a specific type of service on demand. Allowed tiers and requested
 /// attributes are defined by the specific implementation.
 interface lifecycle {
-  use types.{service-instance-id, service-binding-id, request, scope, tier, error};
+  use types.{service-instance-id, service-binding-id, requests, scope, tier, error};
 
   /// Provision a new service instance based on the service type, tier and requested attributes.
   /// A lifecycle may be able to provision one or more types of services. If the service type
@@ -65,12 +59,12 @@ interface lifecycle {
   /// if the tier or attributes are invalid, or if the service could not be provisioned for any
   /// reason. A service-instance-id is returned on success which can be used to update the
   ///  service instance, create bindings, or destroy the service instance.
-  provision: async func(instance-id: service-instance-id, %type: string, tier: option<tier>, requests: option<list<request>>) -> result<_, error>;
+  provision: async func(instance-id: service-instance-id, %type: string, tier: option<tier>, requests: option<requests>) -> result<_, error>;
 
   /// Update tier or requested attributes for an existing service. An error is returned
   /// if the tier or attributes are invalid, or if the service could not be updated for any
   /// reason.
-  update: async func(instance-id: service-instance-id, tier: option<tier>, requests: option<list<request>>) -> result<_, error>;
+  update: async func(instance-id: service-instance-id, tier: option<tier>, requests: option<requests>) -> result<_, error>;
 
   /// Destroys an existing service, optionally requesting that state contained within the service
   /// be retained rather than destroyed. A service-error is returned if the retention request
