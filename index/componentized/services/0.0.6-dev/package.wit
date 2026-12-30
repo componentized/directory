@@ -1,11 +1,20 @@
 package componentized:services@0.0.6-dev;
 
 interface types {
-  type service-id = string;
+  type id = string;
 
-  type service-instance-id = service-id;
+  variant service-id {
+    instance(id),
+    binding(id),
+  }
 
-  type service-binding-id = service-id;
+  variant service-binding-id {
+    binding(id),
+  }
+
+  variant service-instance-id {
+    instance(id),
+  }
 
   type credentials = map<string, string>;
 
