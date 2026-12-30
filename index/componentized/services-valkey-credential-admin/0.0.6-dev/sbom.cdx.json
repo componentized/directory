@@ -122,7 +122,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "7c339df09240da923e0834c88b0005bae447cfb95759feba3a1536fd79d2b758"
+          "content": "b0484686b9e105cd7ee95e3fade7e14f7d1da158dde7e1219cbb3a5cdd930c80"
         }
       ],
       "name": "componentized:services-keyvalue-credential-admin",
@@ -3205,19 +3205,19 @@
       "description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings in a Valkey server.",
       "externalReferences": [
         {
-          "comment": "revision 1c04132d9fe7e081d5479706e2cb08a773945164",
+          "comment": "revision b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/1c04132d9fe7e081d5479706e2cb08a773945164/components/valkey-credential-admin"
+          "url": "https://github.com/componentized/services/tree/b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f/components/valkey-credential-admin"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "cc1d256a02339aa45bd915ddbaad6d573ca4f6ad83d8ad33a90b1a0e08081068"
+          "content": "a258203b57cfa448183f775165d0a23fdfb4f04fba6f05a3253ce0517e9321cc"
         }
       ],
       "licenses": [
@@ -3226,11 +3226,11 @@
         }
       ],
       "name": "componentized:services-valkey-credential-admin",
-      "purl": "pkg:oci/valkey-credential-admin@sha256%3A450811c90507890cb69f1c3754cc8f0231ef422b10d2663e48452918b9b88b69?repository_url=ghcr.io/componentized/services/valkey-credential-admin&tag=0.0.6-dev",
+      "purl": "pkg:oci/valkey-credential-admin@sha256%3Ab87f7e6009fb6f3a065dc683fabd6893c7a7d9343b4be5c609ea17196fb293f3?repository_url=ghcr.io/componentized/services/valkey-credential-admin&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-30T02:07:42Z",
+    "timestamp": "2026-12-30T03:22:24Z",
     "tools": {
       "components": [
         {

@@ -122,7 +122,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8150a8f920683f4d3a56c7e941b99a634623210cb8988797a2ea4b3de1946e2d"
+          "content": "8f82fd61a9c52b899198131e506b7b8217ded4893a0110fb63af5bd91a663379"
         }
       ],
       "name": "componentized:services-internal-valkey-lifecycle",
@@ -3296,19 +3296,19 @@
       "description": "Implements `componentized:services/service-lifecycle` for `valkey` services on a Valkey server, at the `hostname` and `port` keys in `wasi:config`, `127.0.0.1:6379` by default.",
       "externalReferences": [
         {
-          "comment": "revision 1c04132d9fe7e081d5479706e2cb08a773945164",
+          "comment": "revision b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/1c04132d9fe7e081d5479706e2cb08a773945164/components/valkey-lifecycle"
+          "url": "https://github.com/componentized/services/tree/b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f/components/valkey-lifecycle"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d759bf8f3c5fda14888b26f58580cec9f99750fa891677623d25dcefd01ec675"
+          "content": "464f9a51a0e89748c9ceef9e6ce9c289e76fc03ba5ca8a635de111a4f9bc08e9"
         }
       ],
       "licenses": [
@@ -3317,11 +3317,11 @@
         }
       ],
       "name": "componentized:services-valkey-lifecycle",
-      "purl": "pkg:oci/valkey-lifecycle@sha256%3A3a3249812a64698242b2e2410849f30b37e25da80ed95491e0a1276a3beb969f?repository_url=ghcr.io/componentized/services/valkey-lifecycle&tag=0.0.6-dev",
+      "purl": "pkg:oci/valkey-lifecycle@sha256%3Ae64e3ade9dff9f8dbb6f85db931ffce397dc2bfca89ab1c4ea0c44f0863f9cb3?repository_url=ghcr.io/componentized/services/valkey-lifecycle&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-30T02:07:42Z",
+    "timestamp": "2026-12-30T03:22:24Z",
     "tools": {
       "components": [
         {

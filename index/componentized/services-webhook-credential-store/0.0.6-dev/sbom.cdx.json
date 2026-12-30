@@ -1792,19 +1792,19 @@
       "description": "Implements `componentized:services/credential-store`, fetching the credentials of service bindings from a webhook over `wasi:http`, at the `scheme` and `host` keys in `wasi:config`.",
       "externalReferences": [
         {
-          "comment": "revision 1c04132d9fe7e081d5479706e2cb08a773945164",
+          "comment": "revision b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/1c04132d9fe7e081d5479706e2cb08a773945164/components/webhook-credential-store"
+          "url": "https://github.com/componentized/services/tree/b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f/components/webhook-credential-store"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "35a2ec34c9bebeeb010f64b553e609f6d0857be7eb69d4720dfa5b25e94ef135"
+          "content": "73f2bad81d9ab85122163adbd9c0b519a861b0de521e44405b09fa8a31508959"
         }
       ],
       "licenses": [
@@ -1813,11 +1813,11 @@
         }
       ],
       "name": "componentized:services-webhook-credential-store",
-      "purl": "pkg:oci/webhook-credential-store@sha256%3A28c0dc2403c104a971b63a8c4219eba83e007f8c10811df3a1fa7d7440ba18d4?repository_url=ghcr.io/componentized/services/webhook-credential-store&tag=0.0.6-dev",
+      "purl": "pkg:oci/webhook-credential-store@sha256%3A6beb49e663d92d357958b4bada8e44fedac03f326fc8bfa14b09220ed9b9344e?repository_url=ghcr.io/componentized/services/webhook-credential-store&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-30T02:07:42Z",
+    "timestamp": "2026-12-30T03:22:24Z",
     "tools": {
       "components": [
         {

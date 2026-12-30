@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/services/lifecycle-host-http",
     "tag": "0.0.6-dev",
-    "digest": "sha256:2764cde6e39b9275ecf50868e55f0c9da85913fb86725e01bf77a3775195e5d6",
+    "digest": "sha256:25502c31ea6e5e96863dc02b09687d637476e0a0d4d3905d0ae35a46cf62054b",
     "layer_digest": "sha256:35645f58711bbdf2be2fd258cd093177e88f6eee6bc6c133106ec7c948ab95ec",
     "size": 210321,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4640334849
+      "log_index": 4641594393
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/services/lifecycle-host-http",
     "tag": "0.0.6-dev_debug",
-    "digest": "sha256:aa417a3fe56e5de70e98231439b608987b652d473400e3e4568e1eb9428820c4",
+    "digest": "sha256:415d1de61af23b5d2cd7bdb27fdb5996bcdc0961629d8235b84cfee73ccc5d19",
     "layer_digest": "sha256:bcdaef0564d76810d19645cd55bee55b9e822e6d05db4a930a176cd1b4015a1b",
     "size": 763530,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/services",
       "git_ref": "refs/heads/main",
-      "log_index": 4640340321
+      "log_index": 4641598723
     }
   },
-  "created": "2026-12-30T02:15:48.863020434Z",
+  "created": "2026-12-30T03:30:18.292979132Z",
   "annotations": {
     "org.opencontainers.image.description": "Exposes a `componentized:services/lifecycle` over http, exporting `wasi:http/incoming-handler`.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "1c04132d9fe7e081d5479706e2cb08a773945164",
+    "org.opencontainers.image.revision": "b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f",
     "org.opencontainers.image.source": "https://github.com/componentized/services.git",
     "org.opencontainers.image.title": "componentized:services-lifecycle-host-http",
-    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/1c04132d9fe7e081d5479706e2cb08a773945164/components/lifecycle-host-http",
+    "org.opencontainers.image.url": "https://github.com/componentized/services/tree/b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f/components/lifecycle-host-http",
     "org.opencontainers.image.version": "v0.0.6-dev"
   },
   "imports": [
@@ -89,7 +89,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/services",
     "git_ref": "refs/heads/main",
-    "log_index": 4640336852
+    "log_index": 4641595908
   },
-  "indexed_at": "2026-12-30T02:20:51Z"
+  "indexed_at": "2026-12-30T03:35:06Z"
 }

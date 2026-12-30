@@ -1791,19 +1791,19 @@
       "description": "Exports `wasi:config/store` with the credentials of a service binding, the binding named by the `binding-id` key of the imported `wasi:config/store`, fetched from a `componentized:services/credential-store`.",
       "externalReferences": [
         {
-          "comment": "revision 1c04132d9fe7e081d5479706e2cb08a773945164",
+          "comment": "revision b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/1c04132d9fe7e081d5479706e2cb08a773945164/components/credential-config"
+          "url": "https://github.com/componentized/services/tree/b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f/components/credential-config"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b8256f1ecb7c86aecd96e1971a575f5b6c479f10112c856665278b7447041351"
+          "content": "de8b844e58871eaa8bc95b2d54a1ed718fbe063c0d9ad9d3f6ea26a29bf92363"
         }
       ],
       "licenses": [
@@ -1812,11 +1812,11 @@
         }
       ],
       "name": "componentized:services-credential-config",
-      "purl": "pkg:oci/credential-config@sha256%3Afc21982a9ca83f8ee36c43bc2f74040399d8c162557dbbd72140ac9615bb25c0?repository_url=ghcr.io/componentized/services/credential-config&tag=0.0.6-dev",
+      "purl": "pkg:oci/credential-config@sha256%3A5c0c56f03fe6cdd7b1749647f62382badb8ddfb67f8c0408187eb3d4b33e933b?repository_url=ghcr.io/componentized/services/credential-config&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-30T02:07:42Z",
+    "timestamp": "2026-12-30T03:22:24Z",
     "tools": {
       "components": [
         {

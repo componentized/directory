@@ -1792,19 +1792,19 @@
       "description": "Implements `componentized:services/credential-admin`, publishing and destroying the credentials of service bindings with a webhook over `wasi:http`, at the `scheme` and `host` keys in `wasi:config`.",
       "externalReferences": [
         {
-          "comment": "revision 1c04132d9fe7e081d5479706e2cb08a773945164",
+          "comment": "revision b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f",
           "type": "vcs",
           "url": "https://github.com/componentized/services.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/services/tree/1c04132d9fe7e081d5479706e2cb08a773945164/components/webhook-credential-admin"
+          "url": "https://github.com/componentized/services/tree/b82cc23d6f4f14f50a56577f31aa2d5b7c281f7f/components/webhook-credential-admin"
         }
       ],
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "495ef3e3dfea78c98fcb5af6cd5a3d2867b87adfaf1465ec426f9bf3b32fe0cc"
+          "content": "e00ceff941b8dcedafd6189fcec1ea63d9d36a3ef7b875fd029932fdf4c8eb31"
         }
       ],
       "licenses": [
@@ -1813,11 +1813,11 @@
         }
       ],
       "name": "componentized:services-webhook-credential-admin",
-      "purl": "pkg:oci/webhook-credential-admin@sha256%3A94c391ffab9c490c20e207febbbdf425c5be8b8769cb57e1d791f7f7cc67a5aa?repository_url=ghcr.io/componentized/services/webhook-credential-admin&tag=0.0.6-dev",
+      "purl": "pkg:oci/webhook-credential-admin@sha256%3Aa8ee26bc965653db5cb885d6c08aaa532282bb0cb37712d4211ccf7718e00d94?repository_url=ghcr.io/componentized/services/webhook-credential-admin&tag=0.0.6-dev",
       "type": "library",
       "version": "0.0.6-dev"
     },
-    "timestamp": "2026-12-30T02:07:42Z",
+    "timestamp": "2026-12-30T03:22:24Z",
     "tools": {
       "components": [
         {
