@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/valkey/as-keyvalue",
     "tag": "0.3.1-dev",
-    "digest": "sha256:480d640881c3ccc16c8a66c863e0374293e2c18dddf50db043ae019cf16d894c",
+    "digest": "sha256:b952a51c60c1f2a6fd152782be9591848ac62a1a36cd563a294c79ac55246b38",
     "layer_digest": "sha256:fd6d27587e486ba9ae7989952f79a3a8b964d7e052d952220c6919c00aec814a",
     "size": 162011,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4610616069
+      "log_index": 4659815915
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/valkey/as-keyvalue",
     "tag": "0.3.1-dev_debug",
-    "digest": "sha256:2f86bd6c821dc46d0699e1ddb07568569ad2d3947310db21d893ec1d4a3b8955",
+    "digest": "sha256:13a53d440507335bad025765013634aeff848a50939f2704749db6571f757652",
     "layer_digest": "sha256:91f9166b9ec93c6291a0b35f1c367a7f06f30a73a2c7c4e1d4e70eff85499319",
     "size": 1688301,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/valkey",
       "git_ref": "refs/heads/main",
-      "log_index": 4610616886
+      "log_index": 4659817948
     }
   },
-  "created": "2026-12-28T06:33:43.887064367Z",
+  "created": "2026-12-31T02:54:12.462455456Z",
   "annotations": {
     "org.opencontainers.image.description": "Adapter to back `wasmcloud:keyvalue` with the `componentized:valkey` client.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "268dc17325bbbf9aecf54715298608d4c69c42b2",
+    "org.opencontainers.image.revision": "e46fdf01ea87314f4e3c604fd26f407db7f0fc79",
     "org.opencontainers.image.source": "https://github.com/componentized/valkey.git",
     "org.opencontainers.image.title": "componentized:valkey-as-keyvalue",
-    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/as-keyvalue",
+    "org.opencontainers.image.url": "https://github.com/componentized/valkey/tree/e46fdf01ea87314f4e3c604fd26f407db7f0fc79/components/as-keyvalue",
     "org.opencontainers.image.version": "v0.3.1-dev"
   },
   "imports": [
@@ -106,7 +106,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/valkey",
     "git_ref": "refs/heads/main",
-    "log_index": 4610616266
+    "log_index": 4659816616
   },
-  "indexed_at": "2026-12-28T06:39:31Z"
+  "indexed_at": "2026-12-31T03:01:56Z"
 }

@@ -2133,13 +2133,13 @@
       "description": "A `componentized:sockets` latch limiting network access to the Valkey server in the `tcp-connector` secrets, denying every other socket.",
       "externalReferences": [
         {
-          "comment": "revision 268dc17325bbbf9aecf54715298608d4c69c42b2",
+          "comment": "revision e46fdf01ea87314f4e3c604fd26f407db7f0fc79",
           "type": "vcs",
           "url": "https://github.com/componentized/valkey.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/valkey/tree/268dc17325bbbf9aecf54715298608d4c69c42b2/components/tcp-connector-latch"
+          "url": "https://github.com/componentized/valkey/tree/e46fdf01ea87314f4e3c604fd26f407db7f0fc79/components/tcp-connector-latch"
         }
       ],
       "hashes": [
@@ -2154,11 +2154,11 @@
         }
       ],
       "name": "componentized:valkey-tcp-connector-latch",
-      "purl": "pkg:oci/tcp-connector-latch@sha256%3Aca13c25573b5a579b4247f864adb15922b064a073f199cee8606ae9663f68fcd?repository_url=ghcr.io/componentized/valkey/tcp-connector-latch&tag=0.3.1-dev",
+      "purl": "pkg:oci/tcp-connector-latch@sha256%3A1241b272c17323e9c19140bdaa5ffea7ea5a55ffe1dedb8c327464e7098a58ac?repository_url=ghcr.io/componentized/valkey/tcp-connector-latch&tag=0.3.1-dev",
       "type": "library",
       "version": "0.3.1-dev"
     },
-    "timestamp": "2026-12-28T06:24:11Z",
+    "timestamp": "2026-12-31T02:43:12Z",
     "tools": {
       "components": [
         {
