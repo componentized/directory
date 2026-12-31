@@ -1761,13 +1761,13 @@
       "description": "Virtualizes the `wasi:filesystem` interfaces limiting all access to a specific directory defined by the 'path' key in a `wasi:config/store`, mimicking the GNU chroot command.",
       "externalReferences": [
         {
-          "comment": "revision 0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21",
+          "comment": "revision e5563e7aff54f98135716f6404eeafba5bcb024a",
           "type": "vcs",
           "url": "https://github.com/componentized/filesystem.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/filesystem/tree/0341f7dbd5ff4edcccbecaa0ca6201d0e0e61b21/components/chroot"
+          "url": "https://github.com/componentized/filesystem/tree/e5563e7aff54f98135716f6404eeafba5bcb024a/components/chroot"
         }
       ],
       "hashes": [
@@ -1782,11 +1782,11 @@
         }
       ],
       "name": "componentized:filesystem-chroot",
-      "purl": "pkg:oci/chroot@sha256%3Ac57b9be0de3d06b530524e84c8cac15195fcd0f840a5107d19ece4e6ceacfd91?repository_url=ghcr.io/componentized/filesystem/chroot&tag=0.3.2-dev",
+      "purl": "pkg:oci/chroot@sha256%3A4229f820ed0e09f0091ae71cbc18257bbf8ab519e481074f79e6641efc75def4?repository_url=ghcr.io/componentized/filesystem/chroot&tag=0.3.2-dev",
       "type": "library",
       "version": "0.3.2-dev"
     },
-    "timestamp": "2026-12-28T06:22:31Z",
+    "timestamp": "2026-12-31T12:40:16Z",
     "tools": {
       "components": [
         {
