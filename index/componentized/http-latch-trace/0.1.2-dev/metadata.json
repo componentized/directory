@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-trace",
     "tag": "0.1.2-dev",
-    "digest": "sha256:f338d7e860223714ba2c6dc6b7e8a2e0fdc6789c842b13185f7b27a5445b4c8e",
+    "digest": "sha256:49f23e3baa3467217abe367319af346eacf84b55053a6ca0a5ffcb9725d3e66f",
     "layer_digest": "sha256:c3246d767645f72a337874972c7861d327b52d9e940a29712c2bd23367509439",
     "size": 52063,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4610684903
+      "log_index": 4659925015
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/http/latch-trace",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:c59ddcd052de664baf6712d7d455db4293a72b3881fbd08c6ed48f9953bf4acf",
+    "digest": "sha256:6b63af34b558889905156c19355122a0cd42c98998711020a69cb4f097c8977e",
     "layer_digest": "sha256:c3ae54f81f8b212b6ab2871cc7a304125367f05bfbc623336256b3399ff9ce51",
     "size": 179553,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/http",
       "git_ref": "refs/heads/main",
-      "log_index": 4610688147
+      "log_index": 4659927071
     }
   },
-  "created": "2026-12-28T06:40:32.290630477Z",
+  "created": "2026-12-31T03:04:26.270243201Z",
   "annotations": {
     "org.opencontainers.image.description": "HTTP latch that wraps another latch, logging each decision it makes without changing it.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "3288b4dc4f2746e2c3806a40c7cefc8353eee6d9",
+    "org.opencontainers.image.revision": "80bbb4f6c53ab24858fd918688555018b65ebb00",
     "org.opencontainers.image.source": "https://github.com/componentized/http.git",
     "org.opencontainers.image.title": "componentized:http-latch-trace",
-    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/3288b4dc4f2746e2c3806a40c7cefc8353eee6d9/components/latch-trace",
+    "org.opencontainers.image.url": "https://github.com/componentized/http/tree/80bbb4f6c53ab24858fd918688555018b65ebb00/components/latch-trace",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -85,7 +85,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/http",
     "git_ref": "refs/heads/main",
-    "log_index": 4610686131
+    "log_index": 4659925581
   },
-  "indexed_at": "2026-12-28T06:43:20Z"
+  "indexed_at": "2026-12-31T03:10:31Z"
 }
