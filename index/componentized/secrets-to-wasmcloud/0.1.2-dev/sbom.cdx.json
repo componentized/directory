@@ -1381,7 +1381,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1472,13 +1473,13 @@
       "description": "Adapts a `componentized:secrets` store to `wasmcloud:secrets`, for components that use the secrets of a wasmCloud host. Plug a store into it, e.g. [`from-config`](../from-config/).",
       "externalReferences": [
         {
-          "comment": "revision 5af9326311aefb8a81a926fe096d4cc3cbf71d4e",
+          "comment": "revision 23764e5a7b831fabd351201e8136a2d577bd13d3",
           "type": "vcs",
           "url": "https://github.com/componentized/secrets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/secrets/tree/5af9326311aefb8a81a926fe096d4cc3cbf71d4e/components/to-wasmcloud"
+          "url": "https://github.com/componentized/secrets/tree/23764e5a7b831fabd351201e8136a2d577bd13d3/components/to-wasmcloud"
         }
       ],
       "hashes": [
@@ -1493,11 +1494,11 @@
         }
       ],
       "name": "componentized:secrets-to-wasmcloud",
-      "purl": "pkg:oci/to-wasmcloud@sha256%3Ae738aa72f1fd46b77ec2d06a9a3da52bad8720f593f9710a569249099a563b0f?repository_url=ghcr.io/componentized/secrets/to-wasmcloud&tag=0.1.2-dev",
+      "purl": "pkg:oci/to-wasmcloud@sha256%3Af855beada7bd3d83a7ece7b1703ae0506eb9194f50ae635a9c7278f3bcdfde8f?repository_url=ghcr.io/componentized/secrets/to-wasmcloud&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-24T16:21:04Z",
+    "timestamp": "2026-12-31T15:44:01Z",
     "tools": {
       "components": [
         {

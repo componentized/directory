@@ -1473,13 +1473,13 @@
       "description": "`componentized:secrets`, backed by `wasi:config`, for hosts without secrets, e.g. wasmtime. Each secret is the config value of the same key, a missing key is not found. The config values are read once, when the store is initialized.",
       "externalReferences": [
         {
-          "comment": "revision 32b9d64fad5f7fdf977c3e9215f44ca992ccc96e",
+          "comment": "revision 23764e5a7b831fabd351201e8136a2d577bd13d3",
           "type": "vcs",
           "url": "https://github.com/componentized/secrets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/secrets/tree/32b9d64fad5f7fdf977c3e9215f44ca992ccc96e/components/from-config"
+          "url": "https://github.com/componentized/secrets/tree/23764e5a7b831fabd351201e8136a2d577bd13d3/components/from-config"
         }
       ],
       "hashes": [
@@ -1494,11 +1494,11 @@
         }
       ],
       "name": "componentized:secrets-from-config",
-      "purl": "pkg:oci/from-config@sha256%3Affef04d40b9bff1289bd6783917b5461d88108de070da743b8b1f847990a5310?repository_url=ghcr.io/componentized/secrets/from-config&tag=0.1.2-dev",
+      "purl": "pkg:oci/from-config@sha256%3A4ff2539c291d55c8d31b3107c75272ca38dbae0f2c6231adc1dc2b55d86838a3?repository_url=ghcr.io/componentized/secrets/from-config&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-24T16:21:19Z",
+    "timestamp": "2026-12-31T15:44:01Z",
     "tools": {
       "components": [
         {

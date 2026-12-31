@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/secrets/from-config",
     "tag": "0.1.2-dev",
-    "digest": "sha256:ffef04d40b9bff1289bd6783917b5461d88108de070da743b8b1f847990a5310",
+    "digest": "sha256:4ff2539c291d55c8d31b3107c75272ca38dbae0f2c6231adc1dc2b55d86838a3",
     "layer_digest": "sha256:4cc66bc4d6ae2abef02500cdd9e6c6b8b2e8fa13d60a8207fde4d2d4757d2782",
     "size": 64240,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4578797985
+      "log_index": 4673303836
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/secrets/from-config",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:5e9a3712ad0fc1b26bb3a50d14fddfd7230791c3e3fae6102c62017f85565e3f",
+    "digest": "sha256:393fb2987fd6b730ed88adcccff3969803d1f1ffa56a44729c7674da0eb3ad5d",
     "layer_digest": "sha256:e0efcd5d6e461285a560d11b13480736d77b1a5d789fed5ec37c99f24a3f772f",
     "size": 215788,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4578798384
+      "log_index": 4673306831
     }
   },
-  "created": "2026-12-24T16:25:29.517620622Z",
+  "created": "2026-12-31T16:09:12.665008807Z",
   "annotations": {
     "org.opencontainers.image.description": "`componentized:secrets`, backed by `wasi:config`, for hosts without secrets, e.g. wasmtime. Each secret is the config value of the same key, a missing key is not found. The config values are read once, when the store is initialized.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "32b9d64fad5f7fdf977c3e9215f44ca992ccc96e",
+    "org.opencontainers.image.revision": "23764e5a7b831fabd351201e8136a2d577bd13d3",
     "org.opencontainers.image.source": "https://github.com/componentized/secrets.git",
     "org.opencontainers.image.title": "componentized:secrets-from-config",
-    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/32b9d64fad5f7fdf977c3e9215f44ca992ccc96e/components/from-config",
+    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/23764e5a7b831fabd351201e8136a2d577bd13d3/components/from-config",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -86,7 +86,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/secrets",
     "git_ref": "refs/heads/main",
-    "log_index": 4578798106
+    "log_index": 4673304830
   },
-  "indexed_at": "2026-12-24T16:30:27Z"
+  "indexed_at": "2026-12-31T16:15:03Z"
 }

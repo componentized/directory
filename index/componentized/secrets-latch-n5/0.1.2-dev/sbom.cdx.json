@@ -1400,7 +1400,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28"
+        "registry+https://github.com/rust-lang/crates.io-index#semver@1.0.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "ref": "registry+https://github.com/rust-lang/crates.io-index#wasmparser@0.264.0"
     },
@@ -1491,13 +1492,13 @@
       "description": "`componentized:secrets` latch that aggregates 5 latches, any latch can deny an operation.",
       "externalReferences": [
         {
-          "comment": "revision 5af9326311aefb8a81a926fe096d4cc3cbf71d4e",
+          "comment": "revision 23764e5a7b831fabd351201e8136a2d577bd13d3",
           "type": "vcs",
           "url": "https://github.com/componentized/secrets.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/secrets/tree/5af9326311aefb8a81a926fe096d4cc3cbf71d4e/components/latch-n5"
+          "url": "https://github.com/componentized/secrets/tree/23764e5a7b831fabd351201e8136a2d577bd13d3/components/latch-n5"
         }
       ],
       "hashes": [
@@ -1512,11 +1513,11 @@
         }
       ],
       "name": "componentized:secrets-latch-n5",
-      "purl": "pkg:oci/latch-n5@sha256%3Af7f193750ec4f87d88be53a14ee98b1a63cc420bce545cb29b44ea8cc010b3b0?repository_url=ghcr.io/componentized/secrets/latch-n5&tag=0.1.2-dev",
+      "purl": "pkg:oci/latch-n5@sha256%3Ab4a0091304cf19fc110799b16787763bc14c5bd03970e05127423fecdea5e0ed?repository_url=ghcr.io/componentized/secrets/latch-n5&tag=0.1.2-dev",
       "type": "library",
       "version": "0.1.2-dev"
     },
-    "timestamp": "2026-12-24T16:21:04Z",
+    "timestamp": "2026-12-31T15:44:01Z",
     "tools": {
       "components": [
         {

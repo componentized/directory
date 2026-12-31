@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/secrets/latch-defer-all",
     "tag": "0.1.2-dev",
-    "digest": "sha256:69efccd97ca1571bbbbe302143b138d33d0d015ec9391e3c44b90bd136bdc480",
+    "digest": "sha256:40209e8a55046c39d9e3d4ede6f6520e5a769ea95fae957790cdb9008e4ec3f7",
     "layer_digest": "sha256:093887414cede73fd08e1af52382101cffed41396902d744fa0462ed43e5a5c1",
     "size": 24146,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4578800231
+      "log_index": 4673314210
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/secrets/latch-defer-all",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:0e252de723f6ab5ea368e962b08792459d90aa6410412858c985f1daf590f4bd",
+    "digest": "sha256:e660fcc9b50a433e4e6a3bf7d6c89157b74e86374f2de33b9acdf89b4c406bf6",
     "layer_digest": "sha256:34ff0abd7cbe2cc753fca72f98fb4ee304c87258ac2204d259f05d90f8856fe6",
     "size": 61712,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/secrets",
       "git_ref": "refs/heads/main",
-      "log_index": 4578800820
+      "log_index": 4673316749
     }
   },
-  "created": "2026-12-24T16:26:19.604442222Z",
+  "created": "2026-12-31T16:10:05.918830101Z",
   "annotations": {
     "org.opencontainers.image.description": "`componentized:secrets` latch that defers every operation, allowing all secrets.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "32b9d64fad5f7fdf977c3e9215f44ca992ccc96e",
+    "org.opencontainers.image.revision": "23764e5a7b831fabd351201e8136a2d577bd13d3",
     "org.opencontainers.image.source": "https://github.com/componentized/secrets.git",
     "org.opencontainers.image.title": "componentized:secrets-latch-defer-all",
-    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/32b9d64fad5f7fdf977c3e9215f44ca992ccc96e/components/latch-defer-all",
+    "org.opencontainers.image.url": "https://github.com/componentized/secrets/tree/23764e5a7b831fabd351201e8136a2d577bd13d3/components/latch-defer-all",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -75,7 +75,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/secrets",
     "git_ref": "refs/heads/main",
-    "log_index": 4578800482
+    "log_index": 4673314901
   },
-  "indexed_at": "2026-12-24T16:30:42Z"
+  "indexed_at": "2026-12-31T16:15:16Z"
 }
