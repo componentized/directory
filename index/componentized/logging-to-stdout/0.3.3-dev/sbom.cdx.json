@@ -1564,13 +1564,13 @@
       "description": "Implements wasi:logging/logging@0.1.0-draft writing log statements to stdout via wasi:cli/stdout@0.2.3. Timestamps for each log statement are generated from wasi:clocks/wall-clock@0.2.3.",
       "externalReferences": [
         {
-          "comment": "revision 287504ed7b576569f67d75a6920eb991d09d27b6",
+          "comment": "revision a701b2ffc0ee375583395129b6a67de3890aea23",
           "type": "vcs",
           "url": "https://github.com/componentized/logging.git"
         },
         {
           "type": "website",
-          "url": "https://github.com/componentized/logging/tree/287504ed7b576569f67d75a6920eb991d09d27b6/components/to-stdout"
+          "url": "https://github.com/componentized/logging/tree/a701b2ffc0ee375583395129b6a67de3890aea23/components/to-stdout"
         }
       ],
       "hashes": [
@@ -1585,11 +1585,11 @@
         }
       ],
       "name": "componentized:logging-to-stdout",
-      "purl": "pkg:oci/to-stdout@sha256%3A20e94da57eb15af4866214a361cbdad68730fd51d3b29b62fa5fa8d976b1684e?repository_url=ghcr.io/componentized/logging/to-stdout&tag=0.3.3-dev",
+      "purl": "pkg:oci/to-stdout@sha256%3A602b5e01865eeea665947d0dc89cb4d6eae60626cafccce4452a2a0523672bb3?repository_url=ghcr.io/componentized/logging/to-stdout&tag=0.3.3-dev",
       "type": "library",
       "version": "0.3.3-dev"
     },
-    "timestamp": "2026-12-28T23:45:02Z",
+    "timestamp": "2026-12-31T12:41:12Z",
     "tools": {
       "components": [
         {
