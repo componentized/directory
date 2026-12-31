@@ -7,7 +7,7 @@
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-connect-unless-lookup-address",
     "tag": "0.1.2-dev",
-    "digest": "sha256:4ecbd582954efa073ba9741030b5840fc346e7f7718fb77181a3358531af5cd8",
+    "digest": "sha256:0c75d29bf21106eb2e850803a527ec07a9e2b404252a4ac35cfadc4a70910a97",
     "layer_digest": "sha256:7db1fccce064281a3bc330ce84f02531c402b721b743bb3679ca007f7a782913",
     "size": 41802,
     "signature": {
@@ -16,14 +16,14 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4616685381
+      "log_index": 4670827656
     }
   },
   "debug": {
     "registry": "ghcr.io",
     "repository": "componentized/sockets/latch-deny-connect-unless-lookup-address",
     "tag": "0.1.2-dev_debug",
-    "digest": "sha256:f52579fb3a2931a7a0403864c39bd4fdbe021767102ea6e0e0a4cfb4d43c86a2",
+    "digest": "sha256:17e7321ce383b95cb455e6aa34b5a4858708c2e598d81e0719207ff8ca1fae76",
     "layer_digest": "sha256:e90b71fd016c728ee54363a529dacfb37181b1d9411a338c2ee3f234fce1e2cb",
     "size": 504831,
     "signature": {
@@ -32,17 +32,17 @@
       "issuer": "https://token.actions.githubusercontent.com",
       "repository": "componentized/sockets",
       "git_ref": "refs/heads/main",
-      "log_index": 4616685856
+      "log_index": 4670830454
     }
   },
-  "created": "2026-12-28T23:57:06.268569315Z",
+  "created": "2026-12-31T13:35:51.356084490Z",
   "annotations": {
     "org.opencontainers.image.description": "Sockets latch that implicitly denies connecting to addresses, unless they were granted for wasi:sockets/ip-name-lookup.",
     "org.opencontainers.image.licenses": "Apache-2.0",
-    "org.opencontainers.image.revision": "2ac691d9b46a68c93e29515ae02922296258e43a",
+    "org.opencontainers.image.revision": "44ccdb9e6a18ad6080bbfd86db1ed898a566022f",
     "org.opencontainers.image.source": "https://github.com/componentized/sockets.git",
     "org.opencontainers.image.title": "componentized:sockets-latch-deny-connect-unless-lookup-address",
-    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/2ac691d9b46a68c93e29515ae02922296258e43a/components/latch-deny-connect-unless-lookup-address",
+    "org.opencontainers.image.url": "https://github.com/componentized/sockets/tree/44ccdb9e6a18ad6080bbfd86db1ed898a566022f/components/latch-deny-connect-unless-lookup-address",
     "org.opencontainers.image.version": "v0.1.2-dev"
   },
   "imports": [
@@ -79,7 +79,7 @@
     "issuer": "https://token.actions.githubusercontent.com",
     "repository": "componentized/sockets",
     "git_ref": "refs/heads/main",
-    "log_index": 4616685554
+    "log_index": 4670828654
   },
-  "indexed_at": "2026-12-29T00:08:39Z"
+  "indexed_at": "2026-12-31T13:45:56Z"
 }
